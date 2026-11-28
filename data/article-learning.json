@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-28T20:42:54+01:00",
-  "loop_count": 8312,
+  "updated_at": "2026-11-28T20:43:43+01:00",
+  "loop_count": 8313,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-28T20:42:37+01:00",
+      "last_learning_run": "2026-11-28T20:43:27+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -42,11 +42,11 @@
         "news.google.com",
         "wallpaperaccess.com",
         "wielkiezarcie.com",
+        "ngentub.cc",
         "microsoft.com",
         "footlocker.com",
         "offerup.com",
-        "9454wilshire.com",
-        "aarp.org"
+        "9454wilshire.com"
       ],
       "source_health": {
         "lonelyplanet.com": {
@@ -79,11 +79,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 150850,
-          "last_seen": "2026-11-28T20:42:37+01:00",
-          "last_title": "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
+          "seen": 150857,
+          "last_seen": "2026-11-28T20:43:27+01:00",
+          "last_title": "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
           "last_provider": "google-news-si",
-          "published": 504035,
+          "published": 504100,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "wallpaperaccess.com": {
@@ -98,6 +98,13 @@
           "seen": 2,
           "last_seen": "2026-11-28T16:56:04+01:00",
           "last_title": "Kwiecień plecień 04/2025",
+          "last_provider": "bing-web"
+        },
+        "ngentub.cc": {
+          "score": 2.24,
+          "seen": 2,
+          "last_seen": "2026-11-28T20:43:27+01:00",
+          "last_title": "Colmek Indo - Link Bokep HOT - NgenTub",
           "last_provider": "bing-web"
         },
         "microsoft.com": {
@@ -205,13 +212,6 @@
           "last_title": "Senior deer hunting regs and permits",
           "last_provider": "bing-web"
         },
-        "ngentub.cc": {
-          "score": 1.47,
-          "seen": 1,
-          "last_seen": "2026-11-28T12:28:17+01:00",
-          "last_title": "Bokep Indonesia - 8K Situs Bokep Terbaru Paling Hot! - NgenTub",
-          "last_provider": "bing-web"
-        },
         "nomadicmatt.com": {
           "score": 1.47,
           "seen": 1,
@@ -227,17 +227,20 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 6,
+      "current_source_count": 8,
       "example_titles": {
         "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Kot v sanjah: Slovenija že drugič v dveh tednih evropski prvak! (VIDEO) - Šport TV"
+          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
+          "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
+        ],
+        "ngentub.cc": [
+          "Colmek Indo - Link Bokep HOT - NgenTub"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-28T20:42:45+01:00",
+      "last_learning_run": "2026-11-28T20:43:35+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -286,11 +289,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 182542,
-          "last_seen": "2026-11-28T20:42:45+01:00",
-          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
-          "last_provider": "google-news-si",
-          "published": 554064,
+          "seen": 182555,
+          "last_seen": "2026-11-28T20:43:35+01:00",
+          "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
+          "last_provider": "google-news-global",
+          "published": 554134,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "erome.com": {
@@ -420,17 +423,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 17,
+      "current_source_count": 13,
       "example_titles": {
         "news.google.com": [
-          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
-          "Soočenje na Radiu Slovenija: Predstavniki parlamentarnih strank o varnosti doma in po svetu - rtvslo.si",
-          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net"
+          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
+          "Petra Kerčmar s tem preusmerila pozornost nase: en mali detajl, o katerem danes govorijo vsi - Elle.si"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-28T20:42:54+01:00",
+      "last_learning_run": "2026-11-28T20:43:43+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -519,11 +522,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 208596,
-          "last_seen": "2026-11-28T20:42:54+01:00",
+          "seen": 208614,
+          "last_seen": "2026-11-28T20:43:43+01:00",
           "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 338121,
+          "published": 338146,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
