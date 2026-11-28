@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-28T20:41:05+01:00",
-  "loop_count": 8310,
+  "updated_at": "2026-11-28T20:41:56+01:00",
+  "loop_count": 8311,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-28T20:40:45+01:00",
+      "last_learning_run": "2026-11-28T20:41:37+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -43,10 +43,10 @@
         "wallpaperaccess.com",
         "wielkiezarcie.com",
         "microsoft.com",
+        "footlocker.com",
         "offerup.com",
         "9454wilshire.com",
-        "aarp.org",
-        "sutterhealth.org"
+        "aarp.org"
       ],
       "source_health": {
         "lonelyplanet.com": {
@@ -79,11 +79,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 150837,
-          "last_seen": "2026-11-28T20:40:45+01:00",
-          "last_title": "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
+          "seen": 150844,
+          "last_seen": "2026-11-28T20:41:37+01:00",
+          "last_title": "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
           "last_provider": "google-news-si",
-          "published": 503905,
+          "published": 503970,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "wallpaperaccess.com": {
@@ -105,6 +105,13 @@
           "seen": 3,
           "last_seen": "2026-11-28T10:13:16+01:00",
           "last_title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
+          "last_provider": "bing-web"
+        },
+        "footlocker.com": {
+          "score": 1.97,
+          "seen": 2,
+          "last_seen": "2026-11-28T20:41:37+01:00",
+          "last_title": "Shoes for Men, Women, & Kids | Foot Locker",
           "last_provider": "bing-web"
         },
         "offerup.com": {
@@ -218,26 +225,29 @@
           "last_seen": "2026-11-28T15:25:25+01:00",
           "last_title": "News, Training, Products for Police, Law Enforcement Professionals",
           "last_provider": "bing-web"
-        },
-        "set-timer.com": {
-          "score": 1.47,
-          "seen": 1,
-          "last_seen": "2026-09-27T02:23:49+02:00",
-          "last_title": "Free Online Timers – Countdown, Stopwatch, Pomodoro & More | Set-Timer",
-          "last_provider": "bing-web"
         }
       },
-      "current_source_count": 6,
+      "current_source_count": 11,
       "example_titles": {
         "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Kot v sanjah: Slovenija že drugič v dveh tednih evropski prvak! (VIDEO) - Šport TV"
+          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
+          "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
+        ],
+        "footlocker.com": [
+          "Sneakers, Apparel & More | Foot Locker",
+          "Shoes for Men, Women, & Kids | Foot Locker"
+        ],
+        "stores.footlocker.com": [
+          "Sneakers, Basketball & Running Shoes | Store Locations"
+        ],
+        "footlocker.ca": [
+          "Sneakers, Apparel & More | Foot Locker Canada"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-28T20:40:55+01:00",
+      "last_learning_run": "2026-11-28T20:41:46+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -286,11 +296,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 182512,
-          "last_seen": "2026-11-28T20:40:55+01:00",
+          "seen": 182525,
+          "last_seen": "2026-11-28T20:41:46+01:00",
           "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
           "last_provider": "google-news-global",
-          "published": 553924,
+          "published": 553994,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "erome.com": {
@@ -430,7 +440,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-28T20:41:05+01:00",
+      "last_learning_run": "2026-11-28T20:41:56+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -518,12 +528,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
-          "seen": 208568,
-          "last_seen": "2026-11-28T20:41:05+01:00",
-          "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
-          "last_provider": "google-news-si",
-          "published": 338071,
+          "score": 2.505,
+          "seen": 208578,
+          "last_seen": "2026-11-28T20:41:56+01:00",
+          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
+          "last_provider": "google-news-global",
+          "published": 338096,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -618,12 +628,15 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 18,
+      "current_source_count": 11,
       "example_titles": {
         "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
+          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
           "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
+        ],
+        "devforum.roblox.com": [
+          "How to use loadstrings?"
         ]
       }
     }
