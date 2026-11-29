@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T03:38:39+01:00",
-  "loop_count": 8420,
+  "updated_at": "2026-11-29T03:39:31+01:00",
+  "loop_count": 8421,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T03:38:16+01:00",
+      "last_learning_run": "2026-11-29T03:39:11+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -37,8 +37,8 @@
       "preferred_hosts": [
         "lonelyplanet.com",
         "support.microsoft.com",
-        "answers.com",
         "microsoft.com",
+        "answers.com",
         "city-data.com",
         "news.google.com",
         "wallpaperaccess.com",
@@ -63,18 +63,18 @@
           "last_title": "Pengaturan daya di Windows 11 | Microsoft Support",
           "last_provider": "bing-web"
         },
+        "microsoft.com": {
+          "score": 4.851,
+          "seen": 7,
+          "last_seen": "2026-11-29T03:39:11+01:00",
+          "last_title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
+          "last_provider": "bing-web"
+        },
         "answers.com": {
           "score": 4.021,
           "seen": 5,
           "last_seen": "2026-11-28T05:53:28+01:00",
           "last_title": "Does The Statue of Liberty represent Lucifer? - Answers",
-          "last_provider": "bing-web"
-        },
-        "microsoft.com": {
-          "score": 3.581,
-          "seen": 5,
-          "last_seen": "2026-11-29T02:37:53+01:00",
-          "last_title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
           "last_provider": "bing-web"
         },
         "city-data.com": {
@@ -86,11 +86,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 151614,
-          "last_seen": "2026-11-29T03:38:16+01:00",
-          "last_title": "Janja Garnbret do vrha v Kopru! Slovenska šampionka brez težav skozi kvalifikacije (VIDEO in FOTO) - OBALAplus",
+          "seen": 151621,
+          "last_seen": "2026-11-29T03:39:11+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 511055,
+          "published": 511120,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "wallpaperaccess.com": {
@@ -227,17 +227,21 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 6,
+      "current_source_count": 9,
       "example_titles": {
+        "microsoft.com": [
+          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
+          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps"
+        ],
         "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Kot v sanjah: Slovenija že drugič v dveh tednih evropski prvak! (VIDEO) - Šport TV"
+          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
+          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
+          "Ob vrnitvi v košarkarski hram Slovenija z 31 točkami Prepeliča ugnala Latvijo - RTV SLO"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-29T03:38:29+01:00",
+      "last_learning_run": "2026-11-29T03:39:21+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -286,11 +290,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 184147,
-          "last_seen": "2026-11-29T03:38:29+01:00",
-          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
-          "last_provider": "google-news-si",
-          "published": 561624,
+          "seen": 184159,
+          "last_seen": "2026-11-29T03:39:21+01:00",
+          "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
+          "last_provider": "google-news-global",
+          "published": 561694,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "erome.com": {
@@ -427,17 +431,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 18,
+      "current_source_count": 12,
       "example_titles": {
         "news.google.com": [
-          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
-          "Soočenje na Radiu Slovenija: Predstavniki parlamentarnih strank o varnosti doma in po svetu - rtvslo.si",
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice"
+          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
+          "Petra Kerčmar s tem preusmerila pozornost nase: en mali detajl, o katerem danes govorijo vsi - Elle.si"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T03:38:39+01:00",
+      "last_learning_run": "2026-11-29T03:39:31+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -533,11 +537,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 210060,
-          "last_seen": "2026-11-29T03:38:39+01:00",
+          "seen": 210079,
+          "last_seen": "2026-11-29T03:39:31+01:00",
           "last_title": "Od propada do ponosa Slovenije: čez mitnico je šlo vse, od soli do žafrana - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 340821,
+          "published": 340846,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
