@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T09:10:38+01:00",
-  "loop_count": 8484,
+  "updated_at": "2026-11-29T09:11:30+01:00",
+  "loop_count": 8485,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T09:10:17+01:00",
+      "last_learning_run": "2026-11-29T09:11:03+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -86,11 +86,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 152035,
-          "last_seen": "2026-11-29T09:10:17+01:00",
+          "seen": 152041,
+          "last_seen": "2026-11-29T09:11:03+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 515215,
+          "published": 515280,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "wallpaperaccess.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-29T09:10:27+01:00",
+      "last_learning_run": "2026-11-29T09:11:13+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -286,11 +286,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 185124,
-          "last_seen": "2026-11-29T09:10:27+01:00",
+          "seen": 185139,
+          "last_seen": "2026-11-29T09:11:13+01:00",
           "last_title": "Tina Gaber naletela na odpor stanovalcev bloka, kjer ima stanovanje? - Najdi.si novice",
           "last_provider": "google-news-si",
-          "published": 566104,
+          "published": 566174,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "erome.com": {
@@ -437,7 +437,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T09:10:38+01:00",
+      "last_learning_run": "2026-11-29T09:11:30+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -533,11 +533,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 211002,
-          "last_seen": "2026-11-29T09:10:38+01:00",
+          "seen": 211013,
+          "last_seen": "2026-11-29T09:11:30+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 342421,
+          "published": 342446,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
