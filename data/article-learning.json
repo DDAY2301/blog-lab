@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T06:53:35+01:00",
-  "loop_count": 8442,
+  "updated_at": "2026-11-29T06:54:31+01:00",
+  "loop_count": 8443,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T06:53:16+01:00",
+      "last_learning_run": "2026-11-29T06:54:12+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -86,11 +86,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 151769,
-          "last_seen": "2026-11-29T06:53:16+01:00",
-          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
-          "last_provider": "google-news-global",
-          "published": 512485,
+          "seen": 151776,
+          "last_seen": "2026-11-29T06:54:12+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "last_provider": "google-news-si",
+          "published": 512550,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "wallpaperaccess.com": {
@@ -233,11 +233,14 @@
           "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
           "Ob vrnitvi v košarkarski hram Slovenija z 31 točkami Prepeliča ugnala Latvijo - RTV SLO"
+        ],
+        "thenorthface.com": [
+          "The North Face® Outdoor Clothing & Gear"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-29T06:53:26+01:00",
+      "last_learning_run": "2026-11-29T06:54:21+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -286,11 +289,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 184472,
-          "last_seen": "2026-11-29T06:53:26+01:00",
+          "seen": 184484,
+          "last_seen": "2026-11-29T06:54:21+01:00",
           "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
           "last_provider": "google-news-global",
-          "published": 563164,
+          "published": 563234,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "erome.com": {
@@ -437,7 +440,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T06:53:35+01:00",
+      "last_learning_run": "2026-11-29T06:54:31+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -533,11 +536,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 210377,
-          "last_seen": "2026-11-29T06:53:35+01:00",
+          "seen": 210396,
+          "last_seen": "2026-11-29T06:54:31+01:00",
           "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 341371,
+          "published": 341396,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
