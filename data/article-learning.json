@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T22:40:40+01:00",
-  "loop_count": 8819,
+  "updated_at": "2026-11-29T22:41:31+01:00",
+  "loop_count": 8820,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T22:40:17+01:00",
+      "last_learning_run": "2026-11-29T22:41:07+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -100,11 +100,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 154218,
-          "last_seen": "2026-11-29T22:40:17+01:00",
-          "last_title": "Dejan Obrez: Presenečenje na svetovnem prvenstvu lahko pripravi Belgija, Kane je pravi stroj za gol - rtvslo.si",
-          "last_provider": "google-news-si",
-          "published": 536990,
+          "seen": 154227,
+          "last_seen": "2026-11-29T22:41:07+01:00",
+          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
+          "last_provider": "google-news-global",
+          "published": 537055,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "amazon.com": {
@@ -227,21 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 10,
+      "current_source_count": 9,
       "example_titles": {
         "news.google.com": [
           "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
           "Kozamernik: \"Rekli smo, da želimo rasti skozi turnir, in to je bila danes dobra prva stopnička\" - RTV SLO",
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com"
-        ],
-        "bleepingcomputer.com": [
-          "Ubiquiti Devices Exposed to Hacking via 20-Years-Old PHP Version",
-          "Publisher page for Lars Hederer"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-29T22:40:30+01:00",
+      "last_learning_run": "2026-11-29T22:41:18+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -290,11 +286,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 190082,
-          "last_seen": "2026-11-29T22:40:30+01:00",
+          "seen": 190099,
+          "last_seen": "2026-11-29T22:41:18+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 589554,
+          "published": 589624,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -462,7 +458,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T22:40:40+01:00",
+      "last_learning_run": "2026-11-29T22:41:31+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -571,12 +567,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
-          "seen": 216197,
-          "last_seen": "2026-11-29T22:40:40+01:00",
-          "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
-          "last_provider": "google-news-si",
-          "published": 350796,
+          "score": 2.505,
+          "seen": 216210,
+          "last_seen": "2026-11-29T22:41:31+01:00",
+          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
+          "last_provider": "google-news-global",
+          "published": 350821,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -650,12 +646,12 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 21,
+      "current_source_count": 13,
       "example_titles": {
         "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+          "V Avstriji 15 let zapora za napad na policista, ki sta ostala nepoškodovana, v Sloveniji pa 2 leti za napad s hudimi poškodbami - Zanima.me",
+          "Aktualno: Kako v Sloveniji zagotoviti zanesljivo oskrbo z električno energijo - Siol.net",
+          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
         ]
       }
     }
