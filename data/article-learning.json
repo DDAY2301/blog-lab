@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T11:29:55+01:00",
-  "loop_count": 8550,
+  "updated_at": "2026-11-29T11:30:47+01:00",
+  "loop_count": 8551,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T11:29:34+01:00",
+      "last_learning_run": "2026-11-29T11:30:25+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -41,12 +41,12 @@
         "answers.com",
         "city-data.com",
         "news.google.com",
+        "amazon.com",
         "wallpaperaccess.com",
         "wielkiezarcie.com",
         "ngentub.cc",
         "seahawks.net",
-        "footlocker.com",
-        "offerup.com"
+        "footlocker.com"
       ],
       "source_health": {
         "lonelyplanet.com": {
@@ -86,12 +86,19 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 152426,
-          "last_seen": "2026-11-29T11:29:34+01:00",
+          "seen": 152432,
+          "last_seen": "2026-11-29T11:30:25+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 519505,
+          "published": 519570,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
+        },
+        "amazon.com": {
+          "score": 2.425,
+          "seen": 2,
+          "last_seen": "2026-11-29T11:30:25+01:00",
+          "last_title": "Amazon Best Sellers: Best Video Display Glasses",
+          "last_provider": "bing-web"
         },
         "wallpaperaccess.com": {
           "score": 2.425,
@@ -218,26 +225,26 @@
           "last_seen": "2026-11-28T15:41:07+01:00",
           "last_title": "Bokep Porn - Bokep Indo & Bokep Terbaru Videos - EPORNER",
           "last_provider": "bing-web"
-        },
-        "ewsclub.org": {
-          "score": 1.47,
-          "seen": 1,
-          "last_seen": "2026-10-12T22:53:47+02:00",
-          "last_title": "East Windsor Sportsman's Club – EWSC",
-          "last_provider": "bing-web"
         }
       },
-      "current_source_count": 6,
+      "current_source_count": 9,
       "example_titles": {
         "news.google.com": [
           "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
           "Ob vrnitvi v košarkarski hram Slovenija z 31 točkami Prepeliča ugnala Latvijo - RTV SLO"
+        ],
+        "amazon.com": [
+          "Amazon.com: Video Display Glasses - Video Display Glasses / Televisions ...",
+          "Amazon Best Sellers: Best Video Display Glasses"
+        ],
+        "pcmag.com": [
+          "The Best Smart Glasses We've Tested for 2026"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-29T11:29:45+01:00",
+      "last_learning_run": "2026-11-29T11:30:36+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -286,11 +293,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 186117,
-          "last_seen": "2026-11-29T11:29:45+01:00",
-          "last_title": "Danes še končna odločitev o županih, v 45 slovenskih občinah znova na volišča - Dolenjskainfo.com",
+          "seen": 186135,
+          "last_seen": "2026-11-29T11:30:36+01:00",
+          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 570724,
+          "published": 570794,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "erome.com": {
@@ -441,17 +448,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 14,
+      "current_source_count": 18,
       "example_titles": {
         "news.google.com": [
-          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI",
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
-          "Petra Kerčmar s tem preusmerila pozornost nase: en mali detajl, o katerem danes govorijo vsi - Elle.si"
+          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
+          "Soočenje na Radiu Slovenija: Predstavniki parlamentarnih strank o varnosti doma in po svetu - rtvslo.si",
+          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T11:29:55+01:00",
+      "last_learning_run": "2026-11-29T11:30:47+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -547,11 +554,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 211935,
-          "last_seen": "2026-11-29T11:29:55+01:00",
-          "last_title": "Aktualno: Kako v Sloveniji zagotoviti zanesljivo oskrbo z električno energijo - Siol.net",
+          "seen": 211954,
+          "last_seen": "2026-11-29T11:30:47+01:00",
+          "last_title": "Od propada do ponosa Slovenije: čez mitnico je šlo vse, od soli do žafrana - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 344071,
+          "published": 344096,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -639,7 +646,7 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 20,
+      "current_source_count": 19,
       "example_titles": {
         "news.google.com": [
           "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
