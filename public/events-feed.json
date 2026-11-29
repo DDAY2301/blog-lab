@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:57:47+01:00",
+  "updatedAt": "2026-11-29T02:23:40+01:00",
   "status": "partial",
   "sourcesChecked": [
     "Kino Šiška",
@@ -86,16 +86,6 @@
       "status": "confirmed",
       "lastCheckedAt": "2026-10-18T07:22:00+02:00",
       "description": "The month-long culinary festival begins on 1 November across Ljubljana, with individual tastings, menus and workshops announced separately. Prices and accessibility vary by participating venue."
-    },
-    {
-      "title": "Eclypse + VLAD YAKI (UA)",
-      "url": "https://www.klub-k4.si/",
-      "source": "Klub K4",
-      "type": "Club · elektronika",
-      "place": "Klub K4 · Ljubljana",
-      "startAt": "2026-11-28T23:00:00+01:00",
-      "endAt": "",
-      "id": "event-05-eclypse-vlad-yaki-ua"
     },
     {
       "title": "OJAČEVALNICA – TRETJA DELAVNICA",
