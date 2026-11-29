@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T21:39:35+01:00",
-  "loop_count": 8796,
+  "updated_at": "2026-11-29T21:40:24+01:00",
+  "loop_count": 8797,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T21:39:12+01:00",
+      "last_learning_run": "2026-11-29T21:40:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -100,11 +100,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 154056,
-          "last_seen": "2026-11-29T21:39:12+01:00",
+          "seen": 154064,
+          "last_seen": "2026-11-29T21:40:04+01:00",
           "last_title": "Dejan Obrez: Presenečenje na svetovnem prvenstvu lahko pripravi Belgija, Kane je pravi stroj za gol - rtvslo.si",
           "last_provider": "google-news-si",
-          "published": 535495,
+          "published": 535560,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "amazon.com": {
@@ -227,25 +227,20 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 12,
+      "current_source_count": 9,
       "example_titles": {
-        "mlb.com": [
-          "Líderes Individuales de Estadísticas de Bateo de los Red Sox del 2026",
-          "Red Sox Scores: Scoreboard, Results and Highlights"
-        ],
         "news.google.com": [
           "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
           "Kozamernik: \"Rekli smo, da želimo rasti skozi turnir, in to je bila danes dobra prva stopnička\" - RTV SLO",
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com"
         ],
-        "baseballsavant.mlb.com": [
-          "Boston Red Sox Statcast, Visuals & Advanced Metrics | MLB.com",
-          "Marcelo Mayer Stats: Statcast, Visuals & Advanced Metrics"
+        "netflix.com": [
+          "Holiday Movies"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-29T21:39:24+01:00",
+      "last_learning_run": "2026-11-29T21:40:14+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -294,11 +289,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 189758,
-          "last_seen": "2026-11-29T21:39:24+01:00",
-          "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
-          "last_provider": "google-news-global",
-          "published": 587944,
+          "seen": 189776,
+          "last_seen": "2026-11-29T21:40:14+01:00",
+          "last_title": "Zoran Stevanović: Podpisali in overili smo izjavo, da z Janšo ne bomo šli v koalicijo. Druge možnosti so še odprte - Večer",
+          "last_provider": "google-news-si",
+          "published": 588014,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -456,17 +451,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 13,
+      "current_source_count": 18,
       "example_titles": {
         "news.google.com": [
-          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI",
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
-          "Prvo soočenje mnenj: Naj bo socialna pomoč pogojena z družbenokoristnim delom? - RTV SLO"
+          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
+          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
+          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T21:39:35+01:00",
+      "last_learning_run": "2026-11-29T21:40:24+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -575,12 +570,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
-          "seen": 215822,
-          "last_seen": "2026-11-29T21:39:35+01:00",
-          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
-          "last_provider": "google-news-global",
-          "published": 350221,
+          "score": 2.506,
+          "seen": 215843,
+          "last_seen": "2026-11-29T21:40:24+01:00",
+          "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
+          "last_provider": "google-news-si",
+          "published": 350246,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -654,17 +649,12 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 17,
+      "current_source_count": 21,
       "example_titles": {
         "news.google.com": [
-          "Aktualno: Kako v Sloveniji zagotoviti zanesljivo oskrbo z električno energijo - Siol.net",
-          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
-          "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
-        ],
-        "baseball-reference.com": [
-          "1981 Major League Baseball Regular Season Standings | Baseball-Reference.com",
-          "2017 Major League Baseball Regular Season Standings | Baseball-Reference.com",
-          "1982 Major League Baseball Regular Season Standings | Baseball-Reference.com"
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
+          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
         ]
       }
     }
