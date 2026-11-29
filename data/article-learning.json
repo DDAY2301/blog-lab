@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T22:56:36+01:00",
-  "loop_count": 8826,
+  "updated_at": "2026-11-29T22:57:54+01:00",
+  "loop_count": 8827,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T22:56:16+01:00",
+      "last_learning_run": "2026-11-29T22:57:35+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -100,11 +100,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 154269,
-          "last_seen": "2026-11-29T22:56:16+01:00",
+          "seen": 154275,
+          "last_seen": "2026-11-29T22:57:35+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 537445,
+          "published": 537510,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "amazon.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-29T22:56:26+01:00",
+      "last_learning_run": "2026-11-29T22:57:45+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -286,11 +286,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 190189,
-          "last_seen": "2026-11-29T22:56:26+01:00",
+          "seen": 190202,
+          "last_seen": "2026-11-29T22:57:45+01:00",
           "last_title": "Brskali tudi po računih žene pomembnega politika: \"To je svinjarija prve vrste\" - N1 Slovenija",
           "last_provider": "google-news-global",
-          "published": 590044,
+          "published": 590114,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -458,7 +458,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T22:56:36+01:00",
+      "last_learning_run": "2026-11-29T22:57:54+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -568,11 +568,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 216312,
-          "last_seen": "2026-11-29T22:56:36+01:00",
+          "seen": 216325,
+          "last_seen": "2026-11-29T22:57:54+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 350971,
+          "published": 350996,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -653,8 +653,8 @@
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
           "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
         ],
-        "breenslandscape.com": [
-          "West Bloomfield Landscape Supply – Breen’s"
+        "pcmag.com": [
+          "The Best Dash Cams We've Tested for 2026"
         ]
       }
     }
