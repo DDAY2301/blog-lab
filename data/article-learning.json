@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T19:01:15+01:00",
-  "loop_count": 8732,
+  "updated_at": "2026-11-29T19:10:32+01:00",
+  "loop_count": 8733,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T19:00:53+01:00",
+      "last_learning_run": "2026-11-29T19:10:12+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -50,9 +50,9 @@
       ],
       "source_health": {
         "lonelyplanet.com": {
-          "score": 24.64,
-          "seen": 32,
-          "last_seen": "2026-11-29T18:12:41+01:00",
+          "score": 25.41,
+          "seen": 33,
+          "last_seen": "2026-11-29T19:10:12+01:00",
           "last_title": "11 Things to Know Before Traveling to Slovenia - Lonely Planet",
           "last_provider": "bing-web"
         },
@@ -93,11 +93,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 153605,
-          "last_seen": "2026-11-29T19:00:53+01:00",
-          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
-          "last_provider": "google-news-global",
-          "published": 531335,
+          "seen": 153611,
+          "last_seen": "2026-11-29T19:10:12+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "last_provider": "google-news-si",
+          "published": 531400,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "amazon.com": {
@@ -229,6 +229,9 @@
       },
       "current_source_count": 7,
       "example_titles": {
+        "lonelyplanet.com": [
+          "11 Things to Know Before Traveling to Slovenia - Lonely Planet"
+        ],
         "news.google.com": [
           "Veleslalom v Killingtonu: Mikaela Shiffrin z odlično vožnjo na prvo mesto - RTV SLO",
           "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
@@ -237,7 +240,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-29T19:01:03+01:00",
+      "last_learning_run": "2026-11-29T19:10:22+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -286,11 +289,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 188791,
-          "last_seen": "2026-11-29T19:01:03+01:00",
+          "seen": 188804,
+          "last_seen": "2026-11-29T19:10:22+01:00",
           "last_title": "Danes še končna odločitev o županih, v 45 slovenskih občinah znova na volišča - Dolenjskainfo.com",
           "last_provider": "google-news-si",
-          "published": 583464,
+          "published": 583534,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -452,13 +455,13 @@
       "example_titles": {
         "news.google.com": [
           "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI",
-          "Grad z najvišjo volilno udeležbo v Sloveniji, Lendava najnižja v Pomurju - Sobotainfo.com",
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
+          "Danes se je začelo zbiranje 40.000 podpisov za referendum proti politični policiji - CNVOS"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T19:01:15+01:00",
+      "last_learning_run": "2026-11-29T19:10:32+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -561,11 +564,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 214830,
-          "last_seen": "2026-11-29T19:01:15+01:00",
+          "seen": 214850,
+          "last_seen": "2026-11-29T19:10:32+01:00",
           "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
           "last_provider": "google-news-si",
-          "published": 348621,
+          "published": 348646,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
