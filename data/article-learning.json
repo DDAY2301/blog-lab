@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T13:57:51+01:00",
-  "loop_count": 8608,
+  "updated_at": "2026-11-29T13:59:07+01:00",
+  "loop_count": 8609,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T13:57:31+01:00",
+      "last_learning_run": "2026-11-29T13:58:23+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -97,7 +97,7 @@
           "last_seen": "2026-11-29T13:57:31+01:00",
           "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
           "last_provider": "google-news-global",
-          "published": 523275,
+          "published": 523340,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "amazon.com": {
@@ -227,17 +227,19 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 6,
+      "current_source_count": 3,
       "example_titles": {
-        "news.google.com": [
-          "Veleslalom v Killingtonu: Mikaela Shiffrin z odlično vožnjo na prvo mesto - RTV SLO",
-          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
-          "Ob vrnitvi v košarkarski hram Slovenija z 31 točkami Prepeliča ugnala Latvijo - RTV SLO"
+        "youtube.com": [
+          "How to Do Mountain Climbers | The Right Way | Well+Good",
+          "How to Do a Mountain Climber | Boot Camp Workout - YouTube"
+        ],
+        "wikihow.fitness": [
+          "How to Do Mountain Climbers: 12 Steps (with Pictures) - wikiHow Fitness"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-29T13:57:41+01:00",
+      "last_learning_run": "2026-11-29T13:58:39+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -290,7 +292,7 @@
           "last_seen": "2026-11-29T13:57:41+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 574784,
+          "published": 574854,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "erome.com": {
@@ -448,17 +450,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 18,
-      "example_titles": {
-        "news.google.com": [
-          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
-          "Soočenje na Radiu Slovenija: Predstavniki parlamentarnih strank o varnosti doma in po svetu - rtvslo.si",
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T13:57:51+01:00",
+      "last_learning_run": "2026-11-29T13:59:07+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -560,12 +556,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 212808,
           "last_seen": "2026-11-29T13:57:51+01:00",
           "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
           "last_provider": "google-news-si",
-          "published": 345521,
+          "published": 345546,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -646,12 +642,10 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 20,
+      "current_source_count": 1,
       "example_titles": {
-        "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+        "pizzapielooza.com": [
+          "Pizza Pie Looza - Nevada, Iowa Main Street"
         ]
       }
     }
