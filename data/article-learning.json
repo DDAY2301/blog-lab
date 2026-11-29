@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T12:58:11+01:00",
-  "loop_count": 8585,
+  "updated_at": "2026-11-29T12:59:33+01:00",
+  "loop_count": 8586,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T12:57:51+01:00",
+      "last_learning_run": "2026-11-29T12:59:15+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -93,11 +93,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 152646,
-          "last_seen": "2026-11-29T12:57:02+01:00",
+          "seen": 152653,
+          "last_seen": "2026-11-29T12:59:15+01:00",
           "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
           "last_provider": "google-news-global",
-          "published": 521780,
+          "published": 521845,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "amazon.com": {
@@ -227,18 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 2,
+      "current_source_count": 7,
       "example_titles": {
-        "dictionary.com": [
-          "DISTRESS Definition & Meaning | Dictionary.com"
-        ],
-        "dictionary.apa.org": [
-          "distress – APA Dictionary of Psychology"
+        "news.google.com": [
+          "Veleslalom v Killingtonu: Mikaela Shiffrin z odlično vožnjo na prvo mesto - RTV SLO",
+          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
+          "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-29T12:58:00+01:00",
+      "last_learning_run": "2026-11-29T12:59:24+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -287,11 +286,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 186647,
-          "last_seen": "2026-11-29T12:57:12+01:00",
-          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
+          "seen": 186662,
+          "last_seen": "2026-11-29T12:59:24+01:00",
+          "last_title": "Danes še končna odločitev o županih, v 45 slovenskih občinah znova na volišča - Dolenjskainfo.com",
           "last_provider": "google-news-si",
-          "published": 573174,
+          "published": 573244,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "erome.com": {
@@ -449,15 +448,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 1,
+      "current_source_count": 15,
       "example_titles": {
-        "about.google": [
-          "About Google: History, office locations, commitments, initiatives"
+        "news.google.com": [
+          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
+          "Petra Kerčmar s tem preusmerila pozornost nase: en mali detajl, o katerem danes govorijo vsi - Elle.si"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T12:58:11+01:00",
+      "last_learning_run": "2026-11-29T12:59:33+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -552,12 +553,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.502,
-          "seen": 212445,
-          "last_seen": "2026-11-29T12:57:23+01:00",
-          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
-          "last_provider": "google-news-global",
-          "published": 344946,
+          "score": 2.506,
+          "seen": 212464,
+          "last_seen": "2026-11-29T12:59:33+01:00",
+          "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
+          "last_provider": "google-news-si",
+          "published": 344971,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -645,13 +646,12 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 2,
+      "current_source_count": 19,
       "example_titles": {
-        "halfords.com": [
-          "Halfords Toe Clip & Straps | Halfords UK"
-        ],
-        "everbiker.com": [
-          "How to Use Toe Clips: A Professional Guide"
+        "news.google.com": [
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
+          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
         ]
       }
     }
