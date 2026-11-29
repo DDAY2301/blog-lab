@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T09:45:46+01:00",
-  "loop_count": 8502,
+  "updated_at": "2026-11-29T09:55:28+01:00",
+  "loop_count": 8503,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T09:45:25+01:00",
+      "last_learning_run": "2026-11-29T09:55:06+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -90,7 +90,7 @@
           "last_seen": "2026-11-29T09:45:25+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 516385,
+          "published": 516450,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "wallpaperaccess.com": {
@@ -227,20 +227,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 7,
-      "example_titles": {
-        "lonelyplanet.com": [
-          "11 Things to Know Before Traveling to Slovenia - Lonely Planet"
-        ],
-        "news.google.com": [
-          "Veleslalom v Killingtonu: Mikaela Shiffrin z odlično vožnjo na prvo mesto - RTV SLO",
-          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
-          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "politika": {
-      "last_learning_run": "2026-11-29T09:45:35+01:00",
+      "last_learning_run": "2026-11-29T09:55:17+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -293,7 +284,7 @@
           "last_seen": "2026-11-29T09:45:35+01:00",
           "last_title": "Danes še končna odločitev o županih, v 45 slovenskih občinah znova na volišča - Dolenjskainfo.com",
           "last_provider": "google-news-si",
-          "published": 567364,
+          "published": 567434,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "erome.com": {
@@ -380,6 +371,13 @@
           "last_title": "Animal Kingdom Rides and Attractions: The Complete 2026 Guide | Magic in the Planning",
           "last_provider": "bing-web"
         },
+        "mulhearnfuneralhome.com": {
+          "score": 0.945,
+          "seen": 1,
+          "last_seen": "2026-11-29T09:55:17+01:00",
+          "last_title": "Kenneth Don Pilgreen Obituary Jan 3, 2026 - Mulhearn Funeral Home",
+          "last_provider": "bing-web"
+        },
         "calculator.net": {
           "score": 0.805,
           "seen": 1,
@@ -430,17 +428,15 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 15,
+      "current_source_count": 1,
       "example_titles": {
-        "news.google.com": [
-          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI",
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
-          "Petra Kerčmar s tem preusmerila pozornost nase: en mali detajl, o katerem danes govorijo vsi - Elle.si"
+        "mulhearnfuneralhome.com": [
+          "Kenneth Don Pilgreen Obituary Jan 3, 2026 - Mulhearn Funeral Home"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T09:45:46+01:00",
+      "last_learning_run": "2026-11-29T09:55:28+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -535,12 +531,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 211287,
           "last_seen": "2026-11-29T09:45:46+01:00",
           "last_title": "Aktualno: Kako v Sloveniji zagotoviti zanesljivo oskrbo z električno energijo - Siol.net",
           "last_provider": "google-news-si",
-          "published": 342871,
+          "published": 342896,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -628,12 +624,13 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 20,
+      "current_source_count": 2,
       "example_titles": {
-        "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+        "vclock.com": [
+          "Online Timer - Countdown - vClock"
+        ],
+        "translate.google.com": [
+          "Khám phá thế giới và giao tiếp bằng nhiều ngôn ngữ"
         ]
       }
     }
