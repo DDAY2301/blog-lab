@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T12:59:33+01:00",
-  "loop_count": 8586,
+  "updated_at": "2026-11-29T13:00:20+01:00",
+  "loop_count": 8587,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T12:59:15+01:00",
+      "last_learning_run": "2026-11-29T12:59:59+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -50,9 +50,9 @@
       ],
       "source_health": {
         "lonelyplanet.com": {
-          "score": 15.4,
-          "seen": 20,
-          "last_seen": "2026-11-29T12:44:12+01:00",
+          "score": 16.17,
+          "seen": 21,
+          "last_seen": "2026-11-29T12:59:59+01:00",
           "last_title": "11 Things to Know Before Traveling to Slovenia - Lonely Planet",
           "last_provider": "bing-web"
         },
@@ -93,11 +93,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 152653,
-          "last_seen": "2026-11-29T12:59:15+01:00",
-          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
-          "last_provider": "google-news-global",
-          "published": 521845,
+          "seen": 152659,
+          "last_seen": "2026-11-29T12:59:59+01:00",
+          "last_title": "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
+          "last_provider": "google-news-si",
+          "published": 521910,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "amazon.com": {
@@ -229,6 +229,9 @@
       },
       "current_source_count": 7,
       "example_titles": {
+        "lonelyplanet.com": [
+          "11 Things to Know Before Traveling to Slovenia - Lonely Planet"
+        ],
         "news.google.com": [
           "Veleslalom v Killingtonu: Mikaela Shiffrin z odlično vožnjo na prvo mesto - RTV SLO",
           "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
@@ -237,7 +240,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-29T12:59:24+01:00",
+      "last_learning_run": "2026-11-29T13:00:08+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -286,11 +289,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 186662,
-          "last_seen": "2026-11-29T12:59:24+01:00",
+          "seen": 186677,
+          "last_seen": "2026-11-29T13:00:08+01:00",
           "last_title": "Danes še končna odločitev o županih, v 45 slovenskih občinah znova na volišča - Dolenjskainfo.com",
           "last_provider": "google-news-si",
-          "published": 573244,
+          "published": 573314,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "erome.com": {
@@ -458,7 +461,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T12:59:33+01:00",
+      "last_learning_run": "2026-11-29T13:00:20+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -554,11 +557,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 212464,
-          "last_seen": "2026-11-29T12:59:33+01:00",
+          "seen": 212483,
+          "last_seen": "2026-11-29T13:00:20+01:00",
           "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 344971,
+          "published": 344996,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
