@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T21:40:24+01:00",
-  "loop_count": 8797,
+  "updated_at": "2026-11-29T21:41:15+01:00",
+  "loop_count": 8798,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T21:40:04+01:00",
+      "last_learning_run": "2026-11-29T21:40:54+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -100,11 +100,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 154064,
-          "last_seen": "2026-11-29T21:40:04+01:00",
-          "last_title": "Dejan Obrez: Presenečenje na svetovnem prvenstvu lahko pripravi Belgija, Kane je pravi stroj za gol - rtvslo.si",
+          "seen": 154070,
+          "last_seen": "2026-11-29T21:40:54+01:00",
+          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 535560,
+          "published": 535625,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "amazon.com": {
@@ -227,20 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 6,
       "example_titles": {
         "news.google.com": [
-          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
-          "Kozamernik: \"Rekli smo, da želimo rasti skozi turnir, in to je bila danes dobra prva stopnička\" - RTV SLO",
-          "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com"
-        ],
-        "netflix.com": [
-          "Holiday Movies"
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
+          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
+          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-29T21:40:14+01:00",
+      "last_learning_run": "2026-11-29T21:41:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -289,11 +286,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 189776,
-          "last_seen": "2026-11-29T21:40:14+01:00",
-          "last_title": "Zoran Stevanović: Podpisali in overili smo izjavo, da z Janšo ne bomo šli v koalicijo. Druge možnosti so še odprte - Večer",
+          "seen": 189792,
+          "last_seen": "2026-11-29T21:41:04+01:00",
+          "last_title": "Legendarni slovenski politik bi danes praznoval 90 let, a se je njegova pot prehitro tragično končala - Metropolitan.si",
           "last_provider": "google-news-si",
-          "published": 588014,
+          "published": 588084,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -451,17 +448,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 18,
+      "current_source_count": 16,
       "example_titles": {
         "news.google.com": [
           "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
           "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
-          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
+          "Odnosi z Izraelom: diplomacija ne sme biti izgovor za normalizacijo zločinov - Dnevnik"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T21:40:24+01:00",
+      "last_learning_run": "2026-11-29T21:41:15+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -570,12 +567,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
-          "seen": 215843,
-          "last_seen": "2026-11-29T21:40:24+01:00",
-          "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
-          "last_provider": "google-news-si",
-          "published": 350246,
+          "score": 2.505,
+          "seen": 215850,
+          "last_seen": "2026-11-29T21:41:15+01:00",
+          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
+          "last_provider": "google-news-global",
+          "published": 350271,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -649,12 +646,12 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 21,
+      "current_source_count": 7,
       "example_titles": {
         "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+          "Njegovo praznično pravljico pozna vsa Slovenija, zdaj je sprejel odločitev, ki bo presenetila mnoge - Ptujinfo.com",
+          "MESEC: \"Danes so dovoljene sanje, jutri je pa delovni ponedeljek\" - Regional Obala",
+          "Deset let po sprejetju Nove urbane agende: Kje je danes Slovenija? - Portal GOV.SI"
         ]
       }
     }
