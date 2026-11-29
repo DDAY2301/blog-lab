@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T18:11:54+01:00",
-  "loop_count": 8710,
+  "updated_at": "2026-11-29T18:13:03+01:00",
+  "loop_count": 8711,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T18:11:26+01:00",
+      "last_learning_run": "2026-11-29T18:12:41+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -50,9 +50,9 @@
       ],
       "source_health": {
         "lonelyplanet.com": {
-          "score": 23.87,
-          "seen": 31,
-          "last_seen": "2026-11-29T17:58:08+01:00",
+          "score": 24.64,
+          "seen": 32,
+          "last_seen": "2026-11-29T18:12:41+01:00",
           "last_title": "11 Things to Know Before Traveling to Slovenia - Lonely Planet",
           "last_provider": "bing-web"
         },
@@ -93,11 +93,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 153456,
-          "last_seen": "2026-11-29T18:11:26+01:00",
-          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
+          "seen": 153462,
+          "last_seen": "2026-11-29T18:12:41+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 529905,
+          "published": 529970,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "amazon.com": {
@@ -229,15 +229,18 @@
       },
       "current_source_count": 7,
       "example_titles": {
+        "lonelyplanet.com": [
+          "11 Things to Know Before Traveling to Slovenia - Lonely Planet"
+        ],
         "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
+          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
+          "Kozamernik: \"Rekli smo, da želimo rasti skozi turnir, in to je bila danes dobra prva stopnička\" - RTV SLO",
+          "Ob vrnitvi v košarkarski hram Slovenija z 31 točkami Prepeliča ugnala Latvijo - RTV SLO"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-29T18:11:37+01:00",
+      "last_learning_run": "2026-11-29T18:12:52+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -286,11 +289,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 188463,
-          "last_seen": "2026-11-29T18:11:37+01:00",
+          "seen": 188476,
+          "last_seen": "2026-11-29T18:12:52+01:00",
           "last_title": "Danes še končna odločitev o županih, v 45 slovenskih občinah znova na volišča - Dolenjskainfo.com",
           "last_provider": "google-news-si",
-          "published": 581924,
+          "published": 581994,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -458,7 +461,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T18:11:54+01:00",
+      "last_learning_run": "2026-11-29T18:13:03+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -491,16 +494,16 @@
       ],
       "source_health": {
         "lonelyplanet.com": {
-          "score": 89.67,
-          "seen": 61,
-          "last_seen": "2026-11-29T17:30:18+01:00",
+          "score": 91.14,
+          "seen": 62,
+          "last_seen": "2026-11-29T18:13:03+01:00",
           "last_title": "11 Things to Know Before Traveling to Slovenia - Lonely Planet",
           "last_provider": "bing-web"
         },
         "britannica.com": {
-          "score": 30.135,
-          "seen": 123,
-          "last_seen": "2026-11-29T17:30:18+01:00",
+          "score": 30.38,
+          "seen": 124,
+          "last_seen": "2026-11-29T18:13:03+01:00",
           "last_title": "Slovenia | History, Geography, & People | Britannica",
           "last_provider": "bing-web"
         },
@@ -560,12 +563,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
-          "seen": 214471,
-          "last_seen": "2026-11-29T18:11:54+01:00",
-          "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
-          "last_provider": "google-news-si",
-          "published": 348071,
+          "score": 2.505,
+          "seen": 214483,
+          "last_seen": "2026-11-29T18:13:03+01:00",
+          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
+          "last_provider": "google-news-global",
+          "published": 348096,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -646,12 +649,18 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 20,
+      "current_source_count": 14,
       "example_titles": {
+        "lonelyplanet.com": [
+          "11 Things to Know Before Traveling to Slovenia - Lonely Planet"
+        ],
+        "britannica.com": [
+          "Slovenia | History, Geography, & People | Britannica"
+        ],
         "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
+          "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik",
+          "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov"
         ]
       }
     }
