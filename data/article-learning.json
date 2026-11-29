@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T10:10:44+01:00",
-  "loop_count": 8509,
+  "updated_at": "2026-11-29T10:11:41+01:00",
+  "loop_count": 8510,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T10:10:24+01:00",
+      "last_learning_run": "2026-11-29T10:11:09+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -85,12 +85,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.502,
-          "seen": 152187,
-          "last_seen": "2026-11-29T10:10:24+01:00",
-          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
-          "last_provider": "google-news-si",
-          "published": 516840,
+          "score": 2.498,
+          "seen": 152188,
+          "last_seen": "2026-11-29T10:11:09+01:00",
+          "last_title": "Lakersi trenirali v Stožicah, obiskali Ljubljanski grad in se zapeljali po Ljubljanici - RTV SLO",
+          "last_provider": "google-news-global",
+          "published": 516905,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "wallpaperaccess.com": {
@@ -170,6 +170,13 @@
           "last_title": "10 Must-Watch YouTube Channels for ESL Learners | EnglishClub",
           "last_provider": "bing-web"
         },
+        "community.norton.com": {
+          "score": 1.536,
+          "seen": 3,
+          "last_seen": "2026-11-29T10:11:09+01:00",
+          "last_title": "Norton Family can be easily bypassed",
+          "last_provider": "bing-web"
+        },
         "nike.com": {
           "score": 1.494,
           "seen": 2,
@@ -218,26 +225,25 @@
           "last_seen": "2026-10-12T22:53:47+02:00",
           "last_title": "East Windsor Sportsman's Club – EWSC",
           "last_provider": "bing-web"
-        },
-        "livesoccertv.com": {
-          "score": 1.47,
-          "seen": 1,
-          "last_seen": "2026-11-28T20:12:50+01:00",
-          "last_title": "Live Soccer TV - Streaming and TV Schedule, Live Football Scores, Fixtures, Tables, Results, News, Video Highlights",
-          "last_provider": "bing-web"
         }
       },
-      "current_source_count": 7,
+      "current_source_count": 5,
       "example_titles": {
         "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
+          "Lakersi trenirali v Stožicah, obiskali Ljubljanski grad in se zapeljali po Ljubljanici - RTV SLO"
+        ],
+        "community.norton.com": [
+          "VPN NORTON et portail ORANGE",
+          "Norton secure VPN et l'acces à Orange",
+          "Norton Family can be easily bypassed"
+        ],
+        "learn.microsoft.com": [
+          "Microsoft Learn: Build with answers in reach"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-29T10:10:34+01:00",
+      "last_learning_run": "2026-11-29T10:11:20+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -286,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 185515,
-          "last_seen": "2026-11-29T10:10:34+01:00",
+          "seen": 185529,
+          "last_seen": "2026-11-29T10:11:20+01:00",
           "last_title": "Danes še končna odločitev o županih, v 45 slovenskih občinah znova na volišča - Dolenjskainfo.com",
           "last_provider": "google-news-si",
-          "published": 567854,
+          "published": 567924,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "erome.com": {
@@ -434,7 +440,7 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 12,
+      "current_source_count": 14,
       "example_titles": {
         "news.google.com": [
           "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI",
@@ -444,7 +450,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T10:10:44+01:00",
+      "last_learning_run": "2026-11-29T10:11:41+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -539,12 +545,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
-          "seen": 211395,
-          "last_seen": "2026-11-29T10:10:44+01:00",
-          "last_title": "Aktualno: Kako v Sloveniji zagotoviti zanesljivo oskrbo z električno energijo - Siol.net",
-          "last_provider": "google-news-si",
-          "published": 343046,
+          "score": 2.505,
+          "seen": 211402,
+          "last_seen": "2026-11-29T10:11:41+01:00",
+          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
+          "last_provider": "google-news-global",
+          "published": 343071,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -632,12 +638,16 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 20,
+      "current_source_count": 9,
       "example_titles": {
         "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+          "Slovenija danes znova na voliščih: v 45 občinah odločajo o županih, kdaj bodo znani rezultati? - NaDlani.si",
+          "Veleslalom v Killingtonu: Mikaela Shiffrin z odlično vožnjo na prvo mesto - RTV SLO",
+          "Deset let po sprejetju Nove urbane agende: Kje je danes Slovenija? - Portal GOV.SI"
+        ],
+        "scripps.org": [
+          "Scripps Memorial Hospital Encinitas - Address and Parking",
+          "Scripps Clinic Encinitas - 326 Santa Fe - Address and Phone"
         ]
       }
     }
