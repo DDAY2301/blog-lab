@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-29T12:15:23+01:00",
-  "loop_count": 8568,
+  "updated_at": "2026-11-29T12:16:06+01:00",
+  "loop_count": 8569,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-29T12:15:01+01:00",
+      "last_learning_run": "2026-11-29T12:15:46+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -93,11 +93,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 152540,
-          "last_seen": "2026-11-29T12:15:01+01:00",
-          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
-          "last_provider": "google-news-si",
-          "published": 520675,
+          "seen": 152547,
+          "last_seen": "2026-11-29T12:15:46+01:00",
+          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
+          "last_provider": "google-news-global",
+          "published": 520740,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "amazon.com": {
@@ -227,12 +227,8 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 8,
+      "current_source_count": 7,
       "example_titles": {
-        "aarp.org": [
-          "8 Social Security Services You May Not Know About",
-          "A Survivor Benefit Checklist for Spouses"
-        ],
         "news.google.com": [
           "Veleslalom v Killingtonu: Mikaela Shiffrin z odlično vožnjo na prvo mesto - RTV SLO",
           "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
@@ -241,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-29T12:15:13+01:00",
+      "last_learning_run": "2026-11-29T12:15:56+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -290,11 +286,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 186389,
-          "last_seen": "2026-11-29T12:15:13+01:00",
+          "seen": 186407,
+          "last_seen": "2026-11-29T12:15:56+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 571984,
+          "published": 572054,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "erome.com": {
@@ -455,7 +451,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-29T12:15:23+01:00",
+      "last_learning_run": "2026-11-29T12:16:06+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -488,16 +484,16 @@
       ],
       "source_health": {
         "lonelyplanet.com": {
-          "score": 57.33,
-          "seen": 39,
-          "last_seen": "2026-11-29T11:58:34+01:00",
+          "score": 58.8,
+          "seen": 40,
+          "last_seen": "2026-11-29T12:16:06+01:00",
           "last_title": "11 Things to Know Before Traveling to Slovenia - Lonely Planet",
           "last_provider": "bing-web"
         },
         "britannica.com": {
-          "score": 24.745,
-          "seen": 101,
-          "last_seen": "2026-11-29T11:58:34+01:00",
+          "score": 24.99,
+          "seen": 102,
+          "last_seen": "2026-11-29T12:16:06+01:00",
           "last_title": "Slovenia | History, Geography, & People | Britannica",
           "last_provider": "bing-web"
         },
@@ -550,12 +546,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
-          "seen": 212186,
-          "last_seen": "2026-11-29T12:15:23+01:00",
-          "last_title": "Od propada do ponosa Slovenije: čez mitnico je šlo vse, od soli do žafrana - Dnevnik",
-          "last_provider": "google-news-si",
-          "published": 344521,
+          "score": 2.505,
+          "seen": 212197,
+          "last_seen": "2026-11-29T12:16:06+01:00",
+          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
+          "last_provider": "google-news-global",
+          "published": 344546,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -643,12 +639,18 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 19,
+      "current_source_count": 13,
       "example_titles": {
+        "lonelyplanet.com": [
+          "11 Things to Know Before Traveling to Slovenia - Lonely Planet"
+        ],
+        "britannica.com": [
+          "Slovenia | History, Geography, & People | Britannica"
+        ],
         "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+          "Slovenija danes znova na voliščih: v 45 občinah odločajo o županih, kdaj bodo znani rezultati? - NaDlani.si",
+          "Veleslalom v Killingtonu: Mikaela Shiffrin z odlično vožnjo na prvo mesto - RTV SLO",
+          "Danes oblačno z občasnimi padavinami, v noči na četrtek ponekod sneg do nižin - N1 Slovenija"
         ]
       }
     }
