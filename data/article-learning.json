@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-30T22:30:56+01:00",
-  "loop_count": 9278,
+  "updated_at": "2026-11-30T22:41:35+01:00",
+  "loop_count": 9279,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-30T22:30:27+01:00",
+      "last_learning_run": "2026-11-30T22:41:13+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -114,11 +114,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 157584,
-          "last_seen": "2026-11-30T22:30:27+01:00",
-          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "seen": 157592,
+          "last_seen": "2026-11-30T22:41:13+01:00",
+          "last_title": "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "last_provider": "google-news-si",
-          "published": 566825,
+          "published": 566890,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -230,21 +230,14 @@
       "current_source_count": 8,
       "example_titles": {
         "news.google.com": [
-          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
-          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
-        ],
-        "youtube.com": [
-          "2006 February 1 & 2 - Valentino Rossi test Ferrari F2004 ...",
-          "Valentino Rossi Tests The F1 2006 Ferrari Onboard at Misano"
-        ],
-        "gazzetta.it": [
-          "Gazzetta dello Sport - Valencia: finalmente 10 giri per Rossi sulla Ferrari"
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
+          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
+          "Kot v sanjah: Slovenija že drugič v dveh tednih evropski prvak! (VIDEO) - Šport TV"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-30T22:30:42+01:00",
+      "last_learning_run": "2026-11-30T22:41:23+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +285,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 196975,
-          "last_seen": "2026-11-30T22:30:42+01:00",
-          "last_title": "Predsednik vlade Janez Janša se je danes v Lendavi srečal s predsednikom madžarske vlade Viktorjem Orbanom. - prava.si",
+          "seen": 196990,
+          "last_seen": "2026-11-30T22:41:23+01:00",
+          "last_title": "Tudi Maribor znova voli, v 45 občinah danes odločajo o prihodnjem županu - Mariborinfo.com",
           "last_provider": "google-news-si",
-          "published": 621684,
+          "published": 621754,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -458,13 +451,13 @@
       "example_titles": {
         "news.google.com": [
           "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
-          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI",
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
+          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-30T22:30:56+01:00",
+      "last_learning_run": "2026-11-30T22:41:35+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -574,11 +567,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 222950,
-          "last_seen": "2026-11-30T22:30:56+01:00",
+          "seen": 222960,
+          "last_seen": "2026-11-30T22:41:35+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 362271,
+          "published": 362296,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -652,15 +645,12 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 11,
+      "current_source_count": 10,
       "example_titles": {
         "news.google.com": [
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
           "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
-        ],
-        "ribeiraodasneves.net": [
-          "RibeiraoDasNeves.net - Feito por nevenses, para nevenses! Ribeirão das Neves"
         ]
       }
     }
