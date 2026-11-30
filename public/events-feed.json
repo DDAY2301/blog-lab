@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:43:36+01:00",
+  "updatedAt": "2026-11-30T09:40:09+01:00",
   "status": "partial",
   "sourcesChecked": [
     "Kino Šiška",
@@ -176,6 +176,16 @@
       "startAt": "2026-12-12T23:00:00+01:00",
       "endAt": "",
       "id": "event-14-k4-roza-go-go-galore"
+    },
+    {
+      "title": "OJAČEVALNICA: ZAKLJUČNI NASTOP",
+      "url": "https://www.galahala.com/",
+      "source": "Gala Hala",
+      "type": "Koncert · Metelkova",
+      "place": "Gala Hala · AKC Metelkova",
+      "startAt": "2026-12-14T17:00:00+01:00",
+      "endAt": "",
+      "id": "event-14-oja-evalnica-zaklju-ni-nastop"
     }
   ]
 }
