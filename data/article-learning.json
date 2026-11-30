@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-30T21:44:44+01:00",
-  "loop_count": 9259,
+  "updated_at": "2026-11-30T21:46:24+01:00",
+  "loop_count": 9260,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-30T21:44:25+01:00",
+      "last_learning_run": "2026-11-30T21:46:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -114,11 +114,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 157445,
-          "last_seen": "2026-11-30T21:44:25+01:00",
+          "seen": 157453,
+          "last_seen": "2026-11-30T21:46:04+01:00",
           "last_title": "Pozor, vozniki: Danes bodo zaradi kolesarske dirke veljale obsežne zapore cest - Delo.si",
           "last_provider": "google-news-si",
-          "published": 565590,
+          "published": 565655,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-30T21:44:35+01:00",
+      "last_learning_run": "2026-11-30T21:46:14+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -285,11 +285,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 196663,
-          "last_seen": "2026-11-30T21:44:35+01:00",
+          "seen": 196679,
+          "last_seen": "2026-11-30T21:46:14+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 620354,
+          "published": 620424,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-30T21:44:44+01:00",
+      "last_learning_run": "2026-11-30T21:46:24+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -567,11 +567,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 222628,
-          "last_seen": "2026-11-30T21:44:44+01:00",
+          "seen": 222649,
+          "last_seen": "2026-11-30T21:46:24+01:00",
           "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
           "last_provider": "google-news-si",
-          "published": 361796,
+          "published": 361821,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
