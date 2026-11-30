@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-30T17:55:48+01:00",
-  "loop_count": 9165,
+  "updated_at": "2026-11-30T17:56:39+01:00",
+  "loop_count": 9166,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-30T17:55:28+01:00",
+      "last_learning_run": "2026-11-30T17:56:18+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -118,7 +118,7 @@
           "last_seen": "2026-11-30T17:55:28+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 559480,
+          "published": 559545,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 7,
-      "example_titles": {
-        "news.google.com": [
-          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Veleslalom v Killingtonu: Mikaela Shiffrin z odlično vožnjo na prvo mesto - RTV SLO",
-          "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "politika": {
-      "last_learning_run": "2026-11-30T17:55:38+01:00",
+      "last_learning_run": "2026-11-30T17:56:29+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -289,7 +283,7 @@
           "last_seen": "2026-11-30T17:55:38+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 613774,
+          "published": 613844,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -411,6 +405,13 @@
           "last_title": "Kenneth Don Pilgreen Obituary Jan 3, 2026 - Mulhearn Funeral Home",
           "last_provider": "bing-web"
         },
+        "nyctourism.com": {
+          "score": 0.945,
+          "seen": 1,
+          "last_seen": "2026-11-30T17:56:29+01:00",
+          "last_title": "New York City Tourism + Conventions",
+          "last_provider": "bing-web"
+        },
         "sf.gov": {
           "score": 0.945,
           "seen": 1,
@@ -438,26 +439,20 @@
           "last_seen": "2026-11-27T21:25:46+01:00",
           "last_title": "Hobby Lobby Arts & Crafts Store",
           "last_provider": "bing-web"
-        },
-        "pro.imdb.com": {
-          "score": 0.805,
-          "seen": 1,
-          "last_seen": "2026-11-30T02:54:18+01:00",
-          "last_title": "IMDb | Help",
-          "last_provider": "bing-web"
         }
       },
-      "current_source_count": 17,
+      "current_source_count": 2,
       "example_titles": {
-        "news.google.com": [
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
-          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
+        "nyctourism.com": [
+          "New York City Tourism + Conventions"
+        ],
+        "nyc.gov": [
+          "Official Website of New York City Government - nyc.gov"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-30T17:55:48+01:00",
+      "last_learning_run": "2026-11-30T17:56:39+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -566,12 +561,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 221210,
           "last_seen": "2026-11-30T17:55:48+01:00",
           "last_title": "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing Magazin",
           "last_provider": "google-news-si",
-          "published": 359446,
+          "published": 359471,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -645,12 +640,11 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 20,
+      "current_source_count": 2,
       "example_titles": {
-        "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Ko so bile ZDA stare toliko kot danes Slovenija, so bile na robu razpada - Zanima.me"
+        "dps.texas.gov": [
+          "Driver License | Department of Public Safety",
+          "The Director's Staff | Department of Public Safety"
         ]
       }
     }
