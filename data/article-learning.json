@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-30T18:00:47+01:00",
-  "loop_count": 9170,
+  "updated_at": "2026-11-30T18:10:36+01:00",
+  "loop_count": 9171,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-30T18:00:22+01:00",
+      "last_learning_run": "2026-11-30T18:10:15+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -114,11 +114,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 156800,
-          "last_seen": "2026-11-30T18:00:22+01:00",
+          "seen": 156808,
+          "last_seen": "2026-11-30T18:10:15+01:00",
           "last_title": "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "last_provider": "google-news-si",
-          "published": 559805,
+          "published": 559870,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-30T18:00:33+01:00",
+      "last_learning_run": "2026-11-30T18:10:25+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -285,11 +285,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 195263,
-          "last_seen": "2026-11-30T18:00:33+01:00",
-          "last_title": "Predsednik vlade Janez Janša se je danes v Lendavi srečal s predsednikom madžarske vlade Viktorjem Orbanom. - prava.si",
-          "last_provider": "google-news-si",
-          "published": 614124,
+          "seen": 195278,
+          "last_seen": "2026-11-30T18:10:25+01:00",
+          "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
+          "last_provider": "google-news-global",
+          "published": 614194,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,7 +447,7 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 14,
+      "current_source_count": 15,
       "example_titles": {
         "news.google.com": [
           "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI",
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-30T18:00:47+01:00",
+      "last_learning_run": "2026-11-30T18:10:36+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -567,11 +567,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 221279,
-          "last_seen": "2026-11-30T18:00:47+01:00",
+          "seen": 221299,
+          "last_seen": "2026-11-30T18:10:36+01:00",
           "last_title": "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing Magazin",
           "last_provider": "google-news-si",
-          "published": 359571,
+          "published": 359596,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
