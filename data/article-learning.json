@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-30T16:56:30+01:00",
-  "loop_count": 9142,
+  "updated_at": "2026-11-30T16:57:48+01:00",
+  "loop_count": 9143,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-30T16:56:02+01:00",
+      "last_learning_run": "2026-11-30T16:57:24+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -114,11 +114,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 156607,
-          "last_seen": "2026-11-30T16:56:02+01:00",
+          "seen": 156614,
+          "last_seen": "2026-11-30T16:57:24+01:00",
           "last_title": "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "last_provider": "google-news-si",
-          "published": 557985,
+          "published": 558050,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-30T16:56:12+01:00",
+      "last_learning_run": "2026-11-30T16:57:36+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -285,11 +285,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 194832,
-          "last_seen": "2026-11-30T16:56:12+01:00",
-          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
+          "seen": 194848,
+          "last_seen": "2026-11-30T16:57:36+01:00",
+          "last_title": "Legendarni slovenski politik bi danes praznoval 90 let, a se je njegova pot prehitro tragično končala - Metropolitan.si",
           "last_provider": "google-news-si",
-          "published": 612164,
+          "published": 612234,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,7 +447,7 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 17,
+      "current_source_count": 16,
       "example_titles": {
         "news.google.com": [
           "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-30T16:56:30+01:00",
+      "last_learning_run": "2026-11-30T16:57:48+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -567,11 +567,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 220891,
-          "last_seen": "2026-11-30T16:56:30+01:00",
+          "seen": 220900,
+          "last_seen": "2026-11-30T16:57:48+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 358871,
+          "published": 358896,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -645,12 +645,15 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 10,
       "example_titles": {
         "news.google.com": [
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
           "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
+        ],
+        "chegg.com": [
+          "Get Math Help | Chegg.com"
         ]
       }
     }
