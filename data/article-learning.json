@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-30T15:10:43+01:00",
-  "loop_count": 9099,
+  "updated_at": "2026-11-30T15:12:11+01:00",
+  "loop_count": 9100,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-30T15:10:23+01:00",
+      "last_learning_run": "2026-11-30T15:11:47+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -38,9 +38,9 @@
         "lonelyplanet.com",
         "microsoft.com",
         "support.microsoft.com",
+        "amazon.com",
         "answers.com",
         "mlb.com",
-        "amazon.com",
         "aarp.org",
         "city-data.com",
         "news.google.com",
@@ -70,6 +70,13 @@
           "last_title": "Getting ready for the Windows 11 upgrade | Microsoft Support",
           "last_provider": "bing-web"
         },
+        "amazon.com": {
+          "score": 6.695,
+          "seen": 5,
+          "last_seen": "2026-11-30T15:11:47+01:00",
+          "last_title": "Amazon.com: Crock-Pot Programmable 6-Quart Slow Cooker with Sous Vide, Oat Milk | Removable Temp Probe, Precision Water-Bath Cooking, Programs 5 Minutes to 30 Hours, Auto Keep-Warm",
+          "last_provider": "bing-web"
+        },
         "answers.com": {
           "score": 6.387,
           "seen": 9,
@@ -82,13 +89,6 @@
           "seen": 7,
           "last_seen": "2026-11-30T10:45:34+01:00",
           "last_title": "Biggest surprises and disappointments so far, plus predictions from execs around MLB",
-          "last_provider": "bing-web"
-        },
-        "amazon.com": {
-          "score": 5.225,
-          "seen": 4,
-          "last_seen": "2026-11-30T07:58:21+01:00",
-          "last_title": "Amazon.com: Business Cards - Business Cards / Cards & Card Stock ...",
           "last_provider": "bing-web"
         },
         "aarp.org": {
@@ -107,11 +107,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 156305,
-          "last_seen": "2026-11-30T15:10:23+01:00",
+          "seen": 156313,
+          "last_seen": "2026-11-30T15:11:47+01:00",
           "last_title": "Dončiću se zaradi srbske glasbe dogaja to - Slovenija ve, kaj je dovolj ... - Ekipa",
           "last_provider": "google-news-si",
-          "published": 555190,
+          "published": 555255,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,22 +227,20 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 11,
+      "current_source_count": 9,
       "example_titles": {
+        "amazon.com": [
+          "Amazon.com: Crock-Pot Programmable 6-Quart Slow Cooker with Sous Vide, Oat Milk | Removable Temp Probe, Precision Water-Bath Cooking, Progra"
+        ],
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "Veleslalom v Killingtonu: Mikaela Shiffrin z odlično vožnjo na prvo mesto - RTV SLO",
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com"
-        ],
-        "thesaurus.com": [
-          "ULTIMATE Synonyms & Antonyms - 106 words | Thesaurus.com",
-          "BACKFIRE Synonyms & Antonyms - 25 words | Thesaurus.com",
-          "Refine Your Final Word With 10 Alternatives To “In Conclusion” | Thesaurus.com"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-30T15:10:33+01:00",
+      "last_learning_run": "2026-11-30T15:11:59+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -290,11 +288,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 194190,
-          "last_seen": "2026-11-30T15:10:33+01:00",
-          "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
-          "last_provider": "google-news-global",
-          "published": 609154,
+          "seen": 194207,
+          "last_seen": "2026-11-30T15:11:59+01:00",
+          "last_title": "Legendarni slovenski politik bi danes praznoval 90 let, a se je njegova pot prehitro tragično končala - Metropolitan.si",
+          "last_provider": "google-news-si",
+          "published": 609224,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -452,17 +450,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 14,
+      "current_source_count": 17,
       "example_titles": {
         "news.google.com": [
-          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI",
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
-          "Sonja Lokar: Če boste na dan volitev obsedeli doma, boste dobili tisto, česar nočete - Onaplus"
+          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
+          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
+          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-30T15:10:43+01:00",
+      "last_learning_run": "2026-11-30T15:12:11+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -571,12 +569,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
-          "seen": 220287,
-          "last_seen": "2026-11-30T15:10:43+01:00",
-          "last_title": "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing Magazin",
-          "last_provider": "google-news-si",
-          "published": 357796,
+          "score": 2.505,
+          "seen": 220296,
+          "last_seen": "2026-11-30T15:12:11+01:00",
+          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
+          "last_provider": "google-news-global",
+          "published": 357821,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -650,12 +648,12 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 20,
+      "current_source_count": 9,
       "example_titles": {
         "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Ko so bile ZDA stare toliko kot danes Slovenija, so bile na robu razpada - Zanima.me"
+          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
+          "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
         ]
       }
     }
