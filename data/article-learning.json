@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-30T17:30:03+01:00",
-  "loop_count": 9157,
+  "updated_at": "2026-11-30T17:30:58+01:00",
+  "loop_count": 9158,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-30T17:29:40+01:00",
+      "last_learning_run": "2026-11-30T17:30:32+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -114,11 +114,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 156713,
-          "last_seen": "2026-11-30T17:29:40+01:00",
-          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "seen": 156720,
+          "last_seen": "2026-11-30T17:30:32+01:00",
+          "last_title": "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "last_provider": "google-news-si",
-          "published": 558960,
+          "published": 559025,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,26 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 10,
+      "current_source_count": 7,
       "example_titles": {
         "news.google.com": [
-          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Veleslalom v Killingtonu: Mikaela Shiffrin z odlično vožnjo na prvo mesto - RTV SLO",
-          "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com"
-        ],
-        "linkedin.com": [
-          "LinkedIn: Log In or Sign Up"
-        ],
-        "in.linkedin.com": [
-          "LinkedIn | LinkedIn"
-        ],
-        "gb.linkedin.com": [
-          "LinkedIn: Log In or Sign Up"
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
+          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
+          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-30T17:29:51+01:00",
+      "last_learning_run": "2026-11-30T17:30:44+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -294,11 +285,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 195074,
-          "last_seen": "2026-11-30T17:29:51+01:00",
+          "seen": 195091,
+          "last_seen": "2026-11-30T17:30:44+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 613214,
+          "published": 613284,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -466,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-30T17:30:03+01:00",
+      "last_learning_run": "2026-11-30T17:30:58+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -575,12 +566,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
-          "seen": 221094,
-          "last_seen": "2026-11-30T17:30:03+01:00",
-          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
-          "last_provider": "google-news-global",
-          "published": 359246,
+          "score": 2.506,
+          "seen": 221114,
+          "last_seen": "2026-11-30T17:30:58+01:00",
+          "last_title": "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing Magazin",
+          "last_provider": "google-news-si",
+          "published": 359271,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -654,12 +645,12 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 11,
+      "current_source_count": 20,
       "example_titles": {
         "news.google.com": [
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
-          "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
+          "Ko so bile ZDA stare toliko kot danes Slovenija, so bile na robu razpada - Zanima.me"
         ]
       }
     }
