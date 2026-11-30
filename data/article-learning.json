@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-30T02:08:41+01:00",
-  "loop_count": 8870,
+  "updated_at": "2026-11-30T02:09:37+01:00",
+  "loop_count": 8871,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-30T02:08:20+01:00",
+      "last_learning_run": "2026-11-30T02:09:14+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -99,12 +99,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.498,
-          "seen": 154552,
-          "last_seen": "2026-11-30T02:08:20+01:00",
-          "last_title": "Lakersi trenirali v Stožicah, obiskali Ljubljanski grad in se zapeljali po Ljubljanici - RTV SLO",
-          "last_provider": "google-news-global",
-          "published": 540305,
+          "score": 2.502,
+          "seen": 154558,
+          "last_seen": "2026-11-30T02:09:14+01:00",
+          "last_title": "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
+          "last_provider": "google-news-si",
+          "published": 540370,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "amazon.com": {
@@ -227,18 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 2,
+      "current_source_count": 6,
       "example_titles": {
         "news.google.com": [
-          "Lakersi trenirali v Stožicah, obiskali Ljubljanski grad in se zapeljali po Ljubljanici - RTV SLO"
-        ],
-        "pornhub.com": [
-          "Wife Says No To Bbc Porn Videos | Pornhub.com"
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
+          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
+          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-30T02:08:30+01:00",
+      "last_learning_run": "2026-11-30T02:09:25+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -287,11 +286,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 190835,
-          "last_seen": "2026-11-30T02:08:30+01:00",
+          "seen": 190852,
+          "last_seen": "2026-11-30T02:09:25+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 593124,
+          "published": 593194,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -459,7 +458,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-30T02:08:41+01:00",
+      "last_learning_run": "2026-11-30T02:09:37+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -492,16 +491,16 @@
       ],
       "source_health": {
         "lonelyplanet.com": {
-          "score": 120.54,
-          "seen": 82,
-          "last_seen": "2026-11-30T00:23:34+01:00",
+          "score": 122.01,
+          "seen": 83,
+          "last_seen": "2026-11-30T02:09:37+01:00",
           "last_title": "11 Things to Know Before Traveling to Slovenia - Lonely Planet",
           "last_provider": "bing-web"
         },
         "britannica.com": {
-          "score": 35.28,
-          "seen": 144,
-          "last_seen": "2026-11-30T00:23:34+01:00",
+          "score": 35.525,
+          "seen": 145,
+          "last_seen": "2026-11-30T02:09:37+01:00",
           "last_title": "Slovenia | History, Geography, & People | Britannica",
           "last_provider": "bing-web"
         },
@@ -568,12 +567,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
-          "seen": 216990,
-          "last_seen": "2026-11-30T02:08:41+01:00",
-          "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
-          "last_provider": "google-news-si",
-          "published": 352071,
+          "score": 2.505,
+          "seen": 217003,
+          "last_seen": "2026-11-30T02:09:37+01:00",
+          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
+          "last_provider": "google-news-global",
+          "published": 352096,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -647,12 +646,18 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 19,
+      "current_source_count": 15,
       "example_titles": {
+        "lonelyplanet.com": [
+          "11 Things to Know Before Traveling to Slovenia - Lonely Planet"
+        ],
+        "britannica.com": [
+          "Slovenia | History, Geography, & People | Britannica"
+        ],
         "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Ko so bile ZDA stare toliko kot danes Slovenija, so bile na robu razpada - Zanima.me"
+          "V Avstriji 15 let zapora za napad na policista, ki sta ostala nepoškodovana, v Sloveniji pa 2 leti za napad s hudimi poškodbami - Zanima.me",
+          "Aktualno: Kako v Sloveniji zagotoviti zanesljivo oskrbo z električno energijo - Siol.net",
+          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
         ]
       }
     }
