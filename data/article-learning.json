@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-30T19:32:14+01:00",
-  "loop_count": 9206,
+  "updated_at": "2026-11-30T19:41:04+01:00",
+  "loop_count": 9207,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-30T19:31:52+01:00",
+      "last_learning_run": "2026-11-30T19:40:43+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -114,11 +114,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 157064,
-          "last_seen": "2026-11-30T19:31:52+01:00",
+          "seen": 157071,
+          "last_seen": "2026-11-30T19:40:43+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 562145,
+          "published": 562210,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,29 +227,23 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 11,
+      "current_source_count": 9,
       "example_titles": {
-        "support.microsoft.com": [
-          "Use Snipping Tool to capture screenshots | Microsoft Support"
-        ],
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "Veleslalom v Killingtonu: Mikaela Shiffrin z odlično vožnjo na prvo mesto - RTV SLO",
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com"
         ],
-        "snipping-tools.com": [
-          "Snipping Tool Shortcut: Complete Keyboard Reference for Windows 10 & 11"
+        "rollonnrelief.com": [
+          "Roll On Relief™ | Official Website | Maximum Strength Pain Relief"
         ],
-        "appuals.com": [
-          "How to Use the Snipping Tool Shortcut in Windows 10 & 11"
-        ],
-        "getcaptures.com": [
-          "How to Set a Keyboard Shortcut for the Windows Snipping Tool"
+        "smarterchoice.reviews": [
+          "Top 5 Pain Relief Roll-Ons (2026): Only 1 of 12 Passed Our Deep Penetration Test | SmarterChoice"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-30T19:32:02+01:00",
+      "last_learning_run": "2026-11-30T19:40:53+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -297,11 +291,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 195833,
-          "last_seen": "2026-11-30T19:32:02+01:00",
+          "seen": 195850,
+          "last_seen": "2026-11-30T19:40:53+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 616644,
+          "published": 616714,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -469,7 +463,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-30T19:32:14+01:00",
+      "last_learning_run": "2026-11-30T19:41:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -578,12 +572,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
-          "seen": 221767,
-          "last_seen": "2026-11-30T19:32:14+01:00",
-          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
-          "last_provider": "google-news-global",
-          "published": 360471,
+          "score": 2.506,
+          "seen": 221788,
+          "last_seen": "2026-11-30T19:41:04+01:00",
+          "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
+          "last_provider": "google-news-si",
+          "published": 360496,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -657,12 +651,12 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 10,
+      "current_source_count": 21,
       "example_titles": {
         "news.google.com": [
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
-          "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
+          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
         ]
       }
     }
