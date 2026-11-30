@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-11-30T16:25:36+01:00",
-  "loop_count": 9129,
+  "updated_at": "2026-11-30T16:26:22+01:00",
+  "loop_count": 9130,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-11-30T16:25:16+01:00",
+      "last_learning_run": "2026-11-30T16:26:02+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -43,10 +43,10 @@
         "mlb.com",
         "aarp.org",
         "city-data.com",
+        "truckingboards.com",
         "news.google.com",
         "biologyinsights.com",
-        "carmax.com",
-        "wallpaperaccess.com"
+        "carmax.com"
       ],
       "source_health": {
         "lonelyplanet.com": {
@@ -105,13 +105,20 @@
           "last_title": "Politics and Other Controversies Forum - The premier community for US politics, elections, and government debate. Join Democrats, Republicans, and Independents to discuss Congress,",
           "last_provider": "bing-web"
         },
+        "truckingboards.com": {
+          "score": 2.691,
+          "seen": 3,
+          "last_seen": "2026-11-30T16:26:02+01:00",
+          "last_title": "SAIA | - SAIA Terminal codes and locations",
+          "last_provider": "bing-web"
+        },
         "news.google.com": {
           "score": 2.502,
-          "seen": 156518,
-          "last_seen": "2026-11-30T16:25:16+01:00",
+          "seen": 156526,
+          "last_seen": "2026-11-30T16:26:02+01:00",
           "last_title": "Dončiću se zaradi srbske glasbe dogaja to - Slovenija ve, kaj je dovolj ... - Ekipa",
           "last_provider": "google-news-si",
-          "published": 557140,
+          "published": 557205,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -218,29 +225,24 @@
           "last_seen": "2026-11-30T15:10:23+01:00",
           "last_title": "Refine Your Final Word With 10 Alternatives To “In Conclusion” | Thesaurus.com",
           "last_provider": "bing-web"
-        },
-        "community.norton.com": {
-          "score": 1.536,
-          "seen": 3,
-          "last_seen": "2026-11-29T10:11:09+01:00",
-          "last_title": "Norton Family can be easily bypassed",
-          "last_provider": "bing-web"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 11,
       "example_titles": {
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "Veleslalom v Killingtonu: Mikaela Shiffrin z odlično vožnjo na prvo mesto - RTV SLO",
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com"
         ],
-        "sell.amazon.com": [
-          "Amazon Seller Central | Sell"
+        "truckingboards.com": [
+          "SAIA | - Saia in Long Island",
+          "Truckingboards | The Premier LTL Trucking Forum & Driver Community",
+          "SAIA | - SAIA Terminal codes and locations"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-11-30T16:25:26+01:00",
+      "last_learning_run": "2026-11-30T16:26:12+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -288,11 +290,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 194638,
-          "last_seen": "2026-11-30T16:25:26+01:00",
-          "last_title": "Legendarni slovenski politik bi danes praznoval 90 let, a se je njegova pot prehitro tragično končala - Metropolitan.si",
-          "last_provider": "google-news-si",
-          "published": 611254,
+          "seen": 194652,
+          "last_seen": "2026-11-30T16:26:12+01:00",
+          "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
+          "last_provider": "google-news-global",
+          "published": 611324,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -450,17 +452,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 16,
+      "current_source_count": 14,
       "example_titles": {
         "news.google.com": [
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
-          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
+          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
+          "Sonja Lokar: Če boste na dan volitev obsedeli doma, boste dobili tisto, česar nočete - Onaplus"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-11-30T16:25:36+01:00",
+      "last_learning_run": "2026-11-30T16:26:22+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -570,11 +572,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 220704,
-          "last_seen": "2026-11-30T16:25:36+01:00",
-          "last_title": "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing Magazin",
+          "seen": 220725,
+          "last_seen": "2026-11-30T16:26:22+01:00",
+          "last_title": "Vreme danes: nevihte nad večjim delom Slovenije, na Primorskem tudi burja - Dnevne Novice",
           "last_provider": "google-news-si",
-          "published": 358546,
+          "published": 358571,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -648,12 +650,12 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 20,
+      "current_source_count": 21,
       "example_titles": {
         "news.google.com": [
+          "(AKTUALNO) Še danes v prodaji 36. št. revije Demokracija: 30 let Demokracije, ki udejanja pravico vedeti več! Načrt za demografsko obnovo sl",
           "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Ko so bile ZDA stare toliko kot danes Slovenija, so bile na robu razpada - Zanima.me"
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
         ]
       }
     }
