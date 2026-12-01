@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T15:56:28+01:00",
-  "loop_count": 9588,
+  "updated_at": "2026-12-01T15:58:47+01:00",
+  "loop_count": 9589,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T15:56:07+01:00",
+      "last_learning_run": "2026-12-01T15:58:20+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -57,17 +57,17 @@
           "last_provider": "bing-web"
         },
         "microsoft.com": {
-          "score": 21.176,
-          "seen": 31,
-          "last_seen": "2026-12-01T12:46:51+01:00",
+          "score": 21.946,
+          "seen": 32,
+          "last_seen": "2026-12-01T15:58:20+01:00",
           "last_title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
           "last_provider": "bing-web"
         },
         "support.microsoft.com": {
-          "score": 13.354,
-          "seen": 22,
-          "last_seen": "2026-12-01T08:45:07+01:00",
-          "last_title": "Shut down (turn off) your PC | Microsoft Support",
+          "score": 14.124,
+          "seen": 23,
+          "last_seen": "2026-12-01T15:58:20+01:00",
+          "last_title": "Getting ready for the Windows 11 upgrade | Microsoft Support",
           "last_provider": "bing-web"
         },
         "amazon.com": {
@@ -125,7 +125,7 @@
           "last_seen": "2026-12-01T15:56:07+01:00",
           "last_title": "Anže Kopitar za Bloomberg Adria Slovenija o milijonih, naložbah in življenju po NHL: V slovenski šport še ne bom vlagal | Bloomberg Adria na najdi.si novicah - Najdi.si novice",
           "last_provider": "google-news-si",
-          "published": 586975,
+          "published": 587040,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,18 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 6,
+      "current_source_count": 2,
       "example_titles": {
-        "news.google.com": [
-          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Pomembna zmaga Slovenije na Madžarskem: velik korak proti svetovnemu prvenstvu - 24ur.com",
-          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
+        "microsoft.com": [
+          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps"
+        ],
+        "support.microsoft.com": [
+          "Getting ready for the Windows 11 upgrade | Microsoft Support"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T15:56:17+01:00",
+      "last_learning_run": "2026-12-01T15:58:32+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -289,7 +290,7 @@
           "last_seen": "2026-12-01T15:56:17+01:00",
           "last_title": "Simonič in Kokotova vložila novelo: davčne olajšave iz Avstrije se bodo upoštevale tudi v Sloveniji - Nova24TV",
           "last_provider": "google-news-si",
-          "published": 643384,
+          "published": 643454,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +448,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 16,
-      "example_titles": {
-        "news.google.com": [
-          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
-          "Množica protestnikov preplavila ceste, glasno kritizirali politiko do Izraela - 24ur.com",
-          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T15:56:28+01:00",
+      "last_learning_run": "2026-12-01T15:58:47+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -573,12 +568,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
+          "score": 2.502,
           "seen": 227887,
           "last_seen": "2026-12-01T15:56:28+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 370021,
+          "published": 370046,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -647,18 +642,10 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 14,
+      "current_source_count": 1,
       "example_titles": {
-        "news.google.com": [
-          "V Avstriji 15 let zapora za napad na policista, ki sta ostala nepoškodovana, v Sloveniji pa 2 leti za napad s hudimi poškodbami - Zanima.me",
-          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
-          "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
-        ],
-        "montgomerycountymd.gov": [
-          "Staff directory - Licensure & Regulatory Services - Department of Health and Human Services - Montgomery County, MD"
-        ],
-        "klwelchconsulting.com": [
-          "About – KL Welch Consulting LLC"
+        "webapps.stackexchange.com": [
+          "How to prevent Gmail from automatically marking message as read?"
         ]
       }
     }
