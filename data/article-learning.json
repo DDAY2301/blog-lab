@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T07:40:26+01:00",
-  "loop_count": 9383,
+  "updated_at": "2026-12-01T07:41:16+01:00",
+  "loop_count": 9384,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T07:40:05+01:00",
+      "last_learning_run": "2026-12-01T07:40:55+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 158349,
-          "last_seen": "2026-12-01T07:40:05+01:00",
-          "last_title": "Anže Kopitar za Bloomberg Adria Slovenija o milijonih, naložbah in življenju po NHL: V slovenski šport še ne bom vlagal | Bloomberg Adria na najdi.si novicah - Najdi.si novice",
+          "seen": 158353,
+          "last_seen": "2026-12-01T07:40:55+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 573650,
+          "published": 573715,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,20 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 6,
+      "current_source_count": 5,
       "example_titles": {
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
-          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
+          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
+          "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV"
+        ],
+        "whatismyip.org": [
+          "What is My IP Address? Find Public IPv4 & IPv6"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T07:40:15+01:00",
+      "last_learning_run": "2026-12-01T07:41:05+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -285,11 +288,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 198624,
-          "last_seen": "2026-12-01T07:40:15+01:00",
-          "last_title": "Danes še končna odločitev o županih, v 45 slovenskih občinah znova na volišča - Dolenjskainfo.com",
+          "seen": 198641,
+          "last_seen": "2026-12-01T07:41:05+01:00",
+          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 629034,
+          "published": 629104,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +450,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 15,
+      "current_source_count": 17,
       "example_titles": {
         "news.google.com": [
-          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
-          "Množica protestnikov preplavila ceste, glasno kritizirali politiko do Izraela - 24ur.com",
-          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI"
+          "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
+          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
+          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T07:40:26+01:00",
+      "last_learning_run": "2026-12-01T07:41:16+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -567,11 +570,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 224559,
-          "last_seen": "2026-12-01T07:40:26+01:00",
+          "seen": 224569,
+          "last_seen": "2026-12-01T07:41:16+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 364896,
+          "published": 364921,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -651,6 +654,10 @@
           "Hrvaška ima Johna Malkovicha, Jahorina Naomi Campbell. Kaj pa Slovenija? - Marketing Magazin",
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
+        ],
+        "dailywire.com": [
+          "Fox News Pulls The Plug As Trump’s Media Ban Takes Unexpected Turn",
+          "Fox News Stars Mourn Texas ‘Fan Who Became A Friend’ Murdered In Park Attack"
         ]
       }
     }
