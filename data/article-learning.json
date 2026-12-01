@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T01:09:08+01:00",
-  "loop_count": 9329,
+  "updated_at": "2026-12-01T01:10:01+01:00",
+  "loop_count": 9330,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T01:08:39+01:00",
+      "last_learning_run": "2026-12-01T01:09:37+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -114,11 +114,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 157963,
-          "last_seen": "2026-12-01T01:08:39+01:00",
+          "seen": 157968,
+          "last_seen": "2026-12-01T01:09:37+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 570140,
+          "published": 570205,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,23 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 7,
+      "current_source_count": 5,
       "example_titles": {
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
-        ],
-        "linkedin.com": [
-          "Connections Followers Laborer Jet Aviation United States Jobs in United States (10,000+ Open Roles) | LinkedIn"
-        ],
-        "virtualvocations.com": [
-          "Remote Connections Followers Laborer Adient United States Jobs - Virtual Vocations"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T01:08:56+01:00",
+      "last_learning_run": "2026-12-01T01:09:47+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -291,11 +285,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 197787,
-          "last_seen": "2026-12-01T01:08:56+01:00",
-          "last_title": "Predsednik vlade Janez Janša se je danes v Lendavi srečal s predsednikom madžarske vlade Viktorjem Orbanom. - prava.si",
+          "seen": 197800,
+          "last_seen": "2026-12-01T01:09:47+01:00",
+          "last_title": "Tudi Maribor znova voli, v 45 občinah danes odločajo o prihodnjem županu - Mariborinfo.com",
           "last_provider": "google-news-si",
-          "published": 625254,
+          "published": 625324,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -453,17 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 14,
+      "current_source_count": 13,
       "example_titles": {
         "news.google.com": [
           "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
-          "Množica protestnikov preplavila ceste, glasno kritizirali politiko do Izraela - 24ur.com",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
           "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T01:09:08+01:00",
+      "last_learning_run": "2026-12-01T01:10:01+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -496,16 +490,16 @@
       ],
       "source_health": {
         "lonelyplanet.com": {
-          "score": 141.12,
-          "seen": 96,
-          "last_seen": "2026-12-01T00:23:50+01:00",
+          "score": 142.59,
+          "seen": 97,
+          "last_seen": "2026-12-01T01:10:01+01:00",
           "last_title": "11 Things to Know Before Traveling to Slovenia - Lonely Planet",
           "last_provider": "bing-web"
         },
         "britannica.com": {
-          "score": 39.2,
-          "seen": 159,
-          "last_seen": "2026-12-01T00:23:50+01:00",
+          "score": 39.445,
+          "seen": 160,
+          "last_seen": "2026-12-01T01:10:01+01:00",
           "last_title": "Slovenia | History, Geography, & People | Britannica",
           "last_provider": "bing-web"
         },
@@ -573,11 +567,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 223759,
-          "last_seen": "2026-12-01T01:09:08+01:00",
+          "seen": 223769,
+          "last_seen": "2026-12-01T01:10:01+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 363546,
+          "published": 363571,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -651,8 +645,14 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 10,
+      "current_source_count": 12,
       "example_titles": {
+        "lonelyplanet.com": [
+          "11 Things to Know Before Traveling to Slovenia - Lonely Planet"
+        ],
+        "britannica.com": [
+          "Slovenia | History, Geography, & People | Britannica"
+        ],
         "news.google.com": [
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
