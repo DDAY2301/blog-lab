@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T11:14:57+01:00",
-  "loop_count": 9471,
+  "updated_at": "2026-12-01T11:15:53+01:00",
+  "loop_count": 9472,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T11:14:38+01:00",
+      "last_learning_run": "2026-12-01T11:15:28+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 158945,
-          "last_seen": "2026-12-01T11:14:38+01:00",
-          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
-          "last_provider": "google-news-global",
-          "published": 579370,
+          "seen": 158949,
+          "last_seen": "2026-12-01T11:15:28+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "last_provider": "google-news-si",
+          "published": 579435,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,29 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 6,
+      "current_source_count": 8,
       "example_titles": {
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
-          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
+          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
+          "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV"
+        ],
+        "outdoorgearlab.com": [
+          "Best Backpacking Sleeping Pads of 2026"
+        ],
+        "meipl.org": [
+          "10 Best Insulated Sleeping Pads for Camping and Backpacking in 2026 - meipl.org"
+        ],
+        "theinspectaspect.com": [
+          "8 Best Insulated Sleeping Pads for Winter Camping in 2026 — Warmth, Comfort, and Packability for Cold Nights"
+        ],
+        "worldisround.com": [
+          "9 Best Insulated Sleeping Pads for Camping (November 2026)"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T11:14:48+01:00",
+      "last_learning_run": "2026-12-01T11:15:38+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -285,11 +297,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 200009,
-          "last_seen": "2026-12-01T11:14:48+01:00",
+          "seen": 200025,
+          "last_seen": "2026-12-01T11:15:38+01:00",
           "last_title": "Legendarni slovenski politik bi danes praznoval 90 let, a se je njegova pot prehitro tragično končala - Metropolitan.si",
           "last_provider": "google-news-si",
-          "published": 635194,
+          "published": 635264,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +469,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T11:14:57+01:00",
+      "last_learning_run": "2026-12-01T11:15:53+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -567,11 +579,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 225919,
-          "last_seen": "2026-12-01T11:14:57+01:00",
+          "seen": 225931,
+          "last_seen": "2026-12-01T11:15:53+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 367096,
+          "published": 367121,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -645,15 +657,12 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 13,
+      "current_source_count": 12,
       "example_titles": {
-        "youtube.com": [
-          "10 Minute Timer - YouTube"
-        ],
         "news.google.com": [
-          "Hrvaška ima Johna Malkovicha, Jahorina Naomi Campbell. Kaj pa Slovenija? - Marketing Magazin",
           "V Avstriji 15 let zapora za napad na policista, ki sta ostala nepoškodovana, v Sloveniji pa 2 leti za napad s hudimi poškodbami - Zanima.me",
-          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
+          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
         ]
       }
     }
