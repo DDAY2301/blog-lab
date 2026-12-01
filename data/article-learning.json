@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T09:43:01+01:00",
-  "loop_count": 9433,
+  "updated_at": "2026-12-01T09:44:07+01:00",
+  "loop_count": 9434,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T09:42:40+01:00",
+      "last_learning_run": "2026-12-01T09:43:40+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -42,8 +42,8 @@
         "answers.com",
         "mlb.com",
         "aarp.org",
-        "city-data.com",
         "youtube.com",
+        "city-data.com",
         "truckingboards.com",
         "news.google.com",
         "biologyinsights.com"
@@ -98,18 +98,18 @@
           "last_title": "Asian American and Pacific Islander Community",
           "last_provider": "bing-web"
         },
+        "youtube.com": {
+          "score": 4.168,
+          "seen": 8,
+          "last_seen": "2026-12-01T09:43:40+01:00",
+          "last_title": "Bloomberg Television - YouTube",
+          "last_provider": "bing-web"
+        },
         "city-data.com": {
           "score": 3.322,
           "seen": 5,
           "last_seen": "2026-10-10T02:53:35+02:00",
           "last_title": "Politics and Other Controversies Forum - The premier community for US politics, elections, and government debate. Join Democrats, Republicans, and Independents to discuss Congress,",
-          "last_provider": "bing-web"
-        },
-        "youtube.com": {
-          "score": 3.038,
-          "seen": 6,
-          "last_seen": "2026-12-01T05:54:10+01:00",
-          "last_title": "COLOR BEAR / What is the same color as Color Bear?/ English version",
           "last_provider": "bing-web"
         },
         "truckingboards.com": {
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 158694,
-          "last_seen": "2026-12-01T09:42:40+01:00",
-          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
-          "last_provider": "google-news-global",
-          "published": 576900,
+          "seen": 158699,
+          "last_seen": "2026-12-01T09:43:40+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "last_provider": "google-news-si",
+          "published": 576965,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,8 +227,12 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 6,
+      "current_source_count": 7,
       "example_titles": {
+        "youtube.com": [
+          "Holiday Entertainment, Leadership Lessons, Crisis Response | Bloomberg ...",
+          "Bloomberg Television - YouTube"
+        ],
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
@@ -237,7 +241,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T09:42:50+01:00",
+      "last_learning_run": "2026-12-01T09:43:51+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -285,11 +289,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 199413,
-          "last_seen": "2026-12-01T09:42:50+01:00",
-          "last_title": "Predsednik vlade Janez Janša se je danes v Lendavi srečal s predsednikom madžarske vlade Viktorjem Orbanom. - prava.si",
+          "seen": 199428,
+          "last_seen": "2026-12-01T09:43:51+01:00",
+          "last_title": "Legendarni slovenski politik bi danes praznoval 90 let, a se je njegova pot prehitro tragično končala - Metropolitan.si",
           "last_provider": "google-news-si",
-          "published": 632534,
+          "published": 632604,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +451,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 14,
+      "current_source_count": 15,
       "example_titles": {
         "news.google.com": [
-          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
-          "Množica protestnikov preplavila ceste, glasno kritizirali politiko do Izraela - 24ur.com",
-          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
+          "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
+          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
+          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T09:43:01+01:00",
+      "last_learning_run": "2026-12-01T09:44:07+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -566,12 +570,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
-          "seen": 225330,
-          "last_seen": "2026-12-01T09:43:01+01:00",
-          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
-          "last_provider": "google-news-global",
-          "published": 366146,
+          "score": 2.506,
+          "seen": 225350,
+          "last_seen": "2026-12-01T09:44:07+01:00",
+          "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
+          "last_provider": "google-news-si",
+          "published": 366171,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -645,15 +649,12 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 12,
+      "current_source_count": 20,
       "example_titles": {
         "news.google.com": [
-          "Hrvaška ima Johna Malkovicha, Jahorina Naomi Campbell. Kaj pa Slovenija? - Marketing Magazin",
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
-        ],
-        "pmc.ncbi.nlm.nih.gov": [
-          "Erythroblast enucleation at a glance"
+          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
         ]
       }
     }
