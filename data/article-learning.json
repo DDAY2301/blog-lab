@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T15:13:05+01:00",
-  "loop_count": 9571,
+  "updated_at": "2026-12-01T15:14:11+01:00",
+  "loop_count": 9572,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T15:12:34+01:00",
+      "last_learning_run": "2026-12-01T15:13:37+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 159642,
-          "last_seen": "2026-12-01T15:12:34+01:00",
+          "seen": 159650,
+          "last_seen": "2026-12-01T15:13:37+01:00",
           "last_title": "Janja Garnbret do vrha v Kopru! Slovenska šampionka brez težav skozi kvalifikacije (VIDEO in FOTO) - OBALAplus",
           "last_provider": "google-news-si",
-          "published": 585870,
+          "published": 585935,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T15:12:46+01:00",
+      "last_learning_run": "2026-12-01T15:13:55+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -285,11 +285,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 201545,
-          "last_seen": "2026-12-01T15:12:46+01:00",
+          "seen": 201559,
+          "last_seen": "2026-12-01T15:13:55+01:00",
           "last_title": "Simonič in Kokotova vložila novelo: davčne olajšave iz Avstrije se bodo upoštevale tudi v Sloveniji - Nova24TV",
           "last_provider": "google-news-si",
-          "published": 642194,
+          "published": 642264,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T15:13:05+01:00",
+      "last_learning_run": "2026-12-01T15:14:11+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -574,11 +574,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 227617,
-          "last_seen": "2026-12-01T15:13:05+01:00",
+          "seen": 227630,
+          "last_seen": "2026-12-01T15:14:11+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 369596,
+          "published": 369621,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -647,7 +647,7 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 12,
+      "current_source_count": 13,
       "example_titles": {
         "news.google.com": [
           "V Avstriji 15 let zapora za napad na policista, ki sta ostala nepoškodovana, v Sloveniji pa 2 leti za napad s hudimi poškodbami - Zanima.me",
