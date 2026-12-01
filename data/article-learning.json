@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T12:58:48+01:00",
-  "loop_count": 9518,
+  "updated_at": "2026-12-01T12:59:53+01:00",
+  "loop_count": 9519,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T12:58:24+01:00",
+      "last_learning_run": "2026-12-01T12:59:30+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 159268,
-          "last_seen": "2026-12-01T12:58:24+01:00",
+          "seen": 159277,
+          "last_seen": "2026-12-01T12:59:30+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 582425,
+          "published": 582490,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T12:58:36+01:00",
+      "last_learning_run": "2026-12-01T12:59:41+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -285,11 +285,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 200720,
-          "last_seen": "2026-12-01T12:58:36+01:00",
-          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
+          "seen": 200736,
+          "last_seen": "2026-12-01T12:59:41+01:00",
+          "last_title": "Zakaj je aktivist Mukijeve nevladne organizacije Danes je nov dan prejel 8 tisoč evrov s strani RTV Slovenija?! - prava.si",
           "last_provider": "google-news-si",
-          "published": 638484,
+          "published": 638554,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -450,14 +450,14 @@
       "current_source_count": 16,
       "example_titles": {
         "news.google.com": [
-          "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net"
+          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
+          "Množica protestnikov preplavila ceste, glasno kritizirali politiko do Izraela - 24ur.com",
+          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T12:58:48+01:00",
+      "last_learning_run": "2026-12-01T12:59:53+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -567,11 +567,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 226669,
-          "last_seen": "2026-12-01T12:58:48+01:00",
+          "seen": 226682,
+          "last_seen": "2026-12-01T12:59:53+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 368271,
+          "published": 368296,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -645,16 +645,12 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 16,
+      "current_source_count": 13,
       "example_titles": {
         "news.google.com": [
           "V Avstriji 15 let zapora za napad na policista, ki sta ostala nepoškodovana, v Sloveniji pa 2 leti za napad s hudimi poškodbami - Zanima.me",
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
-          "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing Magazin"
-        ],
-        "turkishminute.com": [
-          "Turkey, Iraq sign 5 agreements, discuss plan for 1 million barrels of oil a day - Turkish Minute",
-          "Turkey's national oil company signs exploration MoU with Exxon Mobil unit - Turkish Minute"
+          "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
         ]
       }
     }
