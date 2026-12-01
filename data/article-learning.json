@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T05:53:40+01:00",
-  "loop_count": 9368,
+  "updated_at": "2026-12-01T05:54:32+01:00",
+  "loop_count": 9369,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T05:53:17+01:00",
+      "last_learning_run": "2026-12-01T05:54:10+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -43,10 +43,10 @@
         "mlb.com",
         "aarp.org",
         "city-data.com",
+        "youtube.com",
         "truckingboards.com",
         "news.google.com",
-        "biologyinsights.com",
-        "carmax.com"
+        "biologyinsights.com"
       ],
       "source_health": {
         "lonelyplanet.com": {
@@ -105,6 +105,13 @@
           "last_title": "Politics and Other Controversies Forum - The premier community for US politics, elections, and government debate. Join Democrats, Republicans, and Independents to discuss Congress,",
           "last_provider": "bing-web"
         },
+        "youtube.com": {
+          "score": 3.038,
+          "seen": 6,
+          "last_seen": "2026-12-01T05:54:10+01:00",
+          "last_title": "COLOR BEAR / What is the same color as Color Bear?/ English version",
+          "last_provider": "bing-web"
+        },
         "truckingboards.com": {
           "score": 2.691,
           "seen": 3,
@@ -114,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 158238,
-          "last_seen": "2026-12-01T05:53:17+01:00",
-          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
-          "last_provider": "google-news-global",
-          "published": 572675,
+          "seen": 158244,
+          "last_seen": "2026-12-01T05:54:10+01:00",
+          "last_title": "Anže Kopitar za Bloomberg Adria Slovenija o milijonih, naložbah in življenju po NHL: V slovenski šport še ne bom vlagal | Bloomberg Adria na najdi.si novicah - Najdi.si novice",
+          "last_provider": "google-news-si",
+          "published": 572740,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -198,13 +205,6 @@
           "last_title": "Interior - The 9454 Wilshire Building",
           "last_provider": "bing-web"
         },
-        "youtube.com": {
-          "score": 1.768,
-          "seen": 4,
-          "last_seen": "2026-12-01T02:54:22+01:00",
-          "last_title": "Bluey Family Time! | FULL EPISODES + More ... - YouTube",
-          "last_provider": "bing-web"
-        },
         "stkittsscenicrailway.com": {
           "score": 1.741,
           "seen": 3,
@@ -227,17 +227,24 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 7,
+      "current_source_count": 9,
       "example_titles": {
+        "youtube.com": [
+          "COLOR BEAR / Mix the colors. What color will I get? / English version",
+          "COLOR BEAR / What is the same color as Color Bear?/ English version"
+        ],
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
+        ],
+        "teamcolorcodes.com": [
+          "Chicago Bears Color Codes Hex, RGB, and CMYK - Team Color Codes"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T05:53:27+01:00",
+      "last_learning_run": "2026-12-01T05:54:22+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -285,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 198388,
-          "last_seen": "2026-12-01T05:53:27+01:00",
-          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
+          "seen": 198403,
+          "last_seen": "2026-12-01T05:54:22+01:00",
+          "last_title": "Predsednik vlade Janez Janša se je danes v Lendavi srečal s predsednikom madžarske vlade Viktorjem Orbanom. - prava.si",
           "last_provider": "google-news-si",
-          "published": 627984,
+          "published": 628054,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +454,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 18,
+      "current_source_count": 15,
       "example_titles": {
         "news.google.com": [
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
-          "V Sloveniji odprta volišča: Volivci danes odločajo o štirih pomembnih vprašanjih - Mariborinfo.com"
+          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
+          "Množica protestnikov preplavila ceste, glasno kritizirali politiko do Izraela - 24ur.com",
+          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T05:53:40+01:00",
+      "last_learning_run": "2026-12-01T05:54:32+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -566,12 +573,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
-          "seen": 224334,
-          "last_seen": "2026-12-01T05:53:40+01:00",
-          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
-          "last_provider": "google-news-global",
-          "published": 364521,
+          "score": 2.506,
+          "seen": 224354,
+          "last_seen": "2026-12-01T05:54:32+01:00",
+          "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
+          "last_provider": "google-news-si",
+          "published": 364546,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -645,15 +652,12 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 11,
+      "current_source_count": 20,
       "example_titles": {
         "news.google.com": [
-          "Hrvaška ima Johna Malkovicha, Jahorina Naomi Campbell. Kaj pa Slovenija? - Marketing Magazin",
-          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
-        ],
-        "accessdata.fda.gov": [
-          "Recognized Consensus Standards: Medical Devices - Food and Drug ..."
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
+          "Ko so bile ZDA stare toliko kot danes Slovenija, so bile na robu razpada - Zanima.me"
         ]
       }
     }
