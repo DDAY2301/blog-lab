@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T10:43:00+01:00",
-  "loop_count": 9457,
+  "updated_at": "2026-12-01T10:43:45+01:00",
+  "loop_count": 9458,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T10:42:38+01:00",
+      "last_learning_run": "2026-12-01T10:43:26+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -71,10 +71,10 @@
           "last_provider": "bing-web"
         },
         "amazon.com": {
-          "score": 6.695,
-          "seen": 5,
-          "last_seen": "2026-11-30T15:11:47+01:00",
-          "last_title": "Amazon.com: Crock-Pot Programmable 6-Quart Slow Cooker with Sous Vide, Oat Milk | Removable Temp Probe, Precision Water-Bath Cooking, Programs 5 Minutes to 30 Hours, Auto Keep-Warm",
+          "score": 8.165,
+          "seen": 6,
+          "last_seen": "2026-12-01T10:43:26+01:00",
+          "last_title": "Amazon.com: Bicycle Car Racks - Bicycle Car Racks / Vehicle Sports ...",
           "last_provider": "bing-web"
         },
         "answers.com": {
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 158847,
-          "last_seen": "2026-12-01T10:42:38+01:00",
-          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
-          "last_provider": "google-news-global",
-          "published": 578460,
+          "seen": 158852,
+          "last_seen": "2026-12-01T10:43:26+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "last_provider": "google-news-si",
+          "published": 578525,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,26 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 6,
+      "current_source_count": 8,
       "example_titles": {
+        "amazon.com": [
+          "Amazon.com: Bicycle Car Racks - Bicycle Car Racks / Vehicle Sports ..."
+        ],
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
+        ],
+        "outdoorgearlab.com": [
+          "The Best Bike Racks of 2026"
+        ],
+        "thule.com": [
+          "Bike racks for cars, SUVs & trucks with hitch, roof & trunk options for secure transport | Thule | United States"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T10:42:49+01:00",
+      "last_learning_run": "2026-12-01T10:43:35+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -285,11 +294,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 199798,
-          "last_seen": "2026-12-01T10:42:49+01:00",
+          "seen": 199815,
+          "last_seen": "2026-12-01T10:43:35+01:00",
           "last_title": "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
           "last_provider": "google-news-si",
-          "published": 634214,
+          "published": 634284,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +466,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T10:43:00+01:00",
+      "last_learning_run": "2026-12-01T10:43:45+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -566,12 +575,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
-          "seen": 225684,
-          "last_seen": "2026-12-01T10:43:00+01:00",
-          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
-          "last_provider": "google-news-global",
-          "published": 366746,
+          "score": 2.506,
+          "seen": 225705,
+          "last_seen": "2026-12-01T10:43:45+01:00",
+          "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
+          "last_provider": "google-news-si",
+          "published": 366771,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -645,15 +654,12 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 14,
+      "current_source_count": 21,
       "example_titles": {
         "news.google.com": [
-          "Hrvaška ima Johna Malkovicha, Jahorina Naomi Campbell. Kaj pa Slovenija? - Marketing Magazin",
-          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
-        ],
-        "pornhub.com": [
-          "Free Porn Videos & Sex Movies - Porno, XXX, Porn Tube | Pornhub"
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
+          "Ko so bile ZDA stare toliko kot danes Slovenija, so bile na robu razpada - Zanima.me"
         ]
       }
     }
