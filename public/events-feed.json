@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T09:40:09+01:00",
+  "updatedAt": "2026-12-01T03:31:39+01:00",
   "status": "partial",
   "sourcesChecked": [
     "Kino Šiška",
@@ -67,35 +67,6 @@
       "startAt": "2026-10-15T09:00:00+02:00",
       "endAt": "2027-01-31T18:00:00+01:00",
       "description": "The spatial installation Stretch 3789 opens on 15 October 2026 and runs daily from 09:00 to 18:00 through 31 January 2027 in the S Gallery."
-    },
-    {
-      "id": "november-gourmet-ljubljana-2026",
-      "title": "November Gourmet Ljubljana",
-      "url": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/november-gourmet-ljubljana",
-      "source": "Visit Ljubljana",
-      "type": "Festival · food and drink",
-      "place": "Various venues · Ljubljana",
-      "startAt": "2026-11-01T00:00:00+01:00",
-      "endAt": "2026-11-30T23:59:00+01:00",
-      "price": null,
-      "languages": [],
-      "touristFriendly": true,
-      "familyFriendly": null,
-      "accessibility": null,
-      "ticketUrl": "https://www.visitljubljana.com/en/visitors/events/events-in-ljubljana/november-gourmet-ljubljana",
-      "status": "confirmed",
-      "lastCheckedAt": "2026-10-18T07:22:00+02:00",
-      "description": "The month-long culinary festival begins on 1 November across Ljubljana, with individual tastings, menus and workshops announced separately. Prices and accessibility vary by participating venue."
-    },
-    {
-      "title": "OJAČEVALNICA – TRETJA DELAVNICA",
-      "url": "https://www.galahala.com/",
-      "source": "Gala Hala",
-      "type": "Koncert · Metelkova",
-      "place": "Gala Hala · AKC Metelkova",
-      "startAt": "2026-11-30T17:00:00+01:00",
-      "endAt": "",
-      "id": "event-06-oja-evalnica-tretja-delavnica"
     },
     {
       "title": "ZELENO SONCE SPECIALKA: CALIBRO 35 (IT) vs. L.A. @ Gala hala",
@@ -166,6 +137,16 @@
       "startAt": "2026-12-11T23:00:00+01:00",
       "endAt": "",
       "id": "event-13-mir-or-w-laure-croft"
+    },
+    {
+      "title": "AMBRA, OMEGA SUN, WOYGN",
+      "url": "https://www.galahala.com/",
+      "source": "Gala Hala",
+      "type": "Koncert · Metelkova",
+      "place": "Gala Hala · AKC Metelkova",
+      "startAt": "2026-12-12T20:00:00+01:00",
+      "endAt": "",
+      "id": "event-11-ambra-omega-sun-woygn"
     },
     {
       "title": "K4 ROZA — GO-GO GALORE",
