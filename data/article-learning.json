@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T10:00:51+01:00",
-  "loop_count": 9442,
+  "updated_at": "2026-12-01T10:10:55+01:00",
+  "loop_count": 9443,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T10:00:25+01:00",
+      "last_learning_run": "2026-12-01T10:10:34+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -41,8 +41,8 @@
         "amazon.com",
         "answers.com",
         "mlb.com",
-        "aarp.org",
         "youtube.com",
+        "aarp.org",
         "city-data.com",
         "truckingboards.com",
         "news.google.com",
@@ -91,18 +91,18 @@
           "last_title": "Biggest surprises and disappointments so far, plus predictions from execs around MLB",
           "last_provider": "bing-web"
         },
+        "youtube.com": {
+          "score": 4.938,
+          "seen": 9,
+          "last_seen": "2026-12-01T10:10:34+01:00",
+          "last_title": "Salt Smashes 70 off 44 | Highlights - England v India | 3rd ...",
+          "last_provider": "bing-web"
+        },
         "aarp.org": {
           "score": 4.875,
           "seen": 6,
           "last_seen": "2026-11-29T22:28:22+01:00",
           "last_title": "Asian American and Pacific Islander Community",
-          "last_provider": "bing-web"
-        },
-        "youtube.com": {
-          "score": 4.168,
-          "seen": 8,
-          "last_seen": "2026-12-01T09:43:40+01:00",
-          "last_title": "Bloomberg Television - YouTube",
           "last_provider": "bing-web"
         },
         "city-data.com": {
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 158749,
-          "last_seen": "2026-12-01T10:00:25+01:00",
+          "seen": 158754,
+          "last_seen": "2026-12-01T10:10:34+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 577485,
+          "published": 577550,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -229,24 +229,24 @@
       },
       "current_source_count": 8,
       "example_titles": {
+        "youtube.com": [
+          "Salt Smashes 70 off 44 | Highlights - England v India | 3rd ..."
+        ],
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
         ],
-        "clevelandbrowns.com": [
-          "Cleveland Browns"
+        "cricbuzz.com": [
+          "India tour of England, 2026 schedule, live scores, scorecards, points table, videos and statistics"
         ],
-        "yardbarker.com": [
-          "Cleveland Browns: Breaking News, Rumors & Highlights | Yardbarker"
-        ],
-        "cleveland.com": [
-          "Cleveland Browns Football News - NFL Coverage - Cleveland.com"
+        "indiatoday.in": [
+          "England vs India Live Scorecard: Live Cricket Score ENG vs IND, 2nd ODI, India tour of England, 2026 - India Today"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T10:00:37+01:00",
+      "last_learning_run": "2026-12-01T10:10:44+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -294,11 +294,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 199551,
-          "last_seen": "2026-12-01T10:00:37+01:00",
+          "seen": 199567,
+          "last_seen": "2026-12-01T10:10:44+01:00",
           "last_title": "Zakaj je aktivist Mukijeve nevladne organizacije Danes je nov dan prejel 8 tisoč evrov s strani RTV Slovenija?! - prava.si",
           "last_provider": "google-news-si",
-          "published": 633164,
+          "published": 633234,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -466,7 +466,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T10:00:51+01:00",
+      "last_learning_run": "2026-12-01T10:10:55+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -575,12 +575,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.504,
-          "seen": 225471,
-          "last_seen": "2026-12-01T10:00:51+01:00",
-          "last_title": "30 let slovenske mornarice. Danes ima dve vojaški ladji in 140 pripadnikov. - rtvslo.si",
+          "score": 2.505,
+          "seen": 225484,
+          "last_seen": "2026-12-01T10:10:55+01:00",
+          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 366371,
+          "published": 366396,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -654,7 +654,7 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 13,
       "example_titles": {
         "news.google.com": [
           "Hrvaška ima Johna Malkovicha, Jahorina Naomi Campbell. Kaj pa Slovenija? - Marketing Magazin",
