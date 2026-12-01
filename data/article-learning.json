@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T05:54:32+01:00",
-  "loop_count": 9369,
+  "updated_at": "2026-12-01T06:08:48+01:00",
+  "loop_count": 9370,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T05:54:10+01:00",
+      "last_learning_run": "2026-12-01T06:08:19+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 158244,
-          "last_seen": "2026-12-01T05:54:10+01:00",
-          "last_title": "Anže Kopitar za Bloomberg Adria Slovenija o milijonih, naložbah in življenju po NHL: V slovenski šport še ne bom vlagal | Bloomberg Adria na najdi.si novicah - Najdi.si novice",
+          "seen": 158253,
+          "last_seen": "2026-12-01T06:08:19+01:00",
+          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 572740,
+          "published": 572805,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -229,22 +229,15 @@
       },
       "current_source_count": 9,
       "example_titles": {
-        "youtube.com": [
-          "COLOR BEAR / Mix the colors. What color will I get? / English version",
-          "COLOR BEAR / What is the same color as Color Bear?/ English version"
-        ],
         "news.google.com": [
-          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
-          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
-        ],
-        "teamcolorcodes.com": [
-          "Chicago Bears Color Codes Hex, RGB, and CMYK - Team Color Codes"
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
+          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
+          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T05:54:22+01:00",
+      "last_learning_run": "2026-12-01T06:08:29+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +285,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 198403,
-          "last_seen": "2026-12-01T05:54:22+01:00",
+          "seen": 198417,
+          "last_seen": "2026-12-01T06:08:29+01:00",
           "last_title": "Predsednik vlade Janez Janša se je danes v Lendavi srečal s predsednikom madžarske vlade Viktorjem Orbanom. - prava.si",
           "last_provider": "google-news-si",
-          "published": 628054,
+          "published": 628124,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -454,7 +447,7 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 15,
+      "current_source_count": 14,
       "example_titles": {
         "news.google.com": [
           "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
@@ -464,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T05:54:32+01:00",
+      "last_learning_run": "2026-12-01T06:08:48+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -574,11 +567,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 224354,
-          "last_seen": "2026-12-01T05:54:32+01:00",
+          "seen": 224374,
+          "last_seen": "2026-12-01T06:08:48+01:00",
           "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
           "last_provider": "google-news-si",
-          "published": 364546,
+          "published": 364571,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
