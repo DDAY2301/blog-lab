@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T10:11:47+01:00",
-  "loop_count": 9444,
+  "updated_at": "2026-12-01T10:13:05+01:00",
+  "loop_count": 9445,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T10:11:24+01:00",
+      "last_learning_run": "2026-12-01T10:12:42+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 158759,
-          "last_seen": "2026-12-01T10:11:24+01:00",
+          "seen": 158764,
+          "last_seen": "2026-12-01T10:12:42+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 577615,
+          "published": 577680,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -234,13 +234,13 @@
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
         ],
-        "whereig.com": [
-          "Where Was Jesus Born? Bethlehem, Check Location Map & Facts"
+        "yardbarker.com": [
+          "Miami Heat: Breaking News, Rumors & Highlights | Yardbarker"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T10:11:35+01:00",
+      "last_learning_run": "2026-12-01T10:12:53+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -288,11 +288,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 199583,
-          "last_seen": "2026-12-01T10:11:35+01:00",
-          "last_title": "Zakaj je aktivist Mukijeve nevladne organizacije Danes je nov dan prejel 8 tisoč evrov s strani RTV Slovenija?! - prava.si",
+          "seen": 199598,
+          "last_seen": "2026-12-01T10:12:53+01:00",
+          "last_title": "Milan Kučan: Te volitve odločajo med politiko, ki gradi, in politiko, ki ruši - Delo.si",
           "last_provider": "google-news-si",
-          "published": 633304,
+          "published": 633374,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -450,17 +450,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 16,
+      "current_source_count": 15,
       "example_titles": {
         "news.google.com": [
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
-          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
-          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI"
+          "Soočenje na Radiu Slovenija: Predstavniki parlamentarnih strank o varnosti doma in po svetu - rtvslo.si",
+          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
+          "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T10:11:47+01:00",
+      "last_learning_run": "2026-12-01T10:13:05+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -570,11 +570,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 225496,
-          "last_seen": "2026-12-01T10:11:47+01:00",
+          "seen": 225508,
+          "last_seen": "2026-12-01T10:13:05+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 366421,
+          "published": 366446,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -648,12 +648,15 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 12,
+      "current_source_count": 13,
       "example_titles": {
         "news.google.com": [
           "Hrvaška ima Johna Malkovicha, Jahorina Naomi Campbell. Kaj pa Slovenija? - Marketing Magazin",
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
+        ],
+        "help.opentable.com": [
+          "Learn about the Visa Dining Collection - OpenTable"
         ]
       }
     }
