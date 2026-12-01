@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T04:08:38+01:00",
-  "loop_count": 9354,
+  "updated_at": "2026-12-01T04:09:37+01:00",
+  "loop_count": 9355,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T04:08:15+01:00",
+      "last_learning_run": "2026-12-01T04:09:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -114,11 +114,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 158139,
-          "last_seen": "2026-12-01T04:08:15+01:00",
+          "seen": 158146,
+          "last_seen": "2026-12-01T04:09:04+01:00",
           "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
           "last_provider": "google-news-global",
-          "published": 571765,
+          "published": 571830,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T04:08:27+01:00",
+      "last_learning_run": "2026-12-01T04:09:24+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -285,11 +285,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 198162,
-          "last_seen": "2026-12-01T04:08:27+01:00",
+          "seen": 198175,
+          "last_seen": "2026-12-01T04:09:24+01:00",
           "last_title": "Predsednik vlade Janez Janša se je danes v Lendavi srečal s predsednikom madžarske vlade Viktorjem Orbanom. - prava.si",
           "last_provider": "google-news-si",
-          "published": 627004,
+          "published": 627074,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T04:08:38+01:00",
+      "last_learning_run": "2026-12-01T04:09:37+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -567,11 +567,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 224127,
-          "last_seen": "2026-12-01T04:08:38+01:00",
+          "seen": 224138,
+          "last_seen": "2026-12-01T04:09:37+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 364171,
+          "published": 364196,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -645,18 +645,15 @@
           "last_output_id": "duckduckgo-287dab86"
         }
       },
-      "current_source_count": 13,
+      "current_source_count": 12,
       "example_titles": {
-        "youtube.com": [
-          "Gentle Yoga for Back Pain, 20 Minute Beginners Stretches & Poses for ..."
-        ],
         "news.google.com": [
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
           "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
         ],
-        "bodyflows.com": [
-          "11 Gentle Yoga Poses for Lower Back Pain (Beginners) | Body Flows Article"
+        "sfdr-cisd.org": [
+          "SFDR CISD HOME"
         ]
       }
     }
