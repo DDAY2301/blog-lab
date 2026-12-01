@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T15:41:30+01:00",
-  "loop_count": 9582,
+  "updated_at": "2026-12-01T15:42:47+01:00",
+  "loop_count": 9583,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T15:41:09+01:00",
+      "last_learning_run": "2026-12-01T15:42:25+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 159726,
-          "last_seen": "2026-12-01T15:41:09+01:00",
+          "seen": 159731,
+          "last_seen": "2026-12-01T15:42:25+01:00",
           "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
           "last_provider": "google-news-global",
-          "published": 586585,
+          "published": 586650,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T15:41:19+01:00",
+      "last_learning_run": "2026-12-01T15:42:35+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -285,11 +285,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 201690,
-          "last_seen": "2026-12-01T15:41:19+01:00",
+          "seen": 201706,
+          "last_seen": "2026-12-01T15:42:35+01:00",
           "last_title": "Simonič in Kokotova vložila novelo: davčne olajšave iz Avstrije se bodo upoštevale tudi v Sloveniji - Nova24TV",
           "last_provider": "google-news-si",
-          "published": 642964,
+          "published": 643034,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T15:41:30+01:00",
+      "last_learning_run": "2026-12-01T15:42:47+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -574,11 +574,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 227798,
-          "last_seen": "2026-12-01T15:41:30+01:00",
+          "seen": 227810,
+          "last_seen": "2026-12-01T15:42:47+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 369871,
+          "published": 369896,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -647,12 +647,16 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 12,
+      "current_source_count": 14,
       "example_titles": {
         "news.google.com": [
           "V Avstriji 15 let zapora za napad na policista, ki sta ostala nepoškodovana, v Sloveniji pa 2 leti za napad s hudimi poškodbami - Zanima.me",
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
           "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
+        ],
+        "linkedin.com": [
+          "Senior Manager, Society, Safety & Responsibility Communications (12 month Fixed-Term Contract) | Eve Mannick | 12 comments",
+          "Eve Mannick | Google DeepMind | 46 likes · 6 comments | LinkedIn"
         ]
       }
     }
