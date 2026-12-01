@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T01:53:41+01:00",
-  "loop_count": 9335,
+  "updated_at": "2026-12-01T01:54:58+01:00",
+  "loop_count": 9336,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T01:53:20+01:00",
+      "last_learning_run": "2026-12-01T01:54:32+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -114,11 +114,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 158001,
-          "last_seen": "2026-12-01T01:53:20+01:00",
+          "seen": 158006,
+          "last_seen": "2026-12-01T01:54:32+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 570530,
+          "published": 570595,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,29 +227,23 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 7,
       "example_titles": {
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
         ],
-        "wikihow.com": [
-          "How to Close One or All Tabs in a Browser: Mobile & Desktop"
+        "abcnews.com": [
+          "SoCal bracing for life-threatening flooding as some areas ordered to evacuate"
         ],
-        "techdows.com": [
-          "Close all opened browser tabs at once in Chrome, Edge, or Firefox - Techdows"
-        ],
-        "windowsreport.com": [
-          "Close All Open Tabs Fast on Any Device - Windows Report"
-        ],
-        "lifewire.com": [
-          "How to Close All Tabs on Your Computer or Android Browsers"
+        "weather.com": [
+          "Rare, life-threatening flash flooding possible in Los Angeles Tuesday"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T01:53:31+01:00",
+      "last_learning_run": "2026-12-01T01:54:42+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -297,11 +291,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 197869,
-          "last_seen": "2026-12-01T01:53:31+01:00",
+          "seen": 197882,
+          "last_seen": "2026-12-01T01:54:42+01:00",
           "last_title": "Predsednik vlade Janez Janša se je danes v Lendavi srečal s predsednikom madžarske vlade Viktorjem Orbanom. - prava.si",
           "last_provider": "google-news-si",
-          "published": 625674,
+          "published": 625744,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -469,7 +463,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T01:53:41+01:00",
+      "last_learning_run": "2026-12-01T01:54:58+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -579,11 +573,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 223837,
-          "last_seen": "2026-12-01T01:53:41+01:00",
-          "last_title": "Vreme danes: nevihte nad večjim delom Slovenije, na Primorskem tudi burja - Dnevne Novice",
+          "seen": 223857,
+          "last_seen": "2026-12-01T01:54:58+01:00",
+          "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
           "last_provider": "google-news-si",
-          "published": 363696,
+          "published": 363721,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
