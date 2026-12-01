@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-01T16:45:03+01:00",
-  "loop_count": 9608,
+  "updated_at": "2026-12-01T16:47:04+01:00",
+  "loop_count": 9609,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-01T16:44:41+01:00",
+      "last_learning_run": "2026-12-01T16:46:39+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 159907,
-          "last_seen": "2026-12-01T16:44:41+01:00",
-          "last_title": "Anže Kopitar za Bloomberg Adria Slovenija o milijonih, naložbah in življenju po NHL: V slovenski šport še ne bom vlagal | Bloomberg Adria na najdi.si novicah - Najdi.si novice",
+          "seen": 159915,
+          "last_seen": "2026-12-01T16:46:39+01:00",
+          "last_title": "Janja Garnbret do vrha v Kopru! Slovenska šampionka brez težav skozi kvalifikacije (VIDEO in FOTO) - OBALAplus",
           "last_provider": "google-news-si",
-          "published": 588275,
+          "published": 588340,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -231,17 +231,13 @@
       "example_titles": {
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Pomembna zmaga Slovenije na Madžarskem: velik korak proti svetovnemu prvenstvu - 24ur.com",
-          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
-        ],
-        "hcisdpa.org": [
-          "Performing Arts Staff — HCISD Performing Arts",
-          "HCISD Performing Arts"
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
+          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-01T16:44:52+01:00",
+      "last_learning_run": "2026-12-01T16:46:49+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -289,11 +285,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 202076,
-          "last_seen": "2026-12-01T16:44:52+01:00",
-          "last_title": "Zoran Stevanović: Podpisali in overili smo izjavo, da z Janšo ne bomo šli v koalicijo. Druge možnosti so še odprte - Večer",
+          "seen": 202091,
+          "last_seen": "2026-12-01T16:46:49+01:00",
+          "last_title": "Simonič in Kokotova vložila novelo: davčne olajšave iz Avstrije se bodo upoštevale tudi v Sloveniji - Nova24TV",
           "last_provider": "google-news-si",
-          "published": 644784,
+          "published": 644854,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -451,17 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 18,
+      "current_source_count": 15,
       "example_titles": {
         "news.google.com": [
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
-          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net"
+          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
+          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer",
+          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-01T16:45:03+01:00",
+      "last_learning_run": "2026-12-01T16:47:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -577,12 +573,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
-          "seen": 228194,
-          "last_seen": "2026-12-01T16:45:03+01:00",
-          "last_title": "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing Magazin",
-          "last_provider": "google-news-si",
-          "published": 370521,
+          "score": 2.505,
+          "seen": 228208,
+          "last_seen": "2026-12-01T16:47:04+01:00",
+          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
+          "last_provider": "google-news-global",
+          "published": 370546,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -651,12 +647,15 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 20,
+      "current_source_count": 15,
       "example_titles": {
         "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+          "Ob obisku bencinske pumpe v Sloveniji bo zdaj marsikaj drugače: zgodilo se je že danes in sprememba je res velika - Metropolitan.si",
+          "Dominika Čonč na pragu izjemnega reprezentančnega jubileja: 33-letnica bo danes vpisala svoj 100. nastop v dresu Slovenije - Planet Nogomet",
+          "Tekmovalci MasterChef Slovenija v Mariboru navdušili številne obiskovalce - 24ur.com"
+        ],
+        "novanthealth.org": [
+          "Forsyth Medical Center in Winston-Salem | Novant Health"
         ]
       }
     }
