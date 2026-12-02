@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-02T21:16:05+01:00",
-  "loop_count": 10124,
+  "updated_at": "2026-12-02T21:17:10+01:00",
+  "loop_count": 10125,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-02T21:15:45+01:00",
+      "last_learning_run": "2026-12-02T21:16:40+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 163286,
-          "last_seen": "2026-12-02T21:15:45+01:00",
+          "seen": 163290,
+          "last_seen": "2026-12-02T21:16:40+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 621815,
+          "published": 621880,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,21 +227,20 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 6,
+      "current_source_count": 5,
       "example_titles": {
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
           "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV"
         ],
-        "community.hsn.com": [
-          "Marlo Smith Update . - HSN Community",
-          "Talk Among Yourselves Forum - HSN Community"
+        "tw200forum.com": [
+          "Guide to building an Adventure Ready TW200"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-02T21:15:55+01:00",
+      "last_learning_run": "2026-12-02T21:16:51+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -296,11 +295,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 209776,
-          "last_seen": "2026-12-02T21:15:55+01:00",
+          "seen": 209792,
+          "last_seen": "2026-12-02T21:16:51+01:00",
           "last_title": "Legendarni slovenski politik bi danes praznoval 90 let, a se je njegova pot prehitro tragično končala - Metropolitan.si",
           "last_provider": "google-news-si",
-          "published": 680904,
+          "published": 680974,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -461,7 +460,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-02T21:16:05+01:00",
+      "last_learning_run": "2026-12-02T21:17:10+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -578,11 +577,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 235720,
-          "last_seen": "2026-12-02T21:16:05+01:00",
+          "seen": 235738,
+          "last_seen": "2026-12-02T21:17:10+01:00",
           "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 383421,
+          "published": 383446,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
