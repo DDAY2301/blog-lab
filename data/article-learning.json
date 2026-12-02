@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-02T14:45:15+01:00",
-  "loop_count": 10004,
+  "updated_at": "2026-12-02T14:46:02+01:00",
+  "loop_count": 10005,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-02T14:44:54+01:00",
+      "last_learning_run": "2026-12-02T14:45:41+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 162564,
-          "last_seen": "2026-12-02T14:44:54+01:00",
-          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
+          "seen": 162568,
+          "last_seen": "2026-12-02T14:45:41+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 614015,
+          "published": 614080,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -168,6 +168,13 @@
           "seen": 2,
           "last_seen": "2026-10-10T10:24:22+02:00",
           "last_title": "Awesome Warm Autumn Wallpapers - WallpaperAccess",
+          "last_provider": "bing-web"
+        },
+        "auburntigers.com": {
+          "score": 2.335,
+          "seen": 2,
+          "last_seen": "2026-12-02T14:45:41+01:00",
+          "last_title": "Auburn Athletics Celebrates Landmark $93.1M Fundraising Year",
           "last_provider": "bing-web"
         },
         "usctrojans.com": {
@@ -218,26 +225,29 @@
           "last_seen": "2026-12-01T19:12:36+01:00",
           "last_title": "Fox News Stars Mourn Texas ‘Fan Who Became A Friend’ Murdered In Park Attack",
           "last_provider": "bing-web"
-        },
-        "footlocker.com": {
-          "score": 1.97,
-          "seen": 2,
-          "last_seen": "2026-11-28T20:41:37+01:00",
-          "last_title": "Shoes for Men, Women, & Kids | Foot Locker",
-          "last_provider": "bing-web"
         }
       },
-      "current_source_count": 7,
+      "current_source_count": 8,
       "example_titles": {
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV"
+          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
+          "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV"
+        ],
+        "auburntigers.com": [
+          "Gameday Information - Men",
+          "Auburn Athletics Celebrates Landmark $93.1M Fundraising Year"
+        ],
+        "shop.auburntigers.com": [
+          "Headwear"
+        ],
+        "jhs.auburntigers.com": [
+          "Your Gameday Guide to Jordan-Hare Stadium"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-02T14:45:05+01:00",
+      "last_learning_run": "2026-12-02T14:45:51+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +302,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 208012,
-          "last_seen": "2026-12-02T14:45:05+01:00",
-          "last_title": "Simonič in Kokotova vložila novelo: davčne olajšave iz Avstrije se bodo upoštevale tudi v Sloveniji - Nova24TV",
+          "seen": 208026,
+          "last_seen": "2026-12-02T14:45:51+01:00",
+          "last_title": "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
           "last_provider": "google-news-si",
-          "published": 672504,
+          "published": 672574,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +457,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 15,
+      "current_source_count": 14,
       "example_titles": {
         "news.google.com": [
-          "Vlada vabi prebivalce k soustvarjanju demografske prihodnosti Slovenije - Pomurec.com",
-          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
-          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
+          "Vlada vabi prebivalce k soustvarjanju demografske prihodnosti Slovenije - Sobotainfo.com",
+          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
+          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-02T14:45:15+01:00",
+      "last_learning_run": "2026-12-02T14:46:02+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -574,11 +584,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 234034,
-          "last_seen": "2026-12-02T14:45:15+01:00",
+          "seen": 234043,
+          "last_seen": "2026-12-02T14:46:02+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 380421,
+          "published": 380446,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -647,11 +657,8 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 10,
+      "current_source_count": 9,
       "example_titles": {
-        "britannica.com": [
-          "Slovenia | History, Geography, & People | Britannica"
-        ],
         "news.google.com": [
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
           "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
