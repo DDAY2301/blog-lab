@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-02T06:54:44+01:00",
-  "loop_count": 9828,
+  "updated_at": "2026-12-02T07:08:56+01:00",
+  "loop_count": 9829,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-02T06:54:23+01:00",
+      "last_learning_run": "2026-12-02T07:08:27+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 161428,
-          "last_seen": "2026-12-02T06:54:23+01:00",
+          "seen": 161435,
+          "last_seen": "2026-12-02T07:08:27+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 602575,
+          "published": 602640,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 8,
+      "current_source_count": 7,
       "example_titles": {
         "news.google.com": [
           "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
           "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Pozor, vozniki: Danes bodo zaradi kolesarske dirke veljale obsežne zapore cest - Delo.si"
+          "Kot v sanjah: Slovenija že drugič v dveh tednih evropski prvak! (VIDEO) - Šport TV"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-02T06:54:34+01:00",
+      "last_learning_run": "2026-12-02T07:08:42+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -285,11 +285,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 205488,
-          "last_seen": "2026-12-02T06:54:34+01:00",
-          "last_title": "Simonič in Kokotova vložila novelo: davčne olajšave iz Avstrije se bodo upoštevale tudi v Sloveniji - Nova24TV",
+          "seen": 205505,
+          "last_seen": "2026-12-02T07:08:42+01:00",
+          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 660184,
+          "published": 660254,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 14,
+      "current_source_count": 17,
       "example_titles": {
         "news.google.com": [
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
-          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer",
-          "Sonja Lokar: Če boste na dan volitev obsedeli doma, boste dobili tisto, česar nočete - Onaplus"
+          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
+          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-02T06:54:44+01:00",
+      "last_learning_run": "2026-12-02T07:08:56+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -481,8 +481,8 @@
         "accounts.google.com",
         "reddit.com",
         "the-slovenia.com",
-        "tastyblacks.com",
         "baseball-reference.com",
+        "tastyblacks.com",
         "medicalnewstoday.com",
         "timesofindia.indiatimes.com",
         "sanrio.com",
@@ -537,18 +537,18 @@
           "last_title": "25 Reasons to Visit Slovenia at Least Once in Your Lifetime - THE Slovenia",
           "last_provider": "bing-web"
         },
+        "baseball-reference.com": {
+          "score": 3.983,
+          "seen": 5,
+          "last_seen": "2026-12-02T07:08:56+01:00",
+          "last_title": "2026 Boston Red Sox Statistics | Baseball-Reference.com",
+          "last_provider": "bing-web"
+        },
         "tastyblacks.com": {
           "score": 3.45,
           "seen": 4,
           "last_seen": "2026-11-29T13:11:43+01:00",
           "last_title": "Cum in mouth - 127,328 videos - Tasty Blacks. Free Ebony Black Sex Tube Videos.",
-          "last_provider": "bing-web"
-        },
-        "baseball-reference.com": {
-          "score": 2.793,
-          "seen": 4,
-          "last_seen": "2026-11-29T21:39:35+01:00",
-          "last_title": "2020 National League Regular Season Standings | Baseball-Reference.com",
           "last_provider": "bing-web"
         },
         "medicalnewstoday.com": {
@@ -573,12 +573,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
-          "seen": 231651,
-          "last_seen": "2026-12-02T06:54:44+01:00",
-          "last_title": "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing Magazin",
-          "last_provider": "google-news-si",
-          "published": 376021,
+          "score": 2.505,
+          "seen": 231659,
+          "last_seen": "2026-12-02T07:08:56+01:00",
+          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
+          "last_provider": "google-news-global",
+          "published": 376046,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -647,12 +647,15 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 19,
+      "current_source_count": 9,
       "example_titles": {
+        "baseball-reference.com": [
+          "2026 Boston Red Sox Statistics | Baseball-Reference.com"
+        ],
         "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Ko so bile ZDA stare toliko kot danes Slovenija, so bile na robu razpada - Zanima.me"
+          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
+          "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
+          "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
         ]
       }
     }
