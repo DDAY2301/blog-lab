@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-02T16:30:57+01:00",
-  "loop_count": 10044,
+  "updated_at": "2026-12-02T16:38:24+01:00",
+  "loop_count": 10045,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-02T16:30:34+01:00",
+      "last_learning_run": "2026-12-02T16:38:01+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 162798,
-          "last_seen": "2026-12-02T16:30:34+01:00",
-          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
-          "last_provider": "google-news-global",
-          "published": 616615,
+          "seen": 162802,
+          "last_seen": "2026-12-02T16:38:01+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "last_provider": "google-news-si",
+          "published": 616680,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,20 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 6,
+      "current_source_count": 5,
       "example_titles": {
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
-          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
+          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
+          "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV"
+        ],
+        "aljazeera.com": [
+          "Who Is Nayib Bukele? El Salvador’s ‘coolest dictator’"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-02T16:30:47+01:00",
+      "last_learning_run": "2026-12-02T16:38:11+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +295,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 208556,
-          "last_seen": "2026-12-02T16:30:47+01:00",
-          "last_title": "Protestnik, ki je postal predsednik: Stevanović nekoč glas anticepilcev, danes pa enfant terrible, ki je vse postavil na glavo - Metropolitan.si",
+          "seen": 208571,
+          "last_seen": "2026-12-02T16:38:11+01:00",
+          "last_title": "Simonič in Kokotova vložila novelo: davčne olajšave iz Avstrije se bodo upoštevale tudi v Sloveniji - Nova24TV",
           "last_provider": "google-news-si",
-          "published": 675304,
+          "published": 675374,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -450,14 +453,14 @@
       "current_source_count": 15,
       "example_titles": {
         "news.google.com": [
-          "Vlada vabi prebivalce k soustvarjanju demografske prihodnosti Slovenije - Sobotainfo.com",
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net"
+          "Vlada vabi prebivalce k soustvarjanju demografske prihodnosti Slovenije - Pomurec.com",
+          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
+          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-02T16:30:57+01:00",
+      "last_learning_run": "2026-12-02T16:38:24+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -573,12 +576,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
-          "seen": 234588,
-          "last_seen": "2026-12-02T16:30:57+01:00",
+          "score": 2.506,
+          "seen": 234597,
+          "last_seen": "2026-12-02T16:38:24+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 381421,
+          "published": 381446,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -647,15 +650,18 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 11,
       "example_titles": {
-        "britannica.com": [
-          "Slovenia | History, Geography, & People | Britannica"
-        ],
         "news.google.com": [
-          "Tekmovalci MasterChef Slovenija v Mariboru navdušili številne obiskovalce - 24ur.com",
-          "Dominika Čonč na pragu izjemnega reprezentančnega jubileja: 33-letnica bo danes vpisala svoj 100. nastop v dresu Slovenije - Planet Nogomet",
-          "Deset let po sprejetju Nove urbane agende: Kje je danes Slovenija? - Portal GOV.SI"
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
+          "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
+          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
+        ],
+        "godeacs.com": [
+          "Spirit Program (Cheer/Dance/Mascot) - Wake Forest University Athletics"
+        ],
+        "app.godeacs.com": [
+          "Wake Forest Cheer"
         ]
       }
     }
