@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-02T10:29:01+01:00",
-  "loop_count": 9905,
+  "updated_at": "2026-12-02T10:30:45+01:00",
+  "loop_count": 9906,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-02T10:28:39+01:00",
+      "last_learning_run": "2026-12-02T10:30:12+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -125,7 +125,7 @@
           "last_seen": "2026-12-02T10:28:39+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 607580,
+          "published": 607645,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,16 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 7,
+      "current_source_count": 2,
       "example_titles": {
-        "news.google.com": [
-          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV"
+        "speedtest.net": [
+          "Speedtest by Ookla - The Global Broadband Speed Test",
+          "Assessing test results | Ookla®"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-02T10:28:50+01:00",
+      "last_learning_run": "2026-12-02T10:30:26+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -257,6 +256,7 @@
       "preferred_hosts": [
         "pewresearch.org",
         "support.microsoft.com",
+        "timesofindia.indiatimes.com",
         "news.google.com",
         "about.google",
         "erome.com",
@@ -265,8 +265,7 @@
         "dictionary.com",
         "hellovein.com",
         "stateslaws.com",
-        "tarranttx.org",
-        "17track.net"
+        "tarranttx.org"
       ],
       "source_health": {
         "pewresearch.org": {
@@ -283,13 +282,20 @@
           "last_title": "Contact Microsoft customer support | Microsoft Support",
           "last_provider": "bing-web"
         },
+        "timesofindia.indiatimes.com": {
+          "score": 2.825,
+          "seen": 3,
+          "last_seen": "2026-12-02T10:30:26+01:00",
+          "last_title": "India squad for World Cup 2019: India players list in Cricket World Cup 2019 | Times of India",
+          "last_provider": "bing-web"
+        },
         "news.google.com": {
           "score": 2.502,
           "seen": 206654,
           "last_seen": "2026-12-02T10:28:50+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 665574,
+          "published": 665644,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -438,26 +444,19 @@
           "last_seen": "2026-11-30T13:27:05+01:00",
           "last_title": "City and County of San Francisco - SF.gov",
           "last_provider": "bing-web"
-        },
-        "smartasset.com": {
-          "score": 0.945,
-          "seen": 1,
-          "last_seen": "2026-12-01T16:57:38+01:00",
-          "last_title": "New Jersey Estate Tax: Everything You Need to Know",
-          "last_provider": "bing-web"
         }
       },
-      "current_source_count": 15,
+      "current_source_count": 3,
       "example_titles": {
-        "news.google.com": [
-          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
+        "timesofindia.indiatimes.com": [
+          "Chennai Videos | Watch Chennai News Video Online",
+          "US News: US News, Top News in India, US election news, Business news, Sports & International News | Times of India",
+          "India squad for World Cup 2019: India players list in Cricket World Cup 2019 | Times of India"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-02T10:29:01+01:00",
+      "last_learning_run": "2026-12-02T10:30:45+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -573,12 +572,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 232660,
           "last_seen": "2026-12-02T10:29:01+01:00",
           "last_title": "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing Magazin",
           "last_provider": "google-news-si",
-          "published": 377946,
+          "published": 377971,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -647,14 +646,8 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 19,
-      "example_titles": {
-        "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Ko so bile ZDA stare toliko kot danes Slovenija, so bile na robu razpada - Zanima.me"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     }
   },
   "recent_articles": [
