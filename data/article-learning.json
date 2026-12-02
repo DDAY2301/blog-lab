@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-02T16:38:24+01:00",
-  "loop_count": 10045,
+  "updated_at": "2026-12-02T16:40:53+01:00",
+  "loop_count": 10046,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-02T16:38:01+01:00",
+      "last_learning_run": "2026-12-02T16:40:33+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 162802,
-          "last_seen": "2026-12-02T16:38:01+01:00",
+          "seen": 162806,
+          "last_seen": "2026-12-02T16:40:33+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 616680,
+          "published": 616745,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,20 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 5,
+      "current_source_count": 4,
       "example_titles": {
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
           "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV"
-        ],
-        "aljazeera.com": [
-          "Who Is Nayib Bukele? El Salvador’s ‘coolest dictator’"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-02T16:38:11+01:00",
+      "last_learning_run": "2026-12-02T16:40:43+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -295,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 208571,
-          "last_seen": "2026-12-02T16:38:11+01:00",
-          "last_title": "Simonič in Kokotova vložila novelo: davčne olajšave iz Avstrije se bodo upoštevale tudi v Sloveniji - Nova24TV",
+          "seen": 208586,
+          "last_seen": "2026-12-02T16:40:43+01:00",
+          "last_title": "Protestnik, ki je postal predsednik: Stevanović nekoč glas anticepilcev, danes pa enfant terrible, ki je vse postavil na glavo - Metropolitan.si",
           "last_provider": "google-news-si",
-          "published": 675374,
+          "published": 675444,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -453,14 +450,14 @@
       "current_source_count": 15,
       "example_titles": {
         "news.google.com": [
-          "Vlada vabi prebivalce k soustvarjanju demografske prihodnosti Slovenije - Pomurec.com",
-          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
-          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
+          "Vlada vabi prebivalce k soustvarjanju demografske prihodnosti Slovenije - Sobotainfo.com",
+          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
+          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-02T16:38:24+01:00",
+      "last_learning_run": "2026-12-02T16:40:53+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -500,9 +497,9 @@
           "last_provider": "bing-web"
         },
         "britannica.com": {
-          "score": 55.475,
-          "seen": 226,
-          "last_seen": "2026-12-02T16:30:57+01:00",
+          "score": 55.72,
+          "seen": 227,
+          "last_seen": "2026-12-02T16:40:53+01:00",
           "last_title": "Slovenia | History, Geography, & People | Britannica",
           "last_provider": "bing-web"
         },
@@ -577,11 +574,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 234597,
-          "last_seen": "2026-12-02T16:38:24+01:00",
+          "seen": 234606,
+          "last_seen": "2026-12-02T16:40:53+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 381446,
+          "published": 381471,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -650,18 +647,15 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 11,
+      "current_source_count": 10,
       "example_titles": {
+        "britannica.com": [
+          "Slovenia | History, Geography, & People | Britannica"
+        ],
         "news.google.com": [
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
           "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
-        ],
-        "godeacs.com": [
-          "Spirit Program (Cheer/Dance/Mascot) - Wake Forest University Athletics"
-        ],
-        "app.godeacs.com": [
-          "Wake Forest Cheer"
         ]
       }
     }
