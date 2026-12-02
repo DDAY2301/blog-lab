@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-02T20:41:48+01:00",
-  "loop_count": 10109,
+  "updated_at": "2026-12-02T20:43:05+01:00",
+  "loop_count": 10110,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-02T20:41:26+01:00",
+      "last_learning_run": "2026-12-02T20:42:43+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 163189,
-          "last_seen": "2026-12-02T20:41:26+01:00",
+          "seen": 163197,
+          "last_seen": "2026-12-02T20:42:43+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 620840,
+          "published": 620905,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-02T20:41:38+01:00",
+      "last_learning_run": "2026-12-02T20:42:54+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 209540,
-          "last_seen": "2026-12-02T20:41:38+01:00",
+          "seen": 209554,
+          "last_seen": "2026-12-02T20:42:54+01:00",
           "last_title": "Pred dobrim mesecem skupaj v Mariboru, danes oba izvoljena župana: Kaj sta takrat napovedala Frangež in Mesec? - Mariborinfo.com",
           "last_provider": "google-news-si",
-          "published": 679854,
+          "published": 679924,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,7 +447,7 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 15,
+      "current_source_count": 14,
       "example_titles": {
         "news.google.com": [
           "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-02T20:41:48+01:00",
+      "last_learning_run": "2026-12-02T20:43:05+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -497,10 +497,10 @@
           "last_provider": "bing-web"
         },
         "britannica.com": {
-          "score": 56.455,
-          "seen": 230,
-          "last_seen": "2026-12-02T18:26:20+01:00",
-          "last_title": "Slovenia | History, Geography, & People | Britannica",
+          "score": 56.945,
+          "seen": 231,
+          "last_seen": "2026-12-02T20:43:05+01:00",
+          "last_title": "Desi | Term, History, & Culture | Britannica",
           "last_provider": "bing-web"
         },
         "youtube.com": {
@@ -574,11 +574,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 235525,
-          "last_seen": "2026-12-02T20:41:48+01:00",
-          "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
-          "last_provider": "google-news-si",
-          "published": 383046,
+          "seen": 235534,
+          "last_seen": "2026-12-02T20:43:05+01:00",
+          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
+          "last_provider": "google-news-global",
+          "published": 383071,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -647,12 +647,15 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 19,
+      "current_source_count": 10,
       "example_titles": {
+        "britannica.com": [
+          "Desi | Term, History, & Culture | Britannica"
+        ],
         "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+          "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
+          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
         ]
       }
     }
