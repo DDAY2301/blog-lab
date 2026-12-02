@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-02T01:38:37+01:00",
-  "loop_count": 9784,
+  "updated_at": "2026-12-02T01:39:39+01:00",
+  "loop_count": 9785,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-02T01:38:16+01:00",
+      "last_learning_run": "2026-12-02T01:39:15+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 161127,
-          "last_seen": "2026-12-02T01:38:16+01:00",
+          "seen": 161136,
+          "last_seen": "2026-12-02T01:39:15+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 599715,
+          "published": 599780,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -230,14 +230,14 @@
       "current_source_count": 9,
       "example_titles": {
         "news.google.com": [
-          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV"
+          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
+          "Pozor, vozniki: Danes bodo zaradi kolesarske dirke veljale obsežne zapore cest - Delo.si"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-02T01:38:27+01:00",
+      "last_learning_run": "2026-12-02T01:39:29+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -285,11 +285,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 204841,
-          "last_seen": "2026-12-02T01:38:27+01:00",
-          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
+          "seen": 204854,
+          "last_seen": "2026-12-02T01:39:29+01:00",
+          "last_title": "Simonič in Kokotova vložila novelo: davčne olajšave iz Avstrije se bodo upoštevale tudi v Sloveniji - Nova24TV",
           "last_provider": "google-news-si",
-          "published": 657104,
+          "published": 657174,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 16,
+      "current_source_count": 13,
       "example_titles": {
         "news.google.com": [
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
-          "V Sloveniji odprta volišča: Volivci danes odločajo o štirih pomembnih vprašanjih - Mariborinfo.com"
+          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer",
+          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-02T01:38:37+01:00",
+      "last_learning_run": "2026-12-02T01:39:39+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -490,10 +490,10 @@
       ],
       "source_health": {
         "lonelyplanet.com": {
-          "score": 142.59,
-          "seen": 97,
-          "last_seen": "2026-12-01T01:10:01+01:00",
-          "last_title": "11 Things to Know Before Traveling to Slovenia - Lonely Planet",
+          "score": 143.78,
+          "seen": 98,
+          "last_seen": "2026-12-02T01:39:39+01:00",
+          "last_title": "10 Best Beaches in Thailand - Lonely Planet",
           "last_provider": "bing-web"
         },
         "britannica.com": {
@@ -574,11 +574,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 231002,
-          "last_seen": "2026-12-02T01:38:37+01:00",
+          "seen": 231013,
+          "last_seen": "2026-12-02T01:39:39+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 374921,
+          "published": 374946,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -647,10 +647,10 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 11,
+      "current_source_count": 12,
       "example_titles": {
-        "britannica.com": [
-          "Slovenia | History, Geography, & People | Britannica"
+        "lonelyplanet.com": [
+          "10 Best Beaches in Thailand - Lonely Planet"
         ],
         "news.google.com": [
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
