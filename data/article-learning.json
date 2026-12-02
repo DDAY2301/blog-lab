@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-02T23:10:31+01:00",
-  "loop_count": 10167,
+  "updated_at": "2026-12-02T23:11:27+01:00",
+  "loop_count": 10168,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-02T23:10:10+01:00",
+      "last_learning_run": "2026-12-02T23:11:05+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -39,8 +39,8 @@
         "microsoft.com",
         "support.microsoft.com",
         "amazon.com",
-        "answers.com",
         "youtube.com",
+        "answers.com",
         "mlb.com",
         "aarp.org",
         "city-data.com",
@@ -77,18 +77,18 @@
           "last_title": "Bar Stools | Amazon.com",
           "last_provider": "bing-web"
         },
+        "youtube.com": {
+          "score": 8.738,
+          "seen": 15,
+          "last_seen": "2026-12-02T23:11:05+01:00",
+          "last_title": "YouTube - YouTube",
+          "last_provider": "bing-web"
+        },
         "answers.com": {
           "score": 8.682,
           "seen": 12,
           "last_seen": "2026-12-01T16:58:17+01:00",
           "last_title": "What are some dog commands in Japanese? - Answers",
-          "last_provider": "bing-web"
-        },
-        "youtube.com": {
-          "score": 8.108,
-          "seen": 14,
-          "last_seen": "2026-12-02T12:16:13+01:00",
-          "last_title": "Epson Printer Reset L130, L220, L360, L365 Waste Ink Pad Fix with ...",
           "last_provider": "bing-web"
         },
         "mlb.com": {
@@ -125,7 +125,7 @@
           "last_seen": "2026-12-02T23:10:10+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 624610,
+          "published": 624675,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,15 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 8,
+      "current_source_count": 1,
       "example_titles": {
-        "news.google.com": [
-          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV"
+        "youtube.com": [
+          "YouTube - YouTube"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-02T23:10:20+01:00",
+      "last_learning_run": "2026-12-02T23:11:16+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -296,7 +294,7 @@
           "last_seen": "2026-12-02T23:10:20+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 683914,
+          "published": 683984,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +445,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 16,
-      "example_titles": {
-        "news.google.com": [
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
-          "V Sloveniji odprta volišča: Volivci danes odločajo o štirih pomembnih vprašanjih - Mariborinfo.com"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "aktualno": {
-      "last_learning_run": "2026-12-02T23:10:31+01:00",
+      "last_learning_run": "2026-12-02T23:11:27+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -529,12 +521,12 @@
           "last_provider": "bing-web"
         },
         "reddit.com": {
-          "score": 7.402,
+          "score": 7.892,
           "published": 7906,
           "last_output_id": "duckduckgo-287dab86",
-          "seen": 11,
-          "last_seen": "2026-12-02T15:10:00+01:00",
-          "last_title": "I searched something on pornhub and got a warning - Reddit",
+          "seen": 12,
+          "last_seen": "2026-12-02T23:11:27+01:00",
+          "last_title": "Emojis that change during the Instagram Pong game Easter Egg",
           "last_provider": "bing-web"
         },
         "baseball-reference.com": {
@@ -580,12 +572,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 236314,
           "last_seen": "2026-12-02T23:10:31+01:00",
           "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 384496,
+          "published": 384521,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -649,12 +641,17 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 18,
+      "current_source_count": 4,
       "example_titles": {
-        "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+        "reddit.com": [
+          "Emojis that change during the Instagram Pong game Easter Egg"
+        ],
+        "instagram.com": [
+          "Instagram"
+        ],
+        "support.google.com": [
+          "YouTube Partner Manager overview - YouTube Help",
+          "Creator responsibility - YouTube Help"
         ]
       }
     }
