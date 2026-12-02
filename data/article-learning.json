@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-02T16:30:06+01:00",
-  "loop_count": 10043,
+  "updated_at": "2026-12-02T16:30:57+01:00",
+  "loop_count": 10044,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-02T16:29:35+01:00",
+      "last_learning_run": "2026-12-02T16:30:34+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 162792,
-          "last_seen": "2026-12-02T16:29:35+01:00",
-          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
-          "last_provider": "google-news-si",
-          "published": 616550,
+          "seen": 162798,
+          "last_seen": "2026-12-02T16:30:34+01:00",
+          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
+          "last_provider": "google-news-global",
+          "published": 616615,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 7,
+      "current_source_count": 6,
       "example_titles": {
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV"
+          "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
+          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-02T16:29:55+01:00",
+      "last_learning_run": "2026-12-02T16:30:47+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 208541,
-          "last_seen": "2026-12-02T16:29:55+01:00",
+          "seen": 208556,
+          "last_seen": "2026-12-02T16:30:47+01:00",
           "last_title": "Protestnik, ki je postal predsednik: Stevanović nekoč glas anticepilcev, danes pa enfant terrible, ki je vse postavil na glavo - Metropolitan.si",
           "last_provider": "google-news-si",
-          "published": 675234,
+          "published": 675304,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-02T16:30:06+01:00",
+      "last_learning_run": "2026-12-02T16:30:57+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -497,9 +497,9 @@
           "last_provider": "bing-web"
         },
         "britannica.com": {
-          "score": 55.23,
-          "seen": 225,
-          "last_seen": "2026-12-02T16:28:56+01:00",
+          "score": 55.475,
+          "seen": 226,
+          "last_seen": "2026-12-02T16:30:57+01:00",
           "last_title": "Slovenia | History, Geography, & People | Britannica",
           "last_provider": "bing-web"
         },
@@ -573,12 +573,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
-          "seen": 234580,
-          "last_seen": "2026-12-02T16:30:06+01:00",
-          "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
-          "last_provider": "google-news-si",
-          "published": 381396,
+          "score": 2.505,
+          "seen": 234588,
+          "last_seen": "2026-12-02T16:30:57+01:00",
+          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
+          "last_provider": "google-news-global",
+          "published": 381421,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -647,12 +647,15 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 19,
+      "current_source_count": 9,
       "example_titles": {
+        "britannica.com": [
+          "Slovenia | History, Geography, & People | Britannica"
+        ],
         "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+          "Tekmovalci MasterChef Slovenija v Mariboru navdušili številne obiskovalce - 24ur.com",
+          "Dominika Čonč na pragu izjemnega reprezentančnega jubileja: 33-letnica bo danes vpisala svoj 100. nastop v dresu Slovenije - Planet Nogomet",
+          "Deset let po sprejetju Nove urbane agende: Kje je danes Slovenija? - Portal GOV.SI"
         ]
       }
     }
