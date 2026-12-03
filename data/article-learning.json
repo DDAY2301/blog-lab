@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-03T20:26:40+01:00",
-  "loop_count": 10550,
+  "updated_at": "2026-12-03T20:28:05+01:00",
+  "loop_count": 10551,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-03T20:26:16+01:00",
+      "last_learning_run": "2026-12-03T20:27:42+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -50,9 +50,9 @@
       ],
       "source_health": {
         "lonelyplanet.com": {
-          "score": 54.67,
-          "seen": 71,
-          "last_seen": "2026-12-03T18:56:43+01:00",
+          "score": 55.44,
+          "seen": 72,
+          "last_seen": "2026-12-03T20:27:42+01:00",
           "last_title": "11 Things to Know Before Traveling to Slovenia - Lonely Planet",
           "last_provider": "bing-web"
         },
@@ -127,12 +127,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.498,
-          "seen": 166011,
-          "last_seen": "2026-12-03T20:26:16+01:00",
-          "last_title": "Poslanci in poslanke s 53 glasovi podpore potrdili vladno ekipo Roberta Goloba - rtvslo.si",
-          "last_provider": "google-news-global",
-          "published": 649505,
+          "score": 2.502,
+          "seen": 166016,
+          "last_seen": "2026-12-03T20:27:42+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "last_provider": "google-news-si",
+          "published": 649570,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,8 +227,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 7,
+      "current_source_count": 6,
       "example_titles": {
+        "lonelyplanet.com": [
+          "11 Things to Know Before Traveling to Slovenia - Lonely Planet"
+        ],
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
@@ -237,7 +240,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-03T20:26:28+01:00",
+      "last_learning_run": "2026-12-03T20:27:54+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +295,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 216067,
-          "last_seen": "2026-12-03T20:26:28+01:00",
+          "seen": 216082,
+          "last_seen": "2026-12-03T20:27:54+01:00",
           "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
           "last_provider": "google-news-global",
-          "published": 710724,
+          "published": 710794,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +460,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-03T20:26:40+01:00",
+      "last_learning_run": "2026-12-03T20:28:05+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -581,11 +584,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 241515,
-          "last_seen": "2026-12-03T20:26:40+01:00",
+          "seen": 241534,
+          "last_seen": "2026-12-03T20:28:05+01:00",
           "last_title": "Od propada do ponosa Slovenije: čez mitnico je šlo vse, od soli do žafrana - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 394071,
+          "published": 394096,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
