@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-03T09:41:55+01:00",
-  "loop_count": 10299,
+  "updated_at": "2026-12-03T09:42:49+01:00",
+  "loop_count": 10300,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-03T09:41:33+01:00",
+      "last_learning_run": "2026-12-03T09:42:26+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.498,
-          "seen": 164345,
-          "last_seen": "2026-12-03T09:41:33+01:00",
-          "last_title": "Lakersi trenirali v Stožicah, obiskali Ljubljanski grad in se zapeljali po Ljubljanici - RTV SLO",
-          "last_provider": "google-news-global",
-          "published": 633190,
+          "seen": 164352,
+          "last_seen": "2026-12-03T09:42:26+01:00",
+          "last_title": "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
+          "last_provider": "google-news-si",
+          "published": 633255,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,22 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 4,
+      "current_source_count": 7,
       "example_titles": {
-        "microsoft.com": [
-          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
-          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps"
-        ],
-        "support.microsoft.com": [
-          "Sign in to Microsoft 365 | Microsoft Support"
-        ],
         "news.google.com": [
-          "Lakersi trenirali v Stožicah, obiskali Ljubljanski grad in se zapeljali po Ljubljanici - RTV SLO"
+          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
+          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-03T09:41:44+01:00",
+      "last_learning_run": "2026-12-03T09:42:38+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -297,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 212380,
-          "last_seen": "2026-12-03T09:41:44+01:00",
-          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
+          "seen": 212396,
+          "last_seen": "2026-12-03T09:42:38+01:00",
+          "last_title": "Svoboda z ustavno obtožbo nad premierja Janšo, SD z interpelacijo zoper ministra Kajzerja - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 693154,
+          "published": 693224,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -452,17 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 15,
+      "current_source_count": 16,
       "example_titles": {
         "news.google.com": [
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
-          "Nataša Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Slovenske novice"
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
+          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
+          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-03T09:41:55+01:00",
+      "last_learning_run": "2026-12-03T09:42:49+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -586,11 +581,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 237968,
-          "last_seen": "2026-12-03T09:41:55+01:00",
+          "seen": 237979,
+          "last_seen": "2026-12-03T09:42:49+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 387796,
+          "published": 387821,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -654,17 +649,15 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 13,
+      "current_source_count": 12,
       "example_titles": {
         "news.google.com": [
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
           "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
         ],
-        "foodinjapan.org": [
-          "Tempura: History, Recipe & Where to Eat in Tokyo",
-          "Nagasaki Tempura - Discover Japan's Original Fried Dish",
-          "Tempura in Japan – Kakiage, Nagasaki Style & Tips"
+        "chatgpt.com": [
+          "ChatGPT Plan | Free"
         ]
       }
     }
