@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-03T09:29:45+01:00",
-  "loop_count": 10296,
+  "updated_at": "2026-12-03T09:30:42+01:00",
+  "loop_count": 10297,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-03T09:29:25+01:00",
+      "last_learning_run": "2026-12-03T09:30:14+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 164335,
-          "last_seen": "2026-12-03T09:29:25+01:00",
-          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
-          "last_provider": "google-news-si",
-          "published": 632995,
+          "seen": 164340,
+          "last_seen": "2026-12-03T09:30:14+01:00",
+          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
+          "last_provider": "google-news-global",
+          "published": 633060,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -233,14 +233,11 @@
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
           "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV"
-        ],
-        "inchcalculator.com": [
-          "How Many Days Until July 1st? - Inch Calculator"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-03T09:29:34+01:00",
+      "last_learning_run": "2026-12-03T09:30:28+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -295,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 212335,
-          "last_seen": "2026-12-03T09:29:34+01:00",
-          "last_title": "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
+          "seen": 212350,
+          "last_seen": "2026-12-03T09:30:28+01:00",
+          "last_title": "Svoboda z ustavno obtožbo nad premierja Janšo, SD z interpelacijo zoper ministra Kajzerja - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 692944,
+          "published": 693014,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -453,14 +450,14 @@
       "current_source_count": 15,
       "example_titles": {
         "news.google.com": [
-          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
+          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
+          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-03T09:29:45+01:00",
+      "last_learning_run": "2026-12-03T09:30:42+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -584,11 +581,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 237930,
-          "last_seen": "2026-12-03T09:29:45+01:00",
+          "seen": 237940,
+          "last_seen": "2026-12-03T09:30:42+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 387721,
+          "published": 387746,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -659,8 +656,8 @@
           "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
         ],
-        "finance.yahoo.com": [
-          "Direxion Daily Junior Gold Miners Index Bull 2X Shares (JNUG) Interactive Stock Chart - Yahoo Finance"
+        "bbc.co.uk": [
+          "BBC - Home"
         ]
       }
     }
