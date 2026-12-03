@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-03T16:15:23+01:00",
-  "loop_count": 10458,
+  "updated_at": "2026-12-03T16:16:14+01:00",
+  "loop_count": 10459,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-03T16:15:00+01:00",
+      "last_learning_run": "2026-12-03T16:15:54+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.498,
-          "seen": 165322,
-          "last_seen": "2026-12-03T16:15:00+01:00",
+          "seen": 165329,
+          "last_seen": "2026-12-03T16:15:54+01:00",
           "last_title": "Poslanci in poslanke s 53 glasovi podpore potrdili vladno ekipo Roberta Goloba - rtvslo.si",
           "last_provider": "google-news-global",
-          "published": 643525,
+          "published": 643590,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-03T16:15:12+01:00",
+      "last_learning_run": "2026-12-03T16:16:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 214706,
-          "last_seen": "2026-12-03T16:15:12+01:00",
+          "seen": 214721,
+          "last_seen": "2026-12-03T16:16:04+01:00",
           "last_title": "Legendarni slovenski politik bi danes praznoval 90 let, a se je njegova pot prehitro tragično končala - Metropolitan.si",
           "last_provider": "google-news-si",
-          "published": 704284,
+          "published": 704354,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-03T16:15:23+01:00",
+      "last_learning_run": "2026-12-03T16:16:14+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -581,11 +581,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 240170,
-          "last_seen": "2026-12-03T16:15:23+01:00",
+          "seen": 240180,
+          "last_seen": "2026-12-03T16:16:14+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 391771,
+          "published": 391796,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -649,15 +649,12 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 11,
+      "current_source_count": 10,
       "example_titles": {
         "news.google.com": [
-          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana"
-        ],
-        "finance.yahoo.com": [
-          "Hormel Foods Corporation (HRL) Stock Price, News, Quote & History - Yahoo Finance"
+          "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
+          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
         ]
       }
     }
