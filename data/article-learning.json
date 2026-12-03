@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-03T07:46:42+01:00",
-  "loop_count": 10254,
+  "updated_at": "2026-12-03T07:47:31+01:00",
+  "loop_count": 10255,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-03T07:46:11+01:00",
+      "last_learning_run": "2026-12-03T07:47:09+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 164079,
-          "last_seen": "2026-12-03T07:46:11+01:00",
-          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
-          "last_provider": "google-news-si",
-          "published": 630265,
+          "seen": 164084,
+          "last_seen": "2026-12-03T07:47:09+01:00",
+          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
+          "last_provider": "google-news-global",
+          "published": 630330,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,15 +227,8 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 7,
+      "current_source_count": 5,
       "example_titles": {
-        "microsoft.com": [
-          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
-          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps"
-        ],
-        "support.microsoft.com": [
-          "Sign in to Microsoft 365 | Microsoft Support"
-        ],
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
@@ -244,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-03T07:46:22+01:00",
+      "last_learning_run": "2026-12-03T07:47:20+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -299,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 211718,
-          "last_seen": "2026-12-03T07:46:22+01:00",
-          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
+          "seen": 211734,
+          "last_seen": "2026-12-03T07:47:20+01:00",
+          "last_title": "Vlada vabi prebivalce k soustvarjanju demografske prihodnosti Slovenije - Mariborinfo.com",
           "last_provider": "google-news-si",
-          "published": 690004,
+          "published": 690074,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -454,17 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 14,
+      "current_source_count": 16,
       "example_titles": {
         "news.google.com": [
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
-          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
+          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
+          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-03T07:46:42+01:00",
+      "last_learning_run": "2026-12-03T07:47:31+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -587,12 +580,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
-          "seen": 237403,
-          "last_seen": "2026-12-03T07:46:42+01:00",
-          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
-          "last_provider": "google-news-global",
-          "published": 386671,
+          "score": 2.506,
+          "seen": 237421,
+          "last_seen": "2026-12-03T07:47:31+01:00",
+          "last_title": "Ko je Slovenijo priznala evropska dvanajsterica. \"Od danes dihamo lažje.\" - rtvslo.si",
+          "last_provider": "google-news-si",
+          "published": 386696,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -656,15 +649,12 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 18,
       "example_titles": {
         "news.google.com": [
-          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana"
-        ],
-        "craigslist.org": [
-          "craigslist: denver jobs, apartments, for sale, services, community, and events"
+          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
         ]
       }
     }
