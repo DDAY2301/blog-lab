@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-03T08:25:55+01:00",
-  "loop_count": 10268,
+  "updated_at": "2026-12-03T08:26:44+01:00",
+  "loop_count": 10269,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-03T08:25:25+01:00",
+      "last_learning_run": "2026-12-03T08:26:21+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -85,9 +85,9 @@
           "last_provider": "bing-web"
         },
         "youtube.com": {
-          "score": 8.738,
-          "seen": 15,
-          "last_seen": "2026-12-02T23:11:05+01:00",
+          "score": 9.368,
+          "seen": 16,
+          "last_seen": "2026-12-03T08:26:21+01:00",
           "last_title": "YouTube - YouTube",
           "last_provider": "bing-web"
         },
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 164171,
-          "last_seen": "2026-12-03T08:25:25+01:00",
-          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
-          "last_provider": "google-news-global",
-          "published": 631175,
+          "seen": 164175,
+          "last_seen": "2026-12-03T08:26:21+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "last_provider": "google-news-si",
+          "published": 631240,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -229,6 +229,9 @@
       },
       "current_source_count": 5,
       "example_titles": {
+        "youtube.com": [
+          "YouTube - YouTube"
+        ],
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
@@ -237,7 +240,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-03T08:25:43+01:00",
+      "last_learning_run": "2026-12-03T08:26:32+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +295,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 211929,
-          "last_seen": "2026-12-03T08:25:43+01:00",
+          "seen": 211944,
+          "last_seen": "2026-12-03T08:26:32+01:00",
           "last_title": "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
           "last_provider": "google-news-si",
-          "published": 690984,
+          "published": 691054,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +460,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-03T08:25:55+01:00",
+      "last_learning_run": "2026-12-03T08:26:44+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -581,11 +584,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 237605,
-          "last_seen": "2026-12-03T08:25:55+01:00",
+          "seen": 237614,
+          "last_seen": "2026-12-03T08:26:44+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 387021,
+          "published": 387046,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
