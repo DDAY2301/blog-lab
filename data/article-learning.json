@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-03T21:45:40+01:00",
-  "loop_count": 10584,
+  "updated_at": "2026-12-03T21:56:39+01:00",
+  "loop_count": 10585,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-03T21:45:20+01:00",
+      "last_learning_run": "2026-12-03T21:56:12+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -50,9 +50,9 @@
       ],
       "source_health": {
         "lonelyplanet.com": {
-          "score": 59.29,
-          "seen": 77,
-          "last_seen": "2026-12-03T21:45:20+01:00",
+          "score": 60.06,
+          "seen": 78,
+          "last_seen": "2026-12-03T21:56:12+01:00",
           "last_title": "11 Things to Know Before Traveling to Slovenia - Lonely Planet",
           "last_provider": "bing-web"
         },
@@ -128,11 +128,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 166253,
-          "last_seen": "2026-12-03T21:45:20+01:00",
+          "seen": 166257,
+          "last_seen": "2026-12-03T21:56:12+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 651715,
+          "published": 651780,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -233,14 +233,14 @@
           "11 Things to Know Before Traveling to Slovenia - Lonely Planet"
         ],
         "news.google.com": [
+          "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
-          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
-          "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV"
+          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-03T21:45:30+01:00",
+      "last_learning_run": "2026-12-03T21:56:27+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -295,11 +295,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 216567,
-          "last_seen": "2026-12-03T21:45:30+01:00",
+          "seen": 216582,
+          "last_seen": "2026-12-03T21:56:27+01:00",
           "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
           "last_provider": "google-news-global",
-          "published": 713104,
+          "published": 713174,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -453,14 +453,14 @@
       "current_source_count": 15,
       "example_titles": {
         "news.google.com": [
-          "Dr. Vesna V. Godina: Referendumi so v Sloveniji v resnici edini ostanki prave demokracije - Onaplus",
+          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
           "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
           "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-03T21:45:40+01:00",
+      "last_learning_run": "2026-12-03T21:56:39+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -584,11 +584,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 242017,
-          "last_seen": "2026-12-03T21:45:40+01:00",
-          "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
+          "seen": 242036,
+          "last_seen": "2026-12-03T21:56:39+01:00",
+          "last_title": "Od propada do ponosa Slovenije: čez mitnico je šlo vse, od soli do žafrana - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 394921,
+          "published": 394946,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -652,7 +652,7 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 18,
+      "current_source_count": 19,
       "example_titles": {
         "news.google.com": [
           "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
