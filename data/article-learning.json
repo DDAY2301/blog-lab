@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-03T18:27:27+01:00",
-  "loop_count": 10510,
+  "updated_at": "2026-12-03T18:28:28+01:00",
+  "loop_count": 10511,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-03T18:26:55+01:00",
+      "last_learning_run": "2026-12-03T18:27:56+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -44,9 +44,9 @@
         "mlb.com",
         "aarp.org",
         "city-data.com",
+        "canadavisa.com",
         "truckingboards.com",
-        "news.google.com",
-        "biologyinsights.com"
+        "news.google.com"
       ],
       "source_health": {
         "lonelyplanet.com": {
@@ -112,6 +112,13 @@
           "last_title": "Politics and Other Controversies Forum - The premier community for US politics, elections, and government debate. Join Democrats, Republicans, and Independents to discuss Congress,",
           "last_provider": "bing-web"
         },
+        "canadavisa.com": {
+          "score": 2.955,
+          "seen": 3,
+          "last_seen": "2026-12-03T18:27:56+01:00",
+          "last_title": "Approve or Reject?Status : Your processed decision envelope has been dispatched from the IRCC Office",
+          "last_provider": "bing-web"
+        },
         "truckingboards.com": {
           "score": 2.691,
           "seen": 3,
@@ -121,11 +128,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 165702,
-          "last_seen": "2026-12-03T18:26:55+01:00",
-          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
+          "seen": 165707,
+          "last_seen": "2026-12-03T18:27:56+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 646905,
+          "published": 646970,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -218,26 +225,24 @@
           "last_seen": "2026-12-02T11:25:25+01:00",
           "last_title": "Free Creative Google Slide and PowerPoint templates",
           "last_provider": "bing-web"
-        },
-        "baseball-reference.com": {
-          "score": 2.05,
-          "seen": 4,
-          "last_seen": "2026-12-03T18:01:02+01:00",
-          "last_title": "Yoshinobu Yamamoto - BR Bullpen - Baseball-Reference.com",
-          "last_provider": "bing-web"
         }
       },
-      "current_source_count": 10,
+      "current_source_count": 8,
       "example_titles": {
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija bo bron lovila proti Finski, Francija po štirih nizih v finale - Delo.si"
+          "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
+          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
+        ],
+        "canadavisa.com": [
+          "The decision envelope meaning ?????",
+          "VFS Tracking: NO RECORDS FOUND",
+          "Approve or Reject?Status : Your processed decision envelope has been dispatched from the IRCC Office"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-03T18:27:15+01:00",
+      "last_learning_run": "2026-12-03T18:28:07+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +297,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 215482,
-          "last_seen": "2026-12-03T18:27:15+01:00",
+          "seen": 215498,
+          "last_seen": "2026-12-03T18:28:07+01:00",
           "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
           "last_provider": "google-news-global",
-          "published": 707924,
+          "published": 707994,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +462,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-03T18:27:27+01:00",
+      "last_learning_run": "2026-12-03T18:28:28+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -581,11 +586,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 240916,
-          "last_seen": "2026-12-03T18:27:27+01:00",
+          "seen": 240926,
+          "last_seen": "2026-12-03T18:28:28+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 393071,
+          "published": 393096,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
