@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-03T16:55:50+01:00",
-  "loop_count": 10472,
+  "updated_at": "2026-12-03T16:56:48+01:00",
+  "loop_count": 10473,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-03T16:55:30+01:00",
+      "last_learning_run": "2026-12-03T16:56:23+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -120,12 +120,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.502,
-          "seen": 165415,
-          "last_seen": "2026-12-03T16:55:30+01:00",
-          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
-          "last_provider": "google-news-si",
-          "published": 644435,
+          "score": 2.498,
+          "seen": 165416,
+          "last_seen": "2026-12-03T16:56:23+01:00",
+          "last_title": "Lakersi trenirali v Stožicah, obiskali Ljubljanski grad in se zapeljali po Ljubljanici - RTV SLO",
+          "last_provider": "google-news-global",
+          "published": 644500,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,23 +227,25 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 7,
+      "current_source_count": 5,
       "example_titles": {
         "news.google.com": [
-          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
-          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si"
+          "Lakersi trenirali v Stožicah, obiskali Ljubljanski grad in se zapeljali po Ljubljanici - RTV SLO"
         ],
-        "kahoot.it": [
-          "Kahoot - Official Site"
+        "xnxx.com": [
+          "'xnnx' Search - XNXX.COM",
+          "Today's selection - XNXX.COM"
         ],
-        "reddit.com": [
-          "Managing names in Kahoot : r/Teachers - Reddit"
+        "amp.xnxx.com": [
+          "Free Porn, Sex, Tube Videos, XXX Pics, Pussy in Porno Movies - XNXX.COM"
+        ],
+        "xhamster.com": [
+          "Free Xnnx Porn Videos | xHamster"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-03T16:55:40+01:00",
+      "last_learning_run": "2026-12-03T16:56:37+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -298,11 +300,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 214901,
-          "last_seen": "2026-12-03T16:55:40+01:00",
-          "last_title": "Bavčar o izbrisanih: Obžalujem, čeprav je zakon omogočal vsem ureditev državljanstva - RTV SLO",
-          "last_provider": "google-news-si",
-          "published": 705264,
+          "seen": 214917,
+          "last_seen": "2026-12-03T16:56:37+01:00",
+          "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
+          "last_provider": "google-news-global",
+          "published": 705334,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -453,17 +455,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 15,
+      "current_source_count": 16,
       "example_titles": {
         "news.google.com": [
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
-          "Nataša Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Slovenske novice"
+          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
+          "Predsednik vlade na Evropskem svetu: Kohezija in skupna kmetijska politika sta ključni za Evropo - Portal GOV.SI"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-03T16:55:50+01:00",
+      "last_learning_run": "2026-12-03T16:56:48+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -587,11 +589,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 240368,
-          "last_seen": "2026-12-03T16:55:50+01:00",
+          "seen": 240386,
+          "last_seen": "2026-12-03T16:56:48+01:00",
           "last_title": "Od propada do ponosa Slovenije: čez mitnico je šlo vse, od soli do žafrana - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 392121,
+          "published": 392146,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
