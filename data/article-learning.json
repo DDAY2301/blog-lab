@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-03T09:02:43+01:00",
-  "loop_count": 10285,
+  "updated_at": "2026-12-03T09:10:38+01:00",
+  "loop_count": 10286,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-03T09:02:16+01:00",
+      "last_learning_run": "2026-12-03T09:10:11+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -71,10 +71,10 @@
           "last_provider": "bing-web"
         },
         "amazon.com": {
-          "score": 13.019,
-          "seen": 10,
-          "last_seen": "2026-12-02T03:09:31+01:00",
-          "last_title": "Bar Stools | Amazon.com",
+          "score": 15.213,
+          "seen": 12,
+          "last_seen": "2026-12-03T09:10:11+01:00",
+          "last_title": "Alexa Shopping List - amazon.com",
           "last_provider": "bing-web"
         },
         "answers.com": {
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 164274,
-          "last_seen": "2026-12-03T09:02:16+01:00",
-          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
-          "last_provider": "google-news-global",
-          "published": 632280,
+          "seen": 164278,
+          "last_seen": "2026-12-03T09:10:11+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "last_provider": "google-news-si",
+          "published": 632345,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,8 +227,12 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 5,
+      "current_source_count": 6,
       "example_titles": {
+        "amazon.com": [
+          "Your List",
+          "Alexa Shopping List - amazon.com"
+        ],
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
@@ -237,7 +241,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-03T09:02:32+01:00",
+      "last_learning_run": "2026-12-03T09:10:21+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +296,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 212170,
-          "last_seen": "2026-12-03T09:02:32+01:00",
-          "last_title": "Brskali tudi po računih žene pomembnega politika: \"To je svinjarija prve vrste\" - N1 Slovenija",
-          "last_provider": "google-news-global",
-          "published": 692174,
+          "seen": 212185,
+          "last_seen": "2026-12-03T09:10:21+01:00",
+          "last_title": "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
+          "last_provider": "google-news-si",
+          "published": 692244,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,16 +451,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 2,
+      "current_source_count": 15,
       "example_titles": {
         "news.google.com": [
-          "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
-          "Brskali tudi po računih žene pomembnega politika: \"To je svinjarija prve vrste\" - N1 Slovenija"
+          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
+          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-03T09:02:43+01:00",
+      "last_learning_run": "2026-12-03T09:10:38+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -580,11 +585,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 237787,
-          "last_seen": "2026-12-03T09:02:43+01:00",
+          "seen": 237798,
+          "last_seen": "2026-12-03T09:10:38+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 387446,
+          "published": 387471,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -648,15 +653,12 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 12,
+      "current_source_count": 11,
       "example_titles": {
         "news.google.com": [
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
           "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
-        ],
-        "sportsfoundation.org": [
-          "47 Winter Sports List (sorted by Popularity)"
         ]
       }
     }
