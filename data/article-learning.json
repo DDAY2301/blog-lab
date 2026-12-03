@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-03T07:44:05+01:00",
-  "loop_count": 10253,
+  "updated_at": "2026-12-03T07:46:42+01:00",
+  "loop_count": 10254,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-03T07:43:40+01:00",
+      "last_learning_run": "2026-12-03T07:46:11+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -57,16 +57,16 @@
           "last_provider": "bing-web"
         },
         "microsoft.com": {
-          "score": 30.107,
-          "seen": 44,
-          "last_seen": "2026-12-03T07:09:22+01:00",
+          "score": 31.377,
+          "seen": 46,
+          "last_seen": "2026-12-03T07:46:11+01:00",
           "last_title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
           "last_provider": "bing-web"
         },
         "support.microsoft.com": {
-          "score": 16.434,
-          "seen": 26,
-          "last_seen": "2026-12-03T04:38:27+01:00",
+          "score": 17.204,
+          "seen": 27,
+          "last_seen": "2026-12-03T07:46:11+01:00",
           "last_title": "Sign in to Microsoft 365 | Microsoft Support",
           "last_provider": "bing-web"
         },
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 164075,
-          "last_seen": "2026-12-03T07:43:40+01:00",
-          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
+          "seen": 164079,
+          "last_seen": "2026-12-03T07:46:11+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 630200,
+          "published": 630265,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,24 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 7,
       "example_titles": {
+        "microsoft.com": [
+          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
+          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps"
+        ],
+        "support.microsoft.com": [
+          "Sign in to Microsoft 365 | Microsoft Support"
+        ],
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV"
+          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
+          "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-03T07:43:52+01:00",
+      "last_learning_run": "2026-12-03T07:46:22+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +299,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 211704,
-          "last_seen": "2026-12-03T07:43:52+01:00",
-          "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
-          "last_provider": "google-news-global",
-          "published": 689934,
+          "seen": 211718,
+          "last_seen": "2026-12-03T07:46:22+01:00",
+          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
+          "last_provider": "google-news-si",
+          "published": 690004,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +454,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 16,
+      "current_source_count": 14,
       "example_titles": {
         "news.google.com": [
-          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik",
-          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer",
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
+          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
+          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
+          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-03T07:44:05+01:00",
+      "last_learning_run": "2026-12-03T07:46:42+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -581,11 +588,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 237395,
-          "last_seen": "2026-12-03T07:44:05+01:00",
+          "seen": 237403,
+          "last_seen": "2026-12-03T07:46:42+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 386646,
+          "published": 386671,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -649,18 +656,15 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 10,
+      "current_source_count": 9,
       "example_titles": {
-        "lonelyplanet.com": [
-          "11 Things to Know Before Traveling to Slovenia - Lonely Planet"
-        ],
-        "britannica.com": [
-          "Slovenia | History, Geography, & People | Britannica"
-        ],
         "news.google.com": [
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
           "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana"
+        ],
+        "craigslist.org": [
+          "craigslist: denver jobs, apartments, for sale, services, community, and events"
         ]
       }
     }
