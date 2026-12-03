@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-03T02:39:37+01:00",
-  "loop_count": 10210,
+  "updated_at": "2026-12-03T02:53:49+01:00",
+  "loop_count": 10211,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-03T02:39:13+01:00",
+      "last_learning_run": "2026-12-03T02:53:29+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 163801,
-          "last_seen": "2026-12-03T02:39:13+01:00",
+          "seen": 163806,
+          "last_seen": "2026-12-03T02:53:29+01:00",
           "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
           "last_provider": "google-news-global",
-          "published": 627405,
+          "published": 627470,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-03T02:39:24+01:00",
+      "last_learning_run": "2026-12-03T02:53:39+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 211079,
-          "last_seen": "2026-12-03T02:39:24+01:00",
+          "seen": 211094,
+          "last_seen": "2026-12-03T02:53:39+01:00",
           "last_title": "Simonič in Kokotova vložila novelo: davčne olajšave iz Avstrije se bodo upoštevale tudi v Sloveniji - Nova24TV",
           "last_provider": "google-news-si",
-          "published": 686924,
+          "published": 686994,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-03T02:39:37+01:00",
+      "last_learning_run": "2026-12-03T02:53:49+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -490,16 +490,16 @@
       ],
       "source_health": {
         "lonelyplanet.com": {
-          "score": 157.01,
-          "seen": 107,
-          "last_seen": "2026-12-03T01:55:00+01:00",
+          "score": 158.48,
+          "seen": 108,
+          "last_seen": "2026-12-03T02:53:49+01:00",
           "last_title": "11 Things to Know Before Traveling to Slovenia - Lonely Planet",
           "last_provider": "bing-web"
         },
         "britannica.com": {
-          "score": 58.415,
-          "seen": 237,
-          "last_seen": "2026-12-03T01:55:00+01:00",
+          "score": 58.66,
+          "seen": 238,
+          "last_seen": "2026-12-03T02:53:49+01:00",
           "last_title": "Slovenia | History, Geography, & People | Britannica",
           "last_provider": "bing-web"
         },
@@ -581,11 +581,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 236861,
-          "last_seen": "2026-12-03T02:39:37+01:00",
+          "seen": 236869,
+          "last_seen": "2026-12-03T02:53:49+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 385571,
+          "published": 385596,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -649,15 +649,18 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 10,
       "example_titles": {
+        "lonelyplanet.com": [
+          "11 Things to Know Before Traveling to Slovenia - Lonely Planet"
+        ],
+        "britannica.com": [
+          "Slovenia | History, Geography, & People | Britannica"
+        ],
         "news.google.com": [
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
           "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
-        ],
-        "api.unstop.com": [
-          "Unstop Careers: Jobs, Internships, Competitions & More"
         ]
       }
     }
