@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-03T09:16:05+01:00",
-  "loop_count": 10291,
+  "updated_at": "2026-12-03T09:25:31+01:00",
+  "loop_count": 10292,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-03T09:15:44+01:00",
+      "last_learning_run": "2026-12-03T09:25:10+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -121,11 +121,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 164313,
-          "last_seen": "2026-12-03T09:15:44+01:00",
+          "seen": 164317,
+          "last_seen": "2026-12-03T09:25:10+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 632670,
+          "published": 632735,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,20 +227,26 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 5,
+      "current_source_count": 7,
       "example_titles": {
-        "lonelyplanet.com": [
-          "11 Things to Know Before Traveling to Slovenia - Lonely Planet"
-        ],
         "news.google.com": [
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
           "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV"
+        ],
+        "usatoday.com": [
+          "Joe Rogan wants to stop talking politics on his podcast"
+        ],
+        "latimes.com": [
+          "Joe Rogan doesn't want politicians on his podcast anymore: 'It's a dirty business'"
+        ],
+        "msn.com": [
+          "Joe Rogan says he's sick of politics, wants it off his podcast - MSN"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-03T09:15:54+01:00",
+      "last_learning_run": "2026-12-03T09:25:20+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -295,11 +301,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 212260,
-          "last_seen": "2026-12-03T09:15:54+01:00",
+          "seen": 212275,
+          "last_seen": "2026-12-03T09:25:20+01:00",
           "last_title": "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
           "last_provider": "google-news-si",
-          "published": 692594,
+          "published": 692664,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -460,7 +466,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-03T09:16:05+01:00",
+      "last_learning_run": "2026-12-03T09:25:31+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -507,12 +513,12 @@
           "last_provider": "bing-web"
         },
         "youtube.com": {
-          "score": 40.828,
+          "score": 41.878,
           "published": 4269,
           "last_output_id": "what-does-potem-mean-9df2e44a",
-          "seen": 43,
-          "last_seen": "2026-12-03T08:41:49+01:00",
-          "last_title": "(Roblox gameplay) Smoking a CIGARETTE at school (DONT SMOKE) Pt 1",
+          "seen": 44,
+          "last_seen": "2026-12-03T09:25:31+01:00",
+          "last_title": "Katie Reagle - YouTube",
           "last_provider": "bing-web"
         },
         "accounts.google.com": {
@@ -584,11 +590,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 237877,
-          "last_seen": "2026-12-03T09:16:05+01:00",
+          "seen": 237888,
+          "last_seen": "2026-12-03T09:25:31+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 387596,
+          "published": 387621,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -652,13 +658,10 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 13,
+      "current_source_count": 12,
       "example_titles": {
-        "lonelyplanet.com": [
-          "11 Things to Know Before Traveling to Slovenia - Lonely Planet"
-        ],
-        "britannica.com": [
-          "Slovenia | History, Geography, & People | Britannica"
+        "youtube.com": [
+          "Katie Reagle - YouTube"
         ],
         "news.google.com": [
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
