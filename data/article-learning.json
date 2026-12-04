@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-04T14:30:33+01:00",
-  "loop_count": 10860,
+  "updated_at": "2026-12-04T14:39:56+01:00",
+  "loop_count": 10861,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-04T14:30:08+01:00",
+      "last_learning_run": "2026-12-04T14:39:30+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -128,11 +128,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 168103,
-          "last_seen": "2026-12-04T14:30:08+01:00",
+          "seen": 168110,
+          "last_seen": "2026-12-04T14:39:30+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 669655,
+          "published": 669720,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-04T14:30:18+01:00",
+      "last_learning_run": "2026-12-04T14:39:41+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 220803,
-          "last_seen": "2026-12-04T14:30:18+01:00",
-          "last_title": "Zakaj je aktivist Mukijeve nevladne organizacije Danes je nov dan prejel 8 tisoč evrov s strani RTV Slovenija?! - prava.si",
-          "last_provider": "google-news-si",
-          "published": 732424,
+          "seen": 220822,
+          "last_seen": "2026-12-04T14:39:41+01:00",
+          "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
+          "last_provider": "google-news-global",
+          "published": 732494,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 18,
+      "current_source_count": 19,
       "example_titles": {
         "news.google.com": [
-          "Lokalne volitve: Po uvodnih delnih rezultatih v Ljubljani in Mariboru kaže na drugi krog - Bloomberg Adria",
           "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
-          "Dr. Vesna V. Godina: Referendumi so v Sloveniji v resnici edini ostanki prave demokracije - Onaplus"
+          "Dr. Vesna V. Godina: Referendumi so v Sloveniji v resnici edini ostanki prave demokracije - Onaplus",
+          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-04T14:30:33+01:00",
+      "last_learning_run": "2026-12-04T14:39:56+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -497,9 +497,9 @@
           "last_provider": "bing-web"
         },
         "britannica.com": {
-          "score": 75.565,
-          "seen": 307,
-          "last_seen": "2026-12-04T13:31:19+01:00",
+          "score": 75.81,
+          "seen": 308,
+          "last_seen": "2026-12-04T14:39:56+01:00",
           "last_title": "Slovenia | History, Geography, & People | Britannica",
           "last_provider": "bing-web"
         },
@@ -513,9 +513,9 @@
           "last_provider": "bing-web"
         },
         "the-slovenia.com": {
-          "score": 24.99,
-          "seen": 17,
-          "last_seen": "2026-12-04T13:31:19+01:00",
+          "score": 26.46,
+          "seen": 18,
+          "last_seen": "2026-12-04T14:39:56+01:00",
           "last_title": "TOP 100 Facts about Slovenia You Probably Didn’t Know - THE Slovenia",
           "last_provider": "bing-web"
         },
@@ -581,11 +581,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 246148,
-          "last_seen": "2026-12-04T14:30:33+01:00",
+          "seen": 246159,
+          "last_seen": "2026-12-04T14:39:56+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 401821,
+          "published": 401846,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -649,8 +649,14 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 11,
+      "current_source_count": 13,
       "example_titles": {
+        "britannica.com": [
+          "Slovenia | History, Geography, & People | Britannica"
+        ],
+        "the-slovenia.com": [
+          "TOP 100 Facts about Slovenia You Probably Didn’t Know - THE Slovenia"
+        ],
         "news.google.com": [
           "Astrologinja Ema Kurent za razvojni zakon, a obenem dvomi, da bo sprejet zaradi močnega propagandnega aparata levice | Portal OS na najdi.si",
           "Na Nova24TV danes 12-urni televizijski maraton, med gosti tudi Janša - Moja Dolenjska",
