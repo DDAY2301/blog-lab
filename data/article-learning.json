@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-04T19:49:20+01:00",
-  "loop_count": 10999,
+  "updated_at": "2026-12-04T19:50:21+01:00",
+  "loop_count": 11000,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-04T19:48:54+01:00",
+      "last_learning_run": "2026-12-04T19:49:51+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 169211,
-          "last_seen": "2026-12-04T19:48:54+01:00",
-          "last_title": "Giro 2027: Slovenija bo prvič gostila celotno etapo, kolesarji od Ljubljane do Kopra ~ - Portal24",
+          "seen": 169218,
+          "last_seen": "2026-12-04T19:49:51+01:00",
+          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 678650,
+          "published": 678714,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,24 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 13,
+      "current_source_count": 7,
       "example_titles": {
         "news.google.com": [
-          "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
-          "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
-          "Šport ni več le igra: v Ljubljani razprava o prihodnosti ene najhitreje rastočih industrij - 24ur.com"
-        ],
-        "shop.hbomax.com": [
-          "The Sopranos",
-          "Game of Thrones"
-        ],
-        "hbo.com": [
-          "HBO Original Documentaries: View All | HBO Official Site"
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
+          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
+          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-04T19:49:04+01:00",
+      "last_learning_run": "2026-12-04T19:50:10+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -299,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 223103,
-          "last_seen": "2026-12-04T19:49:04+01:00",
-          "last_title": "Po Janši, ki noče feministične zunanje politike, se je s kritiko na njegov račun oglasila predsednica Pirc Musar - Info360",
-          "last_provider": "google-news-si",
-          "published": 742154,
+          "seen": 223120,
+          "last_seen": "2026-12-04T19:50:10+01:00",
+          "last_title": "Brskali tudi po računih žene pomembnega politika: \"To je svinjarija prve vrste\" - N1 Slovenija",
+          "last_provider": "google-news-global",
+          "published": 742224,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,14 +450,14 @@
       "current_source_count": 17,
       "example_titles": {
         "news.google.com": [
-          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
+          "Lokalne volitve: Po uvodnih delnih rezultatih v Ljubljani in Mariboru kaže na drugi krog - Bloomberg Adria",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
+          "Dr. Vesna V. Godina: Referendumi so v Sloveniji v resnici edini ostanki prave demokracije - Onaplus"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-04T19:49:20+01:00",
+      "last_learning_run": "2026-12-04T19:50:21+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -527,11 +520,11 @@
           "last_provider": "bing-web"
         },
         "accounts.google.com": {
-          "score": 15.721,
+          "score": 16.771,
           "published": 3546,
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3",
-          "seen": 14,
-          "last_seen": "2026-12-04T17:42:24+01:00",
+          "seen": 15,
+          "last_seen": "2026-12-04T19:50:21+01:00",
           "last_title": "Gmail - Email from Google",
           "last_provider": "bing-web"
         },
@@ -588,11 +581,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 248317,
-          "last_seen": "2026-12-04T19:49:20+01:00",
+          "seen": 248327,
+          "last_seen": "2026-12-04T19:50:21+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 405296,
+          "published": 405321,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -658,27 +651,19 @@
       },
       "current_source_count": 11,
       "example_titles": {
-        "news.google.com": [
-          "Astrologinja Ema Kurent za razvojni zakon, a obenem dvomi, da bo sprejet zaradi močnega propagandnega aparata levice | Portal OS na najdi.si",
-          "Pred referendumom napadli predsednika združenja delodajalcev Marjana Trobiša - Moja Dolenjska",
-          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
+        "accounts.google.com": [
+          "Gmail - Email from Google"
         ],
-        "support.google.com": [
-          "Hear live speech-to-speech translations with live translate - iPhone and iPad - Google Translate Help"
+        "news.google.com": [
+          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
+          "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
+          "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
         ]
       }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261204-193502.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "prekratek"
-      ],
-      "title": "Slovenija je bela lisa na kolesarskem zemljevidu - Delo.si"
-    },
     {
       "file": "fallback-failed-20261204-193602.json",
       "category": "kolesarstvo",
@@ -756,6 +741,14 @@
       "title": "Slovenija je bela lisa na kolesarskem zemljevidu - Delo.si"
     },
     {
+      "file": "fallback-failed-20261204-194901.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "prekratek"
+      ],
+      "title": "Slovenija je bela lisa na kolesarskem zemljevidu - Delo.si"
+    },
+    {
       "file": "agent-state",
       "category": "kolesarstvo",
       "errors": [
@@ -773,7 +766,7 @@
   ],
   "failure_summary": {
     "prekratek": 21,
-    "manjka_fotografija": 8,
+    "manjka_fotografija": 7,
     "ponavljanje": 1
   }
 }
