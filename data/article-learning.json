@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-04T17:15:31+01:00",
-  "loop_count": 10920,
+  "updated_at": "2026-12-04T17:16:17+01:00",
+  "loop_count": 10921,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-04T17:15:05+01:00",
+      "last_learning_run": "2026-12-04T17:15:56+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -128,11 +128,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 168553,
-          "last_seen": "2026-12-04T17:15:05+01:00",
-          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
-          "last_provider": "google-news-global",
-          "published": 673555,
+          "seen": 168560,
+          "last_seen": "2026-12-04T17:15:56+01:00",
+          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
+          "last_provider": "google-news-si",
+          "published": 673620,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 10,
+      "current_source_count": 7,
       "example_titles": {
         "news.google.com": [
-          "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
-          "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
-          "Šport ni več le igra: v Ljubljani razprava o prihodnosti ene najhitreje rastočih industrij - 24ur.com"
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
+          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
+          "Slovenija bo bron lovila proti Finski, Francija po štirih nizih v finale - Delo.si"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-04T17:15:15+01:00",
+      "last_learning_run": "2026-12-04T17:16:06+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 221793,
-          "last_seen": "2026-12-04T17:15:15+01:00",
-          "last_title": "Brskali tudi po računih žene pomembnega politika: \"To je svinjarija prve vrste\" - N1 Slovenija",
+          "seen": 221812,
+          "last_seen": "2026-12-04T17:16:06+01:00",
+          "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
           "last_provider": "google-news-global",
-          "published": 736624,
+          "published": 736694,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 17,
+      "current_source_count": 19,
       "example_titles": {
         "news.google.com": [
-          "Lokalne volitve: Po uvodnih delnih rezultatih v Ljubljani in Mariboru kaže na drugi krog - Bloomberg Adria",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
           "Dr. Vesna V. Godina: Referendumi so v Sloveniji v resnici edini ostanki prave demokracije - Onaplus",
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
+          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-04T17:15:31+01:00",
+      "last_learning_run": "2026-12-04T17:16:17+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -580,12 +580,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
-          "seen": 247129,
-          "last_seen": "2026-12-04T17:15:31+01:00",
+          "score": 2.504,
+          "seen": 247136,
+          "last_seen": "2026-12-04T17:16:17+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 403321,
+          "published": 403346,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -649,12 +649,21 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 11,
+      "current_source_count": 10,
       "example_titles": {
         "news.google.com": [
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
           "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
           "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
+        ],
+        "adobe.com": [
+          "Free QR Code Generator - Create Custom, Branded QR Codes | Adobe Express"
+        ],
+        "qrcode-monkey.com": [
+          "QRCode Monkey - The free QR Code Generator to create custom QR Codes with Logo"
+        ],
+        "qrcodecreator.com": [
+          "Free Online QR Code Generator (Creator)"
         ]
       }
     }
