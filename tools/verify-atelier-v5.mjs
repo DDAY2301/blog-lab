@@ -1,30 +1,31 @@
-/* Production art-book integrity check; requires npm run art:generate first. */
-import { readFileSync, statSync } from "node:fs";
-import { join } from "node:path";
+/* Public editorial integrity check. Legacy command name retained for CI compatibility. */
+import { readFileSync } from "node:fs";
+import assert from "node:assert/strict";
 
-const names = ["hero", "kolesarstvo", "dediscina", "sezonsko", "gore-traili", "gourmet", "vodniki"];
-for (const name of names) {
-  const file = join("public", "art", "generated", name + ".svg");
-  const svg = readFileSync(file, "utf8");
-  const bytes = statSync(file).size;
-  if (bytes < 20000 || bytes > 400000) throw new Error("Invalid art size: " + file + " (" + bytes + ")");
-  if (!svg.startsWith("<svg") || !svg.trimEnd().endsWith("</svg>")) throw new Error("Invalid SVG: " + file);
-  if (!svg.includes("<title>") || !svg.includes("feTurbulence")) throw new Error("Missing painting or accessible title: " + file);
-  console.log("ART_OK", name, bytes);
-}
-const css = readFileSync("src/painterly-atelier-v5.css", "utf8");
-const app = readFileSync("src/App.jsx", "utf8");
-// Check for new editorial design elements
-if (!app.includes("ArticleList")) throw new Error("ArticleList component missing");
-if (!app.includes("ArticleCard")) throw new Error("ArticleCard component missing");
-if (!app.includes("ArticleDetail")) throw new Error("ArticleDetail component missing");
-if (!app.includes("CATEGORIES")) throw new Error("Categories definition missing");
-if (!app.includes("hero")) throw new Error("Hero section missing");
-if (!app.includes("<LivePulse />")) throw new Error("Real live event feed missing");
-console.log("EDITORIAL_DESIGN_VALID");
+const read = path => readFileSync(path, "utf8");
+const app = read("src/App.jsx");
+const entry = read("src/main.jsx");
+const list = read("src/components/ArticleList.jsx");
+const card = read("src/components/ArticleCard.jsx");
+const calendar = read("src/components/EventCalendar.jsx");
+const css = read("src/media-v2.css");
+const loader = read("src/article-data.js");
+const articles = JSON.parse(read("public/data/articles.json"));
+const events = JSON.parse(read("public/events-feed.json"));
 
-const galleryV6Css = readFileSync("src/painterly-photo-v6.css", "utf8");
-if (!/\.tourism-site\s*>\s*\.site-header\s+nav\s*\{[^}]*display\s*:\s*flex\s*;/m.test(galleryV6Css)) {
-  throw new Error("Mobile rubric navigation is hidden: V6 must explicitly restore display:flex");
+for (const name of ["ArticleList", "ArticleDetail", "CATEGORIES", "LivePulse", "EventCalendar"]) {
+  assert.ok(app.includes(name), `Missing public component: ${name}`);
 }
-console.log("MOBILE_NAV_V6_VALID");
+assert.ok(list.includes("ArticleCard") && card.includes("bl-story"), "Missing editorial cards");
+assert.ok(list.includes("loadArticles") && app.includes("loadArticles"), "Article list/detail must share the data loader");
+assert.ok(loader.includes("data/articles.json"), "Missing public article feed");
+assert.ok(!/import\s+["'][^"']*painterly-[^"']+\.css["']/.test(entry + "\n" + app), "Obsolete painted stylesheet is active");
+assert.ok(!/paint-hero|tourism-site/.test(app), "Obsolete tourism layout is active");
+assert.ok(css.includes(".bl-article-grid") && css.includes("@media"), "Missing responsive editorial CSS");
+assert.ok(calendar.includes("events-feed.json"), "Calendar must consume the public event feed");
+assert.ok(calendar.includes("renderPeriod(7)") && calendar.includes("renderPeriod(1)"), "Missing weekly/daily event views");
+assert.ok(Array.isArray(articles) && articles.length > 0, "Article feed is empty or invalid");
+assert.ok(articles.some(a => a && a.status === "published" && typeof a.id === "string" && typeof a.title === "string"), "No valid published article");
+assert.ok(Array.isArray(events.items), "Invalid events feed");
+console.log("EDITORIAL_STRUCTURE_VALID", articles.length, "article records;", events.items.length, "event records");
+console.log("NOTE: Structural checks do not certify factual accuracy, photo relevance, licensing or production appearance.");
