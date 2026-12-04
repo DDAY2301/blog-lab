@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-04T20:38:54+01:00",
-  "loop_count": 11024,
+  "updated_at": "2026-12-04T20:39:46+01:00",
+  "loop_count": 11025,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-04T20:38:23+01:00",
+      "last_learning_run": "2026-12-04T20:39:21+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 169383,
-          "last_seen": "2026-12-04T20:38:23+01:00",
+          "seen": 169389,
+          "last_seen": "2026-12-04T20:39:21+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 680250,
+          "published": 680314,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,23 +227,20 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 8,
+      "current_source_count": 7,
       "example_titles": {
         "news.google.com": [
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
           "Slovenija pred svojim drugim svetovnim prvenstvom v floorballu, vse tekme na Šport TV - Šport TV",
           "Na Finskem se začenja lov na naslov svetovnih prvakov, drugič zraven tudi Slovenija - Šport TV"
         ],
-        "nbcnews.com": [
-          "U.S. News: Latest Breaking Stories and Video on National Issues"
-        ],
-        "cnn.com": [
-          "Breaking News, Latest News and Videos | CNN"
+        "ccm.net": [
+          "Create a Skype account: with work mail, Gmail"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-04T20:38:34+01:00",
+      "last_learning_run": "2026-12-04T20:39:36+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -298,11 +295,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 223489,
-          "last_seen": "2026-12-04T20:38:34+01:00",
+          "seen": 223505,
+          "last_seen": "2026-12-04T20:39:36+01:00",
           "last_title": "Brskali tudi po računih žene pomembnega politika: \"To je svinjarija prve vrste\" - N1 Slovenija",
           "last_provider": "google-news-global",
-          "published": 743904,
+          "published": 743974,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -459,11 +456,14 @@
           "Lokalne volitve: Po uvodnih delnih rezultatih v Ljubljani in Mariboru kaže na drugi krog - Bloomberg Adria",
           "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
           "Dr. Vesna V. Godina: Referendumi so v Sloveniji v resnici edini ostanki prave demokracije - Onaplus"
+        ],
+        "radiodiscussions.com": [
+          "TV One Adds to SVP Roster | RadioDiscussions"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-04T20:38:54+01:00",
+      "last_learning_run": "2026-12-04T20:39:46+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -586,12 +586,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
-          "seen": 248704,
-          "last_seen": "2026-12-04T20:38:54+01:00",
-          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
-          "last_provider": "google-news-global",
-          "published": 405921,
+          "score": 2.506,
+          "seen": 248723,
+          "last_seen": "2026-12-04T20:39:46+01:00",
+          "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
+          "last_provider": "google-news-si",
+          "published": 405946,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,31 +655,18 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 13,
+      "current_source_count": 19,
       "example_titles": {
         "news.google.com": [
-          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
-          "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
-          "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
-        ],
-        "translate.google.com": [
-          "Porozumejte svetu a komunikujte v rôznych jazykoch",
-          "Supraskite visą pasaulį ir bendraukite skirtingomis kalbomis"
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
+          "V Novo mesto prihaja rekordni Kids Tour of Slovenia - Novice - Aktualno - Mestna občina Novo mesto",
+          "Slovenska glasbenica ostro nad aktualno oblast: \"Ne vem, ali naj temu rečem ironija, paradoks ali vzporedni svet\" - Večer"
         ]
       }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261204-201231.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
-    },
     {
       "file": "fallback-failed-20261204-202254.json",
       "category": "kolesarstvo",
@@ -751,6 +738,14 @@
     },
     {
       "file": "fallback-failed-20261204-203534.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "prekratek"
+      ],
+      "title": "Slovenija je bela lisa na kolesarskem zemljevidu - Delo.si"
+    },
+    {
+      "file": "fallback-failed-20261204-203836.json",
       "category": "kolesarstvo",
       "errors": [
         "prekratek"
