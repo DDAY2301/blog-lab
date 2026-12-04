@@ -1,13 +1,13 @@
 {
   "status": "learning_completed",
-  "updated_at": "2026-12-04T18:40:33+01:00",
-  "loop_count": 10959,
+  "updated_at": "2026-12-04T18:55:08+01:00",
+  "loop_count": 10960,
   "categories_checked": [
     "sport",
     "politika",
     "aktualno"
   ],
   "recent_article_count": 40,
-  "recent_failure_count": 22,
+  "recent_failure_count": 20,
   "mode": "continuous"
 }
