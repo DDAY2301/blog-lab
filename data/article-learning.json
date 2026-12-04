@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-04T17:28:42+01:00",
-  "loop_count": 10925,
+  "updated_at": "2026-12-04T17:29:49+01:00",
+  "loop_count": 10926,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-04T17:28:21+01:00",
+      "last_learning_run": "2026-12-04T17:29:24+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -128,11 +128,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 168593,
-          "last_seen": "2026-12-04T17:28:21+01:00",
-          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
+          "seen": 168600,
+          "last_seen": "2026-12-04T17:29:24+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 673880,
+          "published": 673945,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -140,6 +140,13 @@
           "seen": 3,
           "last_seen": "2026-11-30T07:57:27+01:00",
           "last_title": "LYM% on a Blood Test: What High or Low Levels Mean",
+          "last_provider": "bing-web"
+        },
+        "baltimoreravens.com": {
+          "score": 2.425,
+          "seen": 2,
+          "last_seen": "2026-12-04T17:29:24+01:00",
+          "last_title": "Ravens News | Baltimore Ravens – baltimoreravens.com",
           "last_provider": "bing-web"
         },
         "books.google.com": {
@@ -218,26 +225,23 @@
           "last_seen": "2026-12-01T06:53:20+01:00",
           "last_title": "Copa do Brasil Women 2026 live scores, results, Football Brazil - Flashscore",
           "last_provider": "bing-web"
-        },
-        "ngentub.cc": {
-          "score": 2.24,
-          "seen": 2,
-          "last_seen": "2026-11-28T20:43:27+01:00",
-          "last_title": "Colmek Indo - Link Bokep HOT - NgenTub",
-          "last_provider": "bing-web"
         }
       },
-      "current_source_count": 8,
+      "current_source_count": 9,
       "example_titles": {
         "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Slovenija bo bron lovila proti Finski, Francija po štirih nizih v finale - Delo.si"
+          "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
+          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
+          "Slovenija pred svojim drugim svetovnim prvenstvom v floorballu, vse tekme na Šport TV - Šport TV"
+        ],
+        "baltimoreravens.com": [
+          "Ravens Home | Baltimore Ravens – baltimoreravens.com",
+          "Ravens News | Baltimore Ravens – baltimoreravens.com"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-04T17:28:32+01:00",
+      "last_learning_run": "2026-12-04T17:29:39+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +296,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 221871,
-          "last_seen": "2026-12-04T17:28:32+01:00",
-          "last_title": "Bavčar o izbrisanih: Obžalujem, čeprav je zakon omogočal vsem ureditev državljanstva - RTV SLO",
-          "last_provider": "google-news-si",
-          "published": 736974,
+          "seen": 221888,
+          "last_seen": "2026-12-04T17:29:39+01:00",
+          "last_title": "Brskali tudi po računih žene pomembnega politika: \"To je svinjarija prve vrste\" - N1 Slovenija",
+          "last_provider": "google-news-global",
+          "published": 737044,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +451,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 15,
+      "current_source_count": 17,
       "example_titles": {
         "news.google.com": [
-          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
+          "Lokalne volitve: Po uvodnih delnih rezultatih v Ljubljani in Mariboru kaže na drugi krog - Bloomberg Adria",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
+          "Dr. Vesna V. Godina: Referendumi so v Sloveniji v resnici edini ostanki prave demokracije - Onaplus"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-04T17:28:42+01:00",
+      "last_learning_run": "2026-12-04T17:29:49+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -581,11 +585,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 247198,
-          "last_seen": "2026-12-04T17:28:42+01:00",
+          "seen": 247218,
+          "last_seen": "2026-12-04T17:29:49+01:00",
           "last_title": "Kje v Sloveniji delujejo socialna podjetja? Nov interaktivni zemljevid - Eko Dežela",
           "last_provider": "google-news-si",
-          "published": 403446,
+          "published": 403471,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
