@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-04T15:12:36+01:00",
-  "loop_count": 10875,
+  "updated_at": "2026-12-04T15:25:37+01:00",
+  "loop_count": 10876,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-04T15:12:14+01:00",
+      "last_learning_run": "2026-12-04T15:25:08+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -127,12 +127,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.498,
-          "seen": 168196,
-          "last_seen": "2026-12-04T15:12:14+01:00",
-          "last_title": "Ministrstvo ter Evropska in Slovenska kolesarska zveza podpisali pogodbo o organizaciji EP - Siol.net",
+          "score": 2.502,
+          "seen": 168204,
+          "last_seen": "2026-12-04T15:25:08+01:00",
+          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
           "last_provider": "google-news-global",
-          "published": 670630,
+          "published": 670695,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,20 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 6,
+      "current_source_count": 8,
       "example_titles": {
         "news.google.com": [
-          "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
-          "Lakersi trenirali v Stožicah, obiskali Ljubljanski grad in se zapeljali po Ljubljanici - RTV SLO",
-          "Poslanci in poslanke s 53 glasovi podpore potrdili vladno ekipo Roberta Goloba - rtvslo.si"
-        ],
-        "sites.google.com": [
-          "Wangdue Primary School"
+          "Kozamernik: \"Rekli smo, da želimo rasti skozi turnir, in to je bila danes dobra prva stopnička\" - RTV SLO",
+          "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
+          "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-04T15:12:24+01:00",
+      "last_learning_run": "2026-12-04T15:25:18+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -295,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 221025,
-          "last_seen": "2026-12-04T15:12:24+01:00",
+          "seen": 221044,
+          "last_seen": "2026-12-04T15:25:18+01:00",
           "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
           "last_provider": "google-news-global",
-          "published": 733474,
+          "published": 733544,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -453,14 +450,14 @@
       "current_source_count": 19,
       "example_titles": {
         "news.google.com": [
-          "Lokalne volitve: Po uvodnih delnih rezultatih v Ljubljani in Mariboru kaže na drugi krog - Bloomberg Adria",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
           "Dr. Vesna V. Godina: Referendumi so v Sloveniji v resnici edini ostanki prave demokracije - Onaplus",
           "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-04T15:12:36+01:00",
+      "last_learning_run": "2026-12-04T15:25:37+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -583,12 +580,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
-          "seen": 246401,
-          "last_seen": "2026-12-04T15:12:36+01:00",
-          "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
+          "score": 2.505,
+          "seen": 246421,
+          "last_seen": "2026-12-04T15:25:37+01:00",
+          "last_title": "Policija razkrila dramatične podrobnosti nesreče v predoru Pletovarje: Tovornjak odbil vozilo še v druga dva - Žurnal24",
           "last_provider": "google-news-si",
-          "published": 402196,
+          "published": 402221,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,9 +652,9 @@
       "current_source_count": 20,
       "example_titles": {
         "news.google.com": [
-          "V Novo mesto prihaja rekordni Kids Tour of Slovenia - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Ko so bile ZDA stare toliko kot danes Slovenija, so bile na robu razpada - Zanima.me"
+          "(AKTUALNO) Še danes v prodaji 36. št. revije Demokracija: 30 let Demokracije, ki udejanja pravico vedeti več! Načrt za demografsko obnovo sl",
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
         ]
       }
     }
