@@ -2,9 +2,9 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import LivePulse from "./LivePulse";
-import ProductPlatform from "./ProductPlatform";
 import ArticleList from "./components/ArticleList";
-import ArticleCard from "./components/ArticleCard";
+import { loadArticles } from "./article-data";
+import "./media-v2.css";
 import EventCalendar from "./components/EventCalendar";
 import LanguageTools from "./LanguageTools.jsx";
 import PrivateTerminalAccess from "./PrivateTerminalAccess.jsx";
@@ -13,12 +13,6 @@ import "./production.css";
 import "./language-tools.css";
 import "./product-platform.css";
 import "./editorial-theme.css";
-import "./final-polish.css";
-import "./painterly-theme.css";
-import "./painterly-gallery-v3.css";
-import "./painterly-original-v4.css";
-import "./painterly-atelier-v5.css";
-import "./painterly-photo-v6.css";
 
 const CATEGORIES = [
   { slug: "aktualno", label: "Aktualno", icon: "📰" },
@@ -80,7 +74,7 @@ function CategoryNav({ activeCategory, onCategoryChange }) {
             onClick={() => onCategoryChange(cat.slug)}
             aria-pressed={activeCategory === cat.slug}
           >
-            {cat.icon} {cat.label}
+            {cat.label}
           </button>
         ))}
       </div>
@@ -107,60 +101,47 @@ function Section({ title, children, action, actionLabel }) {
 }
 
 function App() {
-  const [activeCategory, setActiveCategory] = useState("all");
-  const [view, setView] = useState(() => {
-    if (typeof window !== "undefined") {
-      const params = new URLSearchParams(window.location.search);
-      return params.get("view") || "home";
-    }
-    return "home";
-  });
-  const [articleId, setArticleId] = useState(null);
-
-  // Handle article routing
+  const readRoute = () => {
+    const params = new URLSearchParams(window.location.search);
+    const articleId = params.get("article");
+    const route = params.get("view") || "home";
+    const category = route === "category" ? params.get("cat") : route;
+    if (articleId) return { view: "article", category: "all", articleId };
+    if (category === "dogodki") return { view: "dogodki", category, articleId: null };
+    if (CATEGORIES.some(cat => cat.slug === category)) return { view: "category", category, articleId: null };
+    return { view: "home", category: "all", articleId: null };
+  };
+  const [route, setRoute] = useState(readRoute);
+  const { view, category: activeCategory, articleId } = route;
   useEffect(() => {
-    if (typeof window !== "undefined") {
-      const params = new URLSearchParams(window.location.search);
-      const article = params.get("article");
-      if (article) {
-        setArticleId(article);
-        setView("article");
-      } else {
-        const viewParam = params.get("view");
-        if (viewParam) setView(viewParam);
-      }
-    }
+    const sync = () => setRoute(readRoute());
+    window.addEventListener("popstate", sync);
+    return () => window.removeEventListener("popstate", sync);
   }, []);
-
   const handleCategoryChange = (category) => {
-    setActiveCategory(category);
-    setView("category");
-    if (typeof window !== "undefined") {
-      const url = new URL(window.location.href);
-      url.searchParams.set("view", "category");
-      url.searchParams.set("cat", category);
-      window.history.pushState({}, "", url);
-    }
+    const url = new URL(window.location.href);
+    url.searchParams.delete("article");
+    url.searchParams.delete("cat");
+    url.searchParams.set("view", category);
+    window.history.pushState({}, "", url);
+    setRoute({ view: category === "dogodki" ? "dogodki" : "category", category, articleId: null });
+    window.scrollTo({ top: 0, behavior: "instant" });
+  };
+  const handleViewHome = () => {
+    const url = new URL(window.location.href);
+    ["view", "cat", "article"].forEach(key => url.searchParams.delete(key));
+    window.history.pushState({}, "", url);
+    setRoute({ view: "home", category: "all", articleId: null });
+    window.scrollTo({ top: 0, behavior: "instant" });
   };
 
-  const handleViewHome = () => {
-    setView("home");
-    setArticleId(null);
-    if (typeof window !== "undefined") {
-      const url = new URL(window.location.href);
-      url.searchParams.delete("view");
-      url.searchParams.delete("cat");
-      url.searchParams.delete("article");
-      window.history.pushState({}, "", url);
-    }
-  };
 
   if (view === "article" && articleId) {
     return <ArticleDetail articleId={articleId} onClose={handleViewHome} />;
   }
 
   return (
-    <div className="app">
+    <div className="app bl-media">
       <header className="site-header" role="banner">
         <div className="container" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: "100%" }}>
           <button className="brand" onClick={handleViewHome} aria-label="BlogLab.eu - domov">
@@ -192,9 +173,7 @@ function App() {
               </button>
             ))}
           </nav>
-          <a href={TERMINAL_URL} className="primary small" style={{ marginLeft: "auto" }}>
-            Uredniški terminal
-          </a>
+          
         </div>
       </header>
 
@@ -211,11 +190,11 @@ function App() {
               <ArticleList category="aktualno" limit={6} />
             </Section>
 
-            <Section title="Kultura" action="/?view=kultura" actionLabel="Več kultur">
+            <Section title="Kultura" action="/?view=kultura" actionLabel="Več kulture">
               <ArticleList category="kultura" limit={4} />
             </Section>
 
-            <Section title="Zabava & Noč" action="/?view=zabava" actionLabel="Več zabave">
+            <Section title="Zabava" action="/?view=zabava" actionLabel="Več zabave">
               <ArticleList category="zabava" limit={4} />
             </Section>
 
@@ -243,7 +222,7 @@ function App() {
               Koledar dogodkov
             </h1>
             <p style={{ color: "var(--muted)", marginBottom: "24px" }}>
-              Uradno potrjeni dogodki v Ljubljani in okolini. Filtrirati po kategoriji, lokaciji ali datumu.
+              Dogodki v Ljubljani in okolici. Za aktualne informacije preverite povezavo organizatorja.
             </p>
             <EventCalendar />
           </div>
@@ -271,7 +250,7 @@ function App() {
                 {CATEGORIES.find(c => c.slug === activeCategory)?.label || activeCategory}
               </h1>
             </div>
-            <Section title="" action="" style={{ paddingTop: 0 }}>
+            <Section title="Objavljeni članki">
               <ArticleList category={activeCategory} limit={20} />
             </Section>
           </>
@@ -313,9 +292,7 @@ function ArticleDetail({ articleId, onClose }) {
   useEffect(() => {
     async function loadArticle() {
       try {
-        const response = await fetch('/data/articles.json');
-        if (!response.ok) throw new Error('Failed to load');
-        const data = await response.json();
+        const data = await loadArticles();
         const found = data.find(a => a.id === articleId);
         if (found) {
           setArticle(found);
