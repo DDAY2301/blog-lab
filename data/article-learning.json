@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-04T09:41:15+01:00",
-  "loop_count": 10747,
+  "updated_at": "2026-12-04T09:42:05+01:00",
+  "loop_count": 10748,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-04T09:40:55+01:00",
+      "last_learning_run": "2026-12-04T09:41:42+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -128,11 +128,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 167354,
-          "last_seen": "2026-12-04T09:40:55+01:00",
+          "seen": 167359,
+          "last_seen": "2026-12-04T09:41:42+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 662310,
+          "published": 662375,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,24 +227,20 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 8,
+      "current_source_count": 6,
       "example_titles": {
-        "microsoft.com": [
-          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
-          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps"
-        ],
-        "support.microsoft.com": [
-          "Sign in to Microsoft 365 | Microsoft Support"
-        ],
         "news.google.com": [
           "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
           "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV"
+        ],
+        "my.clevelandclinic.org": [
+          "The Postpartum Period"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-04T09:41:05+01:00",
+      "last_learning_run": "2026-12-04T09:41:54+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -299,11 +295,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 218969,
-          "last_seen": "2026-12-04T09:41:05+01:00",
+          "seen": 218983,
+          "last_seen": "2026-12-04T09:41:54+01:00",
           "last_title": "Bavčar o izbrisanih: Obžalujem, čeprav je zakon omogočal vsem ureditev državljanstva - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 724514,
+          "published": 724584,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -464,7 +460,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-04T09:41:15+01:00",
+      "last_learning_run": "2026-12-04T09:42:05+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -588,11 +584,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 244417,
-          "last_seen": "2026-12-04T09:41:15+01:00",
+          "seen": 244436,
+          "last_seen": "2026-12-04T09:42:05+01:00",
           "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 398996,
+          "published": 399021,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
