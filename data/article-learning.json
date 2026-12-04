@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-04T18:30:54+01:00",
-  "loop_count": 10955,
+  "updated_at": "2026-12-04T18:32:26+01:00",
+  "loop_count": 10956,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-04T18:30:34+01:00",
+      "last_learning_run": "2026-12-04T18:31:57+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 168845,
-          "last_seen": "2026-12-04T18:30:34+01:00",
+          "seen": 168855,
+          "last_seen": "2026-12-04T18:31:57+01:00",
           "last_title": "Giro 2027: Slovenija bo prvič gostila celotno etapo, kolesarji od Ljubljane do Kopra ~ - Portal24",
           "last_provider": "google-news-si",
-          "published": 675830,
+          "published": 675895,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,20 +227,26 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 11,
+      "current_source_count": 13,
       "example_titles": {
         "news.google.com": [
           "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
           "Šport ni več le igra: v Ljubljani razprava o prihodnosti ene najhitreje rastočih industrij - 24ur.com"
         ],
-        "support.google.com": [
-          "YouTube Partner Manager overview - YouTube Help"
+        "commons.wikimedia.org": [
+          "File:Orange and White Parachute (Goldfinger) National Motor Museum, Beaulieu.jpg - Wikimedia Commons"
+        ],
+        "filmcolors.org": [
+          "Goldfinger (1964) | Timeline of Historical Colors in Photography and Film"
+        ],
+        "jamesbond.fandom.com": [
+          "Pussy Galore's Flying Circus - James Bond Wiki"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-04T18:30:44+01:00",
+      "last_learning_run": "2026-12-04T18:32:15+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -295,11 +301,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 222365,
-          "last_seen": "2026-12-04T18:30:44+01:00",
+          "seen": 222382,
+          "last_seen": "2026-12-04T18:32:15+01:00",
           "last_title": "Brskali tudi po računih žene pomembnega politika: \"To je svinjarija prve vrste\" - N1 Slovenija",
           "last_provider": "google-news-global",
-          "published": 739074,
+          "published": 739144,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -460,7 +466,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-04T18:30:54+01:00",
+      "last_learning_run": "2026-12-04T18:32:26+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -584,11 +590,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 247662,
-          "last_seen": "2026-12-04T18:30:54+01:00",
+          "seen": 247673,
+          "last_seen": "2026-12-04T18:32:26+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 404196,
+          "published": 404221,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -652,12 +658,15 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 11,
+      "current_source_count": 12,
       "example_titles": {
         "news.google.com": [
           "Astrologinja Ema Kurent za razvojni zakon, a obenem dvomi, da bo sprejet zaradi močnega propagandnega aparata levice | Portal OS na najdi.si",
           "Pred referendumom napadli predsednika združenja delodajalcev Marjana Trobiša - Moja Dolenjska",
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
+        ],
+        "kaiserpermanentejobs.org": [
+          "Working at Kaiser Permanente"
         ]
       }
     }
