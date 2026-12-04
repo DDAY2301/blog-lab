@@ -1,66 +1,48 @@
 import { useEffect, useMemo, useState } from "react";
 
-function relativeTime(value) {
-  if (!value) return "";
-  const ms = Date.now() - new Date(value).getTime();
-  if (!Number.isFinite(ms)) return "";
-  const minutes = Math.max(0, Math.round(ms / 60000));
-  if (minutes < 1) return "zdaj";
-  if (minutes < 60) return `${minutes} min`;
-  const hours = Math.round(minutes / 60);
-  if (hours < 24) return `${hours} h`;
-  return new Intl.DateTimeFormat("sl-SI", { day: "numeric", month: "short" }).format(new Date(value));
-}
-function eventDay(value) {
-  const date = new Date(value);
-  if (!value || !Number.isFinite(date.getTime())) return "";
-  return new Intl.DateTimeFormat("sl-SI", { weekday: "short", day: "numeric", month: "short" }).format(date);
-}
-function eventTime(value) {
-  if (!value || !String(value).includes("T")) return "";
-  const date = new Date(value);
-  if (!Number.isFinite(date.getTime())) return "";
-  return new Intl.DateTimeFormat("sl-SI", { hour: "2-digit", minute: "2-digit" }).format(date);
-}
+const dateLabel = value => new Intl.DateTimeFormat("sl-SI", { day:"numeric", month:"short", timeZone:"Europe/Ljubljana" }).format(new Date(value));
+const timeLabel = value => new Intl.DateTimeFormat("sl-SI", { hour:"2-digit", minute:"2-digit", timeZone:"Europe/Ljubljana" }).format(new Date(value));
+const dayKey = value => new Intl.DateTimeFormat("en-CA", { year:"numeric", month:"2-digit", day:"2-digit", timeZone:"Europe/Ljubljana" }).format(new Date(value));
+const safeLink = value => { try { const u = new URL(value); return u.protocol === "https:" || u.protocol === "http:" ? u.href : null; } catch { return null; } };
+
 export default function LivePulse() {
-  const [feed, setFeed] = useState({ items: [], status: "loading", updatedAt: "" });
+  const [feed, setFeed] = useState({ items:[], status:"loading" });
   useEffect(() => {
     let active = true;
-    const load = async () => {
-      try {
-        const base = import.meta.env.BASE_URL || "/";
-        const response = await fetch(`${base}events-feed.json?t=${Date.now()}`, { cache: "no-store" });
-        if (!response.ok) throw new Error("events feed unavailable");
-        const data = await response.json();
-        if (active) setFeed(data);
-      } catch {
-        if (active) setFeed((current) => ({ ...current, status: "unavailable" }));
-      }
-    };
-    load();
-    const timer = setInterval(load, 5 * 60_000);
-    return () => { active = false; clearInterval(timer); };
+    fetch(`${import.meta.env.BASE_URL || "/"}events-feed.json`, { cache:"no-cache" })
+      .then(response => { if (!response.ok) throw new Error("Events unavailable"); return response.json(); })
+      .then(data => { if (active) setFeed({ ...data, status:data.status || "ok" }); })
+      .catch(() => { if (active) setFeed({ items:[], status:"unavailable" }); });
+    return () => { active = false; };
   }, []);
-  const items = useMemo(() => (Array.isArray(feed.items) ? [...feed.items] : [])
-    .filter((item) => item?.title && item?.url)
-    .sort((a,b) => new Date(a.startAt || 0) - new Date(b.startAt || 0))
-    .slice(0,12), [feed.items]);
+  const items = useMemo(() => {
+    const now = Date.now();
+    return (Array.isArray(feed.items) ? feed.items : [])
+      .filter(e => e?.title && safeLink(e.url) && e.status !== "cancelled" && e.status !== "canceled" && Number.isFinite(Date.parse(e.startAt)) && Date.parse(e.endAt || e.startAt) >= now)
+      .sort((a,b) => Math.max(now, Date.parse(a.startAt)) - Math.max(now, Date.parse(b.startAt)));
+  }, [feed.items]);
+  const upcoming = items.filter(e => Date.parse(e.startAt) >= Date.now());
+  const selected = [...upcoming, ...items.filter(e => Date.parse(e.startAt) < Date.now())].slice(0,3);
+  const calendarUrl = `${import.meta.env.BASE_URL || "/"}?view=dogodki`;
+  const days = Array.from({length:7}, (_,i) => { const d = new Date(); d.setDate(d.getDate()+i); return d; });
   return (
-    <aside id="events-today" className="live-pulse events-pulse" aria-label="Aktualni dogodki v Ljubljani in Sloveniji">
-      <div className="live-pulse-head"><div><span className="live-dot" /><strong>DOGODKI</strong></div><span>{items.length ? `${items.length} izbranih` : "dnevno"}</span></div>
-      <p className="live-pulse-intro">Kultura, šport, koncerti, festivali in nočno življenje — preverjeno pri organizatorjih in uradnih koledarjih.</p>
-      <div className="live-pulse-list">
-        {items.length ? items.map((item,index) => (
-          <a href={item.url} target="_blank" rel="noopener noreferrer" className="live-pulse-item event-pulse-item" key={item.id || `${item.url}-${index}`}>
-            <div className="event-pulse-top"><span className="event-type">{item.type || "Dogodek"}</span><span>{eventDay(item.startAt)}{eventTime(item.startAt) ? ` · ${eventTime(item.startAt)}` : ""}</span></div>
-            <h3>{item.title}</h3>
-            <div className="event-place">{item.place || item.source || "Slovenija"}</div>
-            <div className="live-pulse-meta"><span>{item.source || "Uradni vir"}</span><span>↗</span></div>
-          </a>
-        )) : <div className="live-pulse-empty">Koledar se trenutno osvežuje. Dogodki se ob naslednji sinhronizaciji znova preverijo pri uradnih virih.</div>}
+    <section className="bl-events-preview" id="events-today" aria-labelledby="bl-events-heading">
+      <div className="bl-events-top">
+        <div><p className="bl-events-kicker">KULTURA / GLASBA / NOČNO ŽIVLJENJE</p><h2 id="bl-events-heading">Kam ta teden?</h2></div>
+        <a className="bl-calendar-link" href={calendarUrl}>Odpri koledar <span aria-hidden="true">→</span></a>
       </div>
-      <div className="live-pulse-ad" data-ad-slot="events-rail" aria-label="Oglasni prostor"><span>OGLAS</span><small>300 × 250 / native</small></div>
-      <div className="live-pulse-foot">{feed.updatedAt ? <>Preverjeno {relativeTime(feed.updatedAt)}</> : "Dnevno preverjanje"}{feed.status === "stale" && <span> · zadnji znani podatki</span>}{feed.status === "partial" && <span> · delna osvežitev</span>}</div>
-    </aside>
+      <div className="bl-week-strip" aria-label="Naslednjih sedem dni">
+        {days.map(d => {
+          const key = dayKey(d);
+          const count = items.filter(e => dayKey(e.startAt) === key).length;
+          return <a key={key} href={calendarUrl + "&date=" + encodeURIComponent(key)} aria-label={dateLabel(d) + ", " + count + " začetkov dogodkov"} className={count ? "has-events" : ""}><span>{d.toLocaleDateString("sl-SI",{weekday:"short",timeZone:"Europe/Ljubljana"})}</span><strong>{new Intl.DateTimeFormat("sl-SI",{day:"numeric",timeZone:"Europe/Ljubljana"}).format(d)}</strong><small>{count ? count + " dogod." : "–"}</small></a>;
+        })}
+      </div>
+      <div className="bl-event-preview-grid">
+        {selected.map(e => <article key={e.id || e.url} className="bl-event-preview-card"><div className="bl-event-date">{Date.parse(e.startAt) < Date.now() ? "V teku · do " + dateLabel(e.endAt || e.startAt) : dateLabel(e.startAt) + " · " + timeLabel(e.startAt)}</div><h3><a href={safeLink(e.url)} target="_blank" rel="noopener noreferrer">{e.title}</a></h3><p>{e.place || e.source || "Slovenija"}</p><a className="bl-event-source" href={safeLink(e.url)} target="_blank" rel="noopener noreferrer">Organizator ↗</a></article>)}
+        {!selected.length && <p role="status">{feed.status === "loading" ? "Nalaganje dogodkov …" : feed.status === "unavailable" ? "Dogodki trenutno niso dosegljivi." : "Trenutno ni prihajajočih dogodkov v zbirki."}</p>}
+      </div>
+      {feed.status === "partial" && <p className="bl-events-note">Koledar je delno osvežen. Pred obiskom preverite program pri organizatorju.</p>}
+    </section>
   );
 }
