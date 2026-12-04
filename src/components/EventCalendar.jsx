@@ -1,0 +1,350 @@
+import { useState, useEffect, useMemo } from "react";
+
+const CATEGORY_COLORS = {
+  'Koncert': 'bg-purple-100 text-purple-800 border-purple-300',
+  'Izložba': 'bg-blue-100 text-blue-800 border-blue-300',
+  'Festival': 'bg-pink-100 text-pink-800 border-pink-300',
+  'Club': 'bg-indigo-100 text-indigo-800 border-indigo-300',
+  'Ostalo': 'bg-gray-100 text-gray-800 border-gray-300',
+};
+
+const LOCATION_ICONS = {
+  'K4': '🎧',
+  'Metelkova': '🏛️',
+  'Gala Hala': '🎭',
+  'Publika': '🎪',
+  'Cankarjev dom': '🏛️',
+  'Ljubljanski grad': '🏰',
+};
+
+export default function EventCalendar({ events = [], limit = 20 }) {
+  const [view, setView] = useState('month'); // month, week, day, list
+  const [currentDate, setCurrentDate] = useState(new Date());
+  const [selectedEvent, setSelectedEvent] = useState(null);
+  const [filters, setFilters] = useState({
+    category: 'all',
+    location: 'all',
+    dateFrom: null,
+    dateTo: null,
+  });
+  const [loading, setLoading] = useState(false);
+
+  // Load events from JSON
+  useEffect(() => {
+    // Events are passed as prop or loaded from public/events-feed.json
+  }, []);
+
+  const filteredEvents = useMemo(() => {
+    let result = events;
+
+    const now = new Date();
+    now.setHours(0, 0, 0, 0);
+
+    // Filter past events unless viewing archive
+    result = result.filter(e => {
+      const eventDate = new Date(e.startAt);
+      eventDate.setHours(0, 0, 0, 0);
+      return eventDate >= now;
+    });
+
+    // Apply filters
+    if (filters.category !== 'all') {
+      result = result.filter(e => e.type === filters.category);
+    }
+    if (filters.location !== 'all') {
+      result = result.filter(e => e.place?.includes(filters.location) || e.source === filters.location);
+    }
+    if (filters.dateFrom) {
+      const from = new Date(filters.dateFrom);
+      result = result.filter(e => new Date(e.startAt) >= from);
+    }
+    if (filters.dateTo) {
+      const to = new Date(filters.dateTo);
+      to.setHours(23, 59, 59, 999);
+      result = result.filter(e => new Date(e.startAt) <= to);
+    }
+
+    // Sort by date
+    result.sort((a, b) => new Date(a.startAt) - new Date(b.startAt));
+
+    return result.slice(0, limit);
+  }, [events, filters, limit]);
+
+  const getCategoryStyle = (type) => {
+    return CATEGORY_COLORS[type] || CATEGORY_COLORS['Ostalo'];
+  };
+
+  const formatDate = (dateStr, options = {}) => {
+    try {
+      const date = new Date(dateStr);
+      return date.toLocaleDateString('sl-SI', {
+        day: 'numeric',
+        month: 'short',
+        weekday: 'short',
+        ...options,
+      });
+    } catch {
+      return dateStr;
+    }
+  };
+
+  const formatTime = (dateStr) => {
+    try {
+      return new Date(dateStr).toLocaleTimeString('sl-SI', {
+        hour: '2-digit',
+        minute: '2-digit',
+      });
+    } catch {
+      return '';
+    }
+  };
+
+  const handleEventClick = (event) => {
+    setSelectedEvent(event);
+  };
+
+  const closeEventDetail = () => {
+    setSelectedEvent(null);
+  };
+
+  // Month view
+  const renderMonthView = () => {
+    const year = currentDate.getFullYear();
+    const month = currentDate.getMonth();
+    const firstDay = new Date(year, month, 1);
+    const lastDay = new Date(year, month + 1, 0);
+    const startDay = firstDay.getDay() === 0 ? 6 : firstDay.getDay() - 1; // Monday = 0
+    const daysInMonth = lastDay.getDate();
+
+    const prevMonth = new Date(year, month, 0);
+    const prevDays = prevMonth.getDate();
+
+    const weeks = [];
+    let day = 1;
+
+    for (let w = 0; w < 6; w++) {
+      const week = [];
+      for (let d = 0; d < 7; d++) {
+        if (w === 0 && d < startDay) {
+          week.push({ day: prevDays - startDay + d + 1, isCurrentMonth: false, events: [] });
+        } else if (day > daysInMonth) {
+          week.push({ day: day - daysInMonth, isCurrentMonth: false, events: [] });
+          day++;
+        } else {
+          const date = new Date(year, month, day);
+          const dateStr = date.toISOString().split('T')[0];
+          const dayEvents = filteredEvents.filter(e => e.startAt?.startsWith(dateStr));
+          week.push({ day, isCurrentMonth: true, events: dayEvents, dateStr });
+          day++;
+        }
+      }
+      weeks.push(week);
+      if (day > daysInMonth) break;
+    }
+
+    return (
+      <div className="calendar-month">
+        <div className="calendar-header">
+          <button onClick={() => setCurrentDate(new Date(year, month - 1, 1))} className="nav-btn">
+            <svg className="icon" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <h3>{firstDay.toLocaleDateString('sl-SI', { month: 'long', year: 'numeric' })}</h3>
+          <button onClick={() => setCurrentDate(new Date(year, month + 1, 1))} className="nav-btn">
+            <svg className="icon" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+        <div className="calendar-weekdays">
+          {['Pon', 'Tor', 'Sre', 'Čet', 'Pet', 'Sob', 'Ned'].map(d => (
+            <div key={d} className="weekday">{d}</div>
+          ))}
+        </div>
+        <div className="calendar-grid">
+          {weeks.map((week, wi) => (
+            <div key={wi} className="calendar-week">
+              {week.map((day, di) => (
+                <div key={di} className={`calendar-day ${!day.isCurrentMonth ? 'other-month' : ''} ${day.events.length > 0 ? 'has-events' : ''} ${day.day === new Date().getDate() && month === new Date().getMonth() && year === new Date().getFullYear() ? 'today' : ''}`}>
+                  <span className="day-number">{day.day}</span>
+                  {day.events.slice(0, 3).map((event, ei) => (
+                    <div key={ei} className="day-event" style={{ backgroundColor: getEventColor(event.type) }} onClick={(e) => { e.stopPropagation(); handleEventClick(event); }}>
+                      {formatTime(event.startAt)} {event.title}
+                    </div>
+                  ))}
+                  {day.events.length > 3 && (
+                    <div className="day-more">+{day.events.length - 3} več</div>
+                  )}
+                </div>
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
+    );
+  };
+
+  const getEventColor = (type) => {
+    const colors = {
+      'Koncert': '#8b5cf6',
+      'Izložba': '#3b82f6',
+      'Festival': '#ec4899',
+      'Club': '#6366f1',
+      'Ostalo': '#6b7280',
+    };
+    return colors[type] || colors['Ostalo'];
+  };
+
+  // List view
+  const renderListView = () => (
+    <div className="event-list">
+      {filteredEvents.map((event, index) => (
+        <EventCard key={event.id || index} event={event} onClick={handleEventClick} />
+      ))}
+    </div>
+  );
+
+  return (
+    <div className="event-calendar">
+      <div className="calendar-toolbar">
+        <div className="view-selector">
+          {['month', 'week', 'day', 'list'].map(v => (
+            <button
+              key={v}
+              className={`view-btn ${view === v ? 'active' : ''}`}
+              onClick={() => setView(v)}
+            >
+              {v === 'month' && 'Mesec'}
+              {v === 'week' && 'Teden'}
+              {v === 'day' && 'Dan'}
+              {v === 'list' && 'Seznam'}
+            </button>
+          ))}
+        </div>
+
+        <div className="filters">
+          <select
+            value={filters.category}
+            onChange={e => setFilters({...filters, category: e.target.value})}
+            className="filter-select"
+          >
+            <option value="all">Vse kategorije</option>
+            <option value="Koncert">Koncerti</option>
+            <option value="Izložba">Izložbe</option>
+            <option value="Festival">Festivali</option>
+            <option value="Club">Klubski dogodki</option>
+          </select>
+          <select
+            value={filters.location}
+            onChange={e => setFilters({...filters, location: e.target.value})}
+            className="filter-select"
+          >
+            <option value="all">Vse lokacije</option>
+            <option value="K4">K4</option>
+            <option value="Metelkova">Metelkova</option>
+            <option value="Gala Hala">Gala Hala</option>
+            <option value="Publika">Publika</option>
+            <option value="Cankarjev dom">Cankarjev dom</option>
+          </select>
+        </div>
+      </div>
+
+      <div className="calendar-content">
+        {view === 'month' && renderMonthView()}
+        {view === 'list' && renderListView()}
+        {view === 'week' && <div className="calendar-placeholder">Teden pogled - v razvoju</div>}
+        {view === 'day' && <div className="calendar-placeholder">Dneven pogled - v razvoju</div>}
+      </div>
+
+      {selectedEvent && (
+        <EventDetailModal event={selectedEvent} onClose={closeEventDetail} />
+      )}
+    </div>
+  );
+}
+
+function EventCard({ event, onClick }) {
+  const categoryStyle = CATEGORY_COLORS[event.type] || CATEGORY_COLORS['Ostalo'];
+  const locationIcon = LOCATION_ICONS[event.source] || '📍';
+
+  return (
+    <article
+      className="event-card"
+      onClick={() => onClick(event)}
+      style={{ borderLeftColor: getEventColor(event.type) }}
+    >
+      <div className="event-card-header">
+        <span className={`event-category ${categoryStyle}`}>{event.type}</span>
+        <time className="event-date" dateTime={event.startAt}>
+          {new Date(event.startAt).toLocaleDateString('sl-SI', { weekday: 'short', day: 'numeric', month: 'short' })}
+        </time>
+      </div>
+      <h3 className="event-title">{event.title}</h3>
+      <div className="event-meta">
+        <span className="event-time">{new Date(event.startAt).toLocaleTimeString('sl-SI', { hour: '2-digit', minute: '2-digit' })}</span>
+        <span className="event-location">{locationIcon} {event.place || event.source}</span>
+      </div>
+      {event.price && <div className="event-price">Cena: {event.price}</div>}
+    </article>
+  );
+}
+
+function EventDetailModal({ event, onClose }) {
+  const categoryStyle = CATEGORY_COLORS[event.type] || CATEGORY_COLORS['Ostalo'];
+
+  return (
+    <div className="modal-backdrop" onClick={onClose}>
+      <div className="event-modal" onClick={e => e.stopPropagation()}>
+        <button className="modal-close" onClick={onClose}>
+          <svg className="icon" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+
+        <div className="modal-header">
+          <span className={`event-category ${categoryStyle}`}>{event.type}</span>
+          <time dateTime={event.startAt}>
+            {new Date(event.startAt).toLocaleDateString('sl-SI', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
+            ob {new Date(event.startAt).toLocaleTimeString('sl-SI', { hour: '2-digit', minute: '2-digit' })}
+          </time>
+        </div>
+
+        <h2 className="modal-title">{event.title}</h2>
+
+        <div className="modal-meta">
+          <div className="meta-item">
+            <span className="meta-label">📍 Lokacija</span>
+            <span className="meta-value">{event.place || event.source}</span>
+          </div>
+          {event.price && (
+            <div className="meta-item">
+              <span className="meta-label">💰 Cena</span>
+              <span className="meta-value">{event.price}</span>
+            </div>
+          )}
+          {event.ticketUrl && (
+            <div className="meta-item">
+              <span className="meta-label">🎫 Vstopnice</span>
+              <a href={event.ticketUrl} target="_blank" rel="noopener noreferrer" className="meta-value primary">
+                Kupi vstopnico
+              </a>
+            </div>
+          )}
+        </div>
+
+        {event.description && (
+          <div className="modal-description">
+            <h3>Opis</h3>
+            <p>{event.description}</p>
+          </div>
+        )}
+
+        <div className="modal-footer">
+          <button onClick={onClose} className="secondary">Zapri</button>
+          {event.url && (
+            <a href={event.url} target="_blank" rel="noopener noreferrer" className="primary">
+              Uradna stran dogodka
+            </a>
+          )}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+export { EventCalendar, EventCard };

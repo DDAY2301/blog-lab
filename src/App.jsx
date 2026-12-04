@@ -5,6 +5,7 @@ import LivePulse from "./LivePulse";
 import ProductPlatform from "./ProductPlatform";
 import ArticleList from "./components/ArticleList";
 import ArticleCard from "./components/ArticleCard";
+import EventCalendar from "./components/EventCalendar";
 import LanguageTools from "./LanguageTools.jsx";
 import PrivateTerminalAccess from "./PrivateTerminalAccess.jsx";
 import "./styles.css";
@@ -234,6 +235,18 @@ function App() {
               <ArticleList limit={6} />
             </Section>
           </>
+        )}
+
+        {view === "dogodki" && (
+          <div className="container" style={{ padding: "24px 4vw 0" }}>
+            <h1 className="page-title" style={{ margin: "16px 0 8px", font: "700 42px/1.1 Georgia, serif" }}>
+              Koledar dogodkov
+            </h1>
+            <p style={{ color: "var(--muted)", marginBottom: "24px" }}>
+              Uradno potrjeni dogodki v Ljubljani in okolini. Filtrirati po kategoriji, lokaciji ali datumu.
+            </p>
+            <EventCalendar />
+          </div>
         )}
 
         {view === "category" && (
