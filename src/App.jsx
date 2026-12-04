@@ -29,6 +29,7 @@ const CATEGORIES = [
 ];
 
 const TERMINAL_URL = "https://blog-lab.dan-grmusa.workers.dev/";
+const PUBLIC_WRITE_LOCK_NOTICE = "Javno pisanje in lokalno objavljanje sta zaklenjena. Objave se dodajajo samo prek zasebnega terminala, publisher agenta in odobrenega workflowa.";
 
 function Hero() {
   return (
