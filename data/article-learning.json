@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-04T19:41:29+01:00",
-  "loop_count": 10992,
+  "updated_at": "2026-12-04T19:42:26+01:00",
+  "loop_count": 10993,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-04T19:41:08+01:00",
+      "last_learning_run": "2026-12-04T19:41:59+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 169152,
-          "last_seen": "2026-12-04T19:41:08+01:00",
+          "seen": 169159,
+          "last_seen": "2026-12-04T19:41:59+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 678202,
+          "published": 678266,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-04T19:41:19+01:00",
+      "last_learning_run": "2026-12-04T19:42:13+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 222984,
-          "last_seen": "2026-12-04T19:41:19+01:00",
-          "last_title": "Po Janši, ki noče feministične zunanje politike, se je s kritiko na njegov račun oglasila predsednica Pirc Musar - Info360",
-          "last_provider": "google-news-si",
-          "published": 741664,
+          "seen": 223001,
+          "last_seen": "2026-12-04T19:42:13+01:00",
+          "last_title": "Brskali tudi po računih žene pomembnega politika: \"To je svinjarija prve vrste\" - N1 Slovenija",
+          "last_provider": "google-news-global",
+          "published": 741734,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -450,14 +450,14 @@
       "current_source_count": 17,
       "example_titles": {
         "news.google.com": [
-          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
+          "Lokalne volitve: Po uvodnih delnih rezultatih v Ljubljani in Mariboru kaže na drugi krog - Bloomberg Adria",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
+          "Dr. Vesna V. Godina: Referendumi so v Sloveniji v resnici edini ostanki prave demokracije - Onaplus"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-04T19:41:29+01:00",
+      "last_learning_run": "2026-12-04T19:42:26+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -581,11 +581,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 248196,
-          "last_seen": "2026-12-04T19:41:29+01:00",
+          "seen": 248216,
+          "last_seen": "2026-12-04T19:42:26+01:00",
           "last_title": "Kje v Sloveniji delujejo socialna podjetja? Nov interaktivni zemljevid - Eko Dežela",
           "last_provider": "google-news-si",
-          "published": 405121,
+          "published": 405146,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -662,15 +662,6 @@
   "recent_articles": [],
   "recent_failures": [
     {
-      "file": "fallback-failed-20261204-192557.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
-    },
-    {
       "file": "fallback-failed-20261204-192717.json",
       "category": "kolesarstvo",
       "errors": [
@@ -745,19 +736,27 @@
       "title": "Slovenija je bela lisa na kolesarskem zemljevidu - Delo.si"
     },
     {
+      "file": "fallback-failed-20261204-194115.json",
+      "category": "gore",
+      "errors": [
+        "prekratek"
+      ],
+      "title": "How to Turn a Lake Bled Weekend Into a Week on the Alpe Adria Trail - Matador Network"
+    },
+    {
       "file": "agent-state",
-      "category": "kolesarstvo",
+      "category": "gore",
       "errors": [
         "prekratek"
       ]
     },
     {
       "file": "agent-state",
-      "category": "kolesarstvo",
+      "category": "gore",
       "errors": [
         "ponavljanje"
       ],
-      "slot": "2026-12-04|13:30|sezonsko"
+      "slot": "2026-12-04|16:20|gore"
     }
   ],
   "failure_summary": {
