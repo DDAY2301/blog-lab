@@ -4,7 +4,6 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import LivePulse from "./LivePulse";
 import ArticleList from "./components/ArticleList";
 import { loadArticles } from "./article-data";
-import "./media-v2.css";
 import EventCalendar from "./components/EventCalendar";
 import LanguageTools from "./LanguageTools.jsx";
 import PrivateTerminalAccess from "./PrivateTerminalAccess.jsx";
@@ -13,6 +12,7 @@ import "./production.css";
 import "./language-tools.css";
 import "./product-platform.css";
 import "./editorial-theme.css";
+import "./media-v2.css";
 
 const CATEGORIES = [
   { slug: "aktualno", label: "Aktualno", icon: "📰" },
@@ -20,7 +20,7 @@ const CATEGORIES = [
   { slug: "zabava", label: "Zabava", icon: "🎭" },
   { slug: "sport", label: "Šport", icon: "⚽" },
   { slug: "weekend", label: "Weekend", icon: "🍷" },
-  { slug: "dogodki", label: "Dogodki", icon: "🎪" },
+  { slug: "dogodki", label: "Koledar", icon: "🎪" },
 ];
 
 const TERMINAL_URL = "https://blog-lab.dan-grmusa.workers.dev/";
@@ -38,8 +38,7 @@ function Hero() {
           BlogLab.eu — <em>svet v slovenskih zgodbah</em>
         </h1>
         <p>
-          Nevtralna, preverjena in priročna razčlenitev dogajanja v Sloveniji.
-          Od politike in kultur do športa, nočnega življenja in prakse za vsak dan.
+          Aktualno dogajanje, kultura, šport in nočno življenje. Zgodbe iz Slovenije in sveta na enem mestu.
         </p>
         <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "8px" }}>
           <a href="/?view=aktualno" className="primary">
@@ -47,7 +46,7 @@ function Hero() {
             <svg className="icon" viewBox="0 0 24 24"><path d="M12 5v14M19 12H5"/></svg>
           </a>
           <a href="/?view=dogodki" className="secondary">
-            Dogodki danes
+            Koledar dogodkov
             <svg className="icon" viewBox="0 0 24 24"><path d="M8 7v10M12 7v10M16 7v10"/></svg>
           </a>
         </div>
@@ -122,6 +121,7 @@ function App() {
     const url = new URL(window.location.href);
     url.searchParams.delete("article");
     url.searchParams.delete("cat");
+    url.searchParams.delete("date");
     url.searchParams.set("view", category);
     window.history.pushState({}, "", url);
     setRoute({ view: category === "dogodki" ? "dogodki" : "category", category, articleId: null });
@@ -129,7 +129,7 @@ function App() {
   };
   const handleViewHome = () => {
     const url = new URL(window.location.href);
-    ["view", "cat", "article"].forEach(key => url.searchParams.delete(key));
+    ["view", "cat", "article", "date"].forEach(key => url.searchParams.delete(key));
     window.history.pushState({}, "", url);
     setRoute({ view: "home", category: "all", articleId: null });
     window.scrollTo({ top: 0, behavior: "instant" });
@@ -169,7 +169,7 @@ function App() {
                   transition: "all .15s ease",
                 }}
               >
-                {cat.icon} {cat.label}
+                {cat.label}
               </button>
             ))}
           </nav>
@@ -180,7 +180,6 @@ function App() {
       <main id="main-content" role="main">
         {view === "home" && (
           <>
-            <LivePulse />
             <Hero />
             <Section title="Glavna tema" action="/?view=aktualno" actionLabel="Vsi članki">
               <ArticleList featured={true} limit={7} />
@@ -206,9 +205,7 @@ function App() {
               <ArticleList category="weekend" limit={4} />
             </Section>
 
-            <Section title="Dogodki" action="/?view=dogodki" actionLabel="Koledar dogodkov">
-              <ArticleList category="dogodki" limit={4} />
-            </Section>
+            <LivePulse />
 
             <Section title="Uredniška izbira" action="/?view=aktualno" actionLabel="Več">
               <ArticleList limit={6} />
@@ -217,7 +214,7 @@ function App() {
         )}
 
         {view === "dogodki" && (
-          <div className="container" style={{ padding: "24px 4vw 0" }}>
+          <div className="container bl-calendar-page">
             <h1 className="page-title" style={{ margin: "16px 0 8px", font: "700 42px/1.1 Georgia, serif" }}>
               Koledar dogodkov
             </h1>
