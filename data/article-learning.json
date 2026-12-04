@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-04T04:09:54+01:00",
-  "loop_count": 10667,
+  "updated_at": "2026-12-04T04:23:47+01:00",
+  "loop_count": 10668,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-04T04:09:23+01:00",
+      "last_learning_run": "2026-12-04T04:23:23+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -128,11 +128,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 166847,
-          "last_seen": "2026-12-04T04:09:23+01:00",
-          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
+          "seen": 166852,
+          "last_seen": "2026-12-04T04:23:23+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 657110,
+          "published": 657175,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -184,6 +184,13 @@
           "last_title": "Auburn Athletics Celebrates Landmark $93.1M Fundraising Year",
           "last_provider": "bing-web"
         },
+        "biloxi.ms.us": {
+          "score": 2.285,
+          "seen": 2,
+          "last_seen": "2026-12-04T04:23:23+01:00",
+          "last_title": "Municipal Court",
+          "last_provider": "bing-web"
+        },
         "usctrojans.com": {
           "score": 2.285,
           "seen": 2,
@@ -218,26 +225,23 @@
           "last_seen": "2026-11-28T23:26:55+01:00",
           "last_title": "U of Washington Huskies Forum",
           "last_provider": "bing-web"
-        },
-        "slidesgo.com": {
-          "score": 2.103,
-          "seen": 4,
-          "last_seen": "2026-12-02T11:25:25+01:00",
-          "last_title": "Free Creative Google Slide and PowerPoint templates",
-          "last_provider": "bing-web"
         }
       },
-      "current_source_count": 8,
+      "current_source_count": 7,
       "example_titles": {
         "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija bo bron lovila proti Finski, Francija po štirih nizih v finale - Delo.si",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV"
+          "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
+          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
+          "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV"
+        ],
+        "biloxi.ms.us": [
+          "City of Biloxi | The Official Website of the City of Biloxi",
+          "Municipal Court"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-04T04:09:34+01:00",
+      "last_learning_run": "2026-12-04T04:23:35+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +296,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 217758,
-          "last_seen": "2026-12-04T04:09:34+01:00",
+          "seen": 217771,
+          "last_seen": "2026-12-04T04:23:35+01:00",
           "last_title": "Legendarni slovenski politik bi danes praznoval 90 let, a se je njegova pot prehitro tragično končala - Metropolitan.si",
           "last_provider": "google-news-si",
-          "published": 718914,
+          "published": 718984,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +461,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-04T04:09:54+01:00",
+      "last_learning_run": "2026-12-04T04:23:47+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -580,12 +584,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
-          "seen": 243208,
-          "last_seen": "2026-12-04T04:09:54+01:00",
-          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
-          "last_provider": "google-news-global",
-          "published": 396996,
+          "score": 2.506,
+          "seen": 243227,
+          "last_seen": "2026-12-04T04:23:47+01:00",
+          "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
+          "last_provider": "google-news-si",
+          "published": 397021,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -649,19 +653,12 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 14,
+      "current_source_count": 19,
       "example_titles": {
-        "lonelyplanet.com": [
-          "21 Best Summer Destinations - Lonely Planet",
-          "Best Places to Travel in the Summer"
-        ],
         "news.google.com": [
-          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
-          "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
-          "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
-        ],
-        "afar.com": [
-          "10 Best Places in the U.S. for Summer Travel"
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
+          "Ko so bile ZDA stare toliko kot danes Slovenija, so bile na robu razpada - Zanima.me"
         ]
       }
     }
