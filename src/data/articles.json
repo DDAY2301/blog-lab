@@ -8,7 +8,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -105,7 +110,12 @@
     "category": "Dediščina",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/kultura-file-grad-turjak-01-jpg.jpg",
+      "alt": "Turjak Castle",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGrad_Turjak%2001.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -142,7 +152,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-sloveeniabled-jpg.jpg",
+      "alt": "Assumption of Mary Church, <a href=\"https://en.wikipedia.org/wiki/Bled\" class=\"extiw\" title=\"w:Bled\">Bled</a>, <a href=\"https://en.wikipedia.org/wiki/Slovenia\" class=\"extiw\" title=\"w:Slovenia\">Sloveni",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Abrget47j\" title=\"User:Abrget47j\">Abrget47j</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASloveeniaBled.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -209,7 +224,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-bled-island---bled-castle--1--jpg.jpg",
+      "alt": "View of Bled Castle and Bled Island in Bled, Upper Carniola, Slovenia",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Tournasol7\" title=\"User:Tournasol7\">Krzysztof Golik</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABled_Island%20%26%20Bled%20Castle%20(1).jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -336,7 +356,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-vineyard-in-slovenia-2008-jpg.jpg",
+      "alt": "Vineyard in Slovenia.",
+      "caption": "<a rel=\"nofollow\" class=\"external text\" href=\"http://pixabay.com/en/users/IgorMar-500717/\">IgorMar</a> · Wikimedia Commons · CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AVineyard_in%20Slovenia%202008.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -437,7 +462,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-vineyard-cottage-jursinci-slovenia-jpg.jpg",
+      "alt": "A traditional vineyard cottage in Rotman, Jursinci, Ptuj, Slovenia",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Topjur01\" title=\"User:Topjur01\">Topjur01</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AVineyard_Cottage%20Jursinci%20Slovenia.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -486,7 +516,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-godnje-slovenia---vineyards-jpg.jpg",
+      "alt": "Vineyards in Godnje, Municipality of Sežana, Slovenia",
+      "caption": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Doremo&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Doremo (page does not exist)\">Doremo</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGodnje_Slovenia%20-%20vineyards.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -535,7 +570,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-slovenian-countryside--14163492611--jpg.jpg",
+      "alt": "Slovenian countryside",
+      "caption": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/19714819@N00\">Mark Doliner</a> from Sunnyvale, CA, USA · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASlovenian_countryside%20(14163492611).jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -576,7 +616,12 @@
     "category": "Dediščina",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/kultura-file-chapel-ceiling-of-bre-ice-castle--slovenia--j.jpg",
+      "alt": "Chapel ceiling of Brežice castle, Brežice, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AChapel_ceiling%20of%20Bre%C5%BEice%20castle%20(Slovenia).jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -639,7 +684,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-slovenian-countryside--14163495521--jpg.jpg",
+      "alt": "Slovenian countryside",
+      "caption": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/19714819@N00\">Mark Doliner</a> from Sunnyvale, CA, USA · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASlovenian_countryside%20(14163495521).jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -706,7 +756,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-slovenian-countryside--13980173087--jpg.jpg",
+      "alt": "Slovenian countryside",
+      "caption": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/19714819@N00\">Mark Doliner</a> from Sunnyvale, CA, USA · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASlovenian_countryside%20(13980173087).jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -747,7 +802,12 @@
     "category": "Gore & traili",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -818,7 +878,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-prekmurskagibanica1-jpg.JPG",
+      "alt": "Prekmurska gibanica, traditional food from Prekmurje, Slovenia",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Sl-Ziga\" class=\"mw-redirect\" title=\"User:Sl-Ziga\">Sl-Ziga</a> · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APrekmurskaGibanica1.JPG"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -859,7 +924,12 @@
     "category": "Dediščina",
     "author": "Blog Lab Editorial",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/kultura-file-2022-tour-of-slovenia--stage-3--tadej-poga-ar.jpg",
+      "alt": "2022 Tour of Slovenia, Stage 3, Tadej Pogačar celebrating victory on Celje Castle",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2022_Tour%20of%20Slovenia%20(Stage%203%2C%20Tadej%20Poga%C4%8Dar%20celebrating%20victory%20on%20Celje%20Castle).jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -940,7 +1010,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-traditional-slovenian-food--11330096635--jpg.jpg",
+      "alt": "@ Ljubljana, Slovenia",
+      "caption": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/28211982@N07\">Vladimir Yaitskiy</a> from Kyiv, Ukraine · Wikimedia Commons · CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATraditional_Slovenian%20food%20(11330096635).jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -1007,7 +1082,12 @@
     "category": "Sezonsko",
     "author": "Blog Lab Editorial",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-traditional-meal--velika-planina--slovenia-jp.jpg",
+      "alt": "<table cellspacing=\"0\" style=\"width:600px; text-align:start; color:#000; background:#ddd; border:1px solid #bbb; margin:1px;\" lang=\"en\" dir=\"ltr\" class=\"layouttemplate\">\n<tbody><tr>\n<td style=\"width:2",
+      "caption": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:EmiliafromPL&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:EmiliafromPL (page does not exist)\">Emilia Wiśniewska</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATraditional_meal%2C%20Velika%20Planina%2C%20Slovenia.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -1168,7 +1248,12 @@
     "category": "Vodniki",
     "author": "Blog Lab Travel Desk",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-medijske-toplice-jpg.jpg",
+      "alt": "Zunanje kopališče medijskih toplic pred očiščevalnimi akcijami civilne iniciative aprila 2013.",
+      "caption": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Xwiki2&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Xwiki2 (page does not exist)\">Xwiki2</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMedijske_toplice.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -1285,7 +1370,12 @@
     "category": "Vodniki",
     "author": "Blog Lab Travel Desk",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-izlake-slovenia---valvasor-monument-jpg.jpg",
+      "alt": "Monument to Johann Weikhard von Valvasor at Medija Thermal Spa in Izlake, Municipality of Zagorje ob Savi, Slovenia",
+      "caption": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Doremo&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Doremo (page does not exist)\">Doremo</a> · Wikimedia Commons · CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AIzlake_Slovenia%20-%20Valvasor%20monument.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -1360,7 +1450,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-postcard-of-medija-thermal-spa-1940s-jpg.jpg",
+      "alt": "Postcard of Medija Thermal Spa.",
+      "caption": "<bdi><a href=\"https://www.wikidata.org/wiki/Q45744336\" class=\"extiw\" title=\"d:Q45744336\"><span title=\"Slovene photographer and postcard publisher\">Vekoslav Kramarič</span></a></bdi> · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APostcard_of%20Medija%20Thermal%20Spa%201940s.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -1480,7 +1575,12 @@
     "category": "Dediščina",
     "author": "Blog Lab Editorial",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/kultura-file-dance-of-death--replica-of-15th-century-fresc.jpg",
+      "alt": "<div class=\"description\">\nReplica of <i>Dance of Death</i> fresco.</div>",
+      "caption": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:John_of_Kastav\" class=\"extiw\" title=\"w:en:John of Kastav\">John of Kastav</a></bdi> · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADance_of%20Death%20(replica%20of%2015th%20century%20fresco%3B%20National%20Gallery%20of%20Slovenia).jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -1730,7 +1830,12 @@
     "category": "Vodniki",
     "author": "Blog Lab Travel Desk",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-koper--45--jpg.jpg",
+      "alt": "<a href=\"https://en.wikipedia.org/wiki/Koper\" class=\"extiw\" title=\"en:Koper\">Koper</a>",
+      "caption": "<a rel=\"nofollow\" class=\"external text\" href=\"http://picasaweb.google.com/enzell\">John</a> at <a href=\"https://en.wikipedia.org/wiki/Picasa\" class=\"extiw\" title=\"w:Picasa\">w:Picasa</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKoper_(45).jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -1775,7 +1880,12 @@
     "category": "Šport",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -1812,7 +1922,12 @@
     "category": "Aktualno",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -1837,7 +1952,12 @@
     "category": "Politika",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-river--2538945567--jpg.jpg",
+      "alt": "Ljubljana, Slovenia",
+      "caption": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/99785739@N00\">Chris Yunker</a> from St. Louis, United States · Wikimedia Commons · CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_River%20(2538945567).jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -1874,7 +1994,12 @@
     "category": "Vodniki",
     "author": "Blog Lab Editorial",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-trst--koper-i-okolica-31032-jpg.JPG",
+      "alt": "Trst, Koper and surrounding areas",
+      "caption": "NASA · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATrst%2C_Koper%20i%20okolica-31032.JPG"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -1919,7 +2044,12 @@
     "category": "Šport",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -1952,7 +2082,12 @@
     "category": "Aktualno",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-slovenia--ljubljana-003--16851196997--jpg.jpg",
+      "alt": "Slovenia, Ljubljana 003",
+      "caption": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/90043068@N00\">P. Lucas</a> · Wikimedia Commons · CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASlovenia%2C_Ljubljana%20003%20(16851196997).jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -1973,7 +2108,12 @@
     "category": "Politika",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-presidential-palace--ljubljana-jpg.jpg",
+      "alt": "Presidential Palace, Ljubljana.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Oliver-Bonjoch\" title=\"User:Oliver-Bonjoch\">Oliver-Bonjoch</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APresidential_Palace.%20Ljubljana.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2010,7 +2150,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-slovenian-coast--1621986219--jpg.jpg",
+      "alt": "Slovenian coast",
+      "caption": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/17266413@N00\">金娜 Kim S</a> from London, UK · Wikimedia Commons · CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASlovenian_coast%20(1621986219).jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2055,7 +2200,12 @@
     "category": "Šport",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2092,7 +2242,12 @@
     "category": "Aktualno",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ceremonial-guards-at-government-and-president.JPG",
+      "alt": "June 25, 2013, the National Day in Slovenia: This year's ceremony is introducing an honour guard in front of the Presidential Palace on an initiative from former Defence Minister Aleš Hojs.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:MZaplotnik\" title=\"User:MZaplotnik\">MZaplotnik</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACeremonial_guards%20at%20Government%20and%20Presidential%20Palace%20in%20Ljubljana%203.JPG"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2117,7 +2272,12 @@
     "category": "Politika",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2154,7 +2314,12 @@
     "category": "Vodniki",
     "author": "Blog Lab Travel Desk",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2203,7 +2368,12 @@
     "category": "Šport",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2232,7 +2402,12 @@
     "category": "Politika",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2261,7 +2436,12 @@
     "category": "Politika",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2294,7 +2474,12 @@
     "category": "Vodniki",
     "author": "Slovenia Pulse Editorial",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2335,7 +2520,12 @@
     "category": "Šport",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2364,7 +2554,12 @@
     "category": "Aktualno",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2385,7 +2580,12 @@
     "category": "Politika",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2422,7 +2622,12 @@
     "category": "Šport",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2459,7 +2664,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2508,7 +2718,12 @@
     "category": "Politika",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2545,7 +2760,12 @@
     "category": "Vodniki",
     "author": "Slovenia Pulse Editorial",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2594,7 +2814,12 @@
     "category": "Šport",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2631,7 +2856,12 @@
     "category": "Politika",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2668,7 +2898,12 @@
     "category": "Vodniki",
     "author": "Slovenia Pulse Editorial",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2709,7 +2944,12 @@
     "category": "Šport",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2746,7 +2986,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2775,7 +3020,12 @@
     "category": "Šport",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2812,7 +3062,12 @@
     "category": "Aktualno",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2849,7 +3104,12 @@
     "category": "Politika",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2886,7 +3146,12 @@
     "category": "Šport",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2923,7 +3188,12 @@
     "category": "Šport",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2956,7 +3226,12 @@
     "category": "Šport",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -2993,7 +3268,12 @@
     "category": "Aktualno",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3030,7 +3310,12 @@
     "category": "Politika",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3108,7 +3393,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3141,7 +3431,12 @@
     "category": "Šport",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3178,7 +3473,12 @@
     "category": "Aktualno",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3215,7 +3515,12 @@
     "category": "Aktualno",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3248,7 +3553,12 @@
     "category": "Aktualno",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3285,7 +3595,12 @@
     "category": "Aktualno",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3322,7 +3637,12 @@
     "category": "Aktualno",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3351,7 +3671,12 @@
     "category": "Politika",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3388,7 +3713,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [],
@@ -3404,7 +3734,12 @@
     "category": "Aktualno",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3445,7 +3780,12 @@
     "category": "Šport",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3470,7 +3810,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3499,7 +3844,12 @@
     "category": "Šport",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3528,7 +3878,12 @@
     "category": "Aktualno",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3565,7 +3920,12 @@
     "category": "Politika",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3602,7 +3962,12 @@
     "category": "Šport",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3635,7 +4000,12 @@
     "category": "Šport",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3672,7 +4042,12 @@
     "category": "aktualno",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3697,7 +4072,12 @@
     "category": "Šport",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3734,7 +4114,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3771,7 +4156,12 @@
     "category": "Politika",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3808,7 +4198,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3837,7 +4232,12 @@
     "category": "Šport",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3874,7 +4274,12 @@
     "category": "Aktualno",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3911,7 +4316,12 @@
     "category": "Šport",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3944,7 +4354,12 @@
     "category": "Aktualno",
     "author": "Blog Lab Publisher",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [
@@ -3981,7 +4396,12 @@
     "category": "Vodniki",
     "author": "Uredništvo Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [],
@@ -3997,7 +4417,12 @@
     "category": "Aktualno",
     "author": "Blog Lab",
     "status": "published",
-    "heroImage": null,
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    },
     "video": null,
     "gallery": [],
     "sources": [],
@@ -4016,7 +4441,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-18T08:57:58+02:00",
-    "updatedAt": "2026-09-18T09:00:00+02:00"
+    "updatedAt": "2026-09-18T09:00:00+02:00",
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    }
   },
   {
     "id": "bohinj-cows-ball-2026-visitor-guide",
@@ -4030,7 +4461,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-17T21:38:19+02:00",
-    "updatedAt": "2026-09-17T21:38:19+02:00"
+    "updatedAt": "2026-09-17T21:38:19+02:00",
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    }
   },
   {
     "id": "skofja-loka-passion-play-unesco-guide",
@@ -4044,7 +4481,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-17T15:02:06+02:00",
-    "updatedAt": "2026-09-17T15:02:06+02:00"
+    "updatedAt": "2026-09-17T15:02:06+02:00",
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    }
   },
   {
     "id": "julian-alps-trail-run-2026-guide",
@@ -4058,7 +4501,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-17T09:02:57+02:00",
-    "updatedAt": "2026-09-17T09:02:57+02:00"
+    "updatedAt": "2026-09-17T09:02:57+02:00",
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    }
   },
   {
     "id": "plecnik-ljubljana-self-guided-walking-tour",
@@ -4072,7 +4521,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-17T09:00:00+02:00",
-    "updatedAt": "2026-09-17T09:00:00+02:00"
+    "updatedAt": "2026-09-17T09:00:00+02:00",
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    }
   },
   {
     "id": "poljanska-fest-2026-ljubljana-guide",
@@ -4086,7 +4541,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-16T20:59:53+02:00",
-    "updatedAt": "2026-09-16T20:59:53+02:00"
+    "updatedAt": "2026-09-16T20:59:53+02:00",
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    }
   },
   {
     "id": "idrija-mercury-legend-unesco-guide",
@@ -4100,7 +4561,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-16T14:58:17+02:00",
-    "updatedAt": "2026-09-16T14:58:17+02:00"
+    "updatedAt": "2026-09-16T14:58:17+02:00",
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    }
   },
   {
     "id": "ljubljana-marathon-2026-runner-spectator-guide",
@@ -4114,7 +4581,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-16T09:00:37+02:00",
-    "updatedAt": "2026-09-16T09:00:37+02:00"
+    "updatedAt": "2026-09-16T09:00:37+02:00",
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    }
   },
   {
     "id": "mineralfest-ljubljana-2026-visitor-guide",
@@ -4128,7 +4601,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-15T20:59:27+02:00",
-    "updatedAt": "2026-09-15T20:59:27+02:00"
+    "updatedAt": "2026-09-15T20:59:27+02:00",
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    }
   },
   {
     "id": "kurent-ptuj-unesco-heritage-guide",
@@ -4142,7 +4621,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-15T15:00:20+02:00",
-    "updatedAt": "2026-09-15T15:00:20+02:00"
+    "updatedAt": "2026-09-15T15:00:20+02:00",
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    }
   },
   {
     "id": "soca-rafting-early-autumn-2026",
@@ -4156,7 +4641,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-15T07:07:19.000Z",
-    "updatedAt": "2026-09-15T07:07:19.000Z"
+    "updatedAt": "2026-09-15T07:07:19.000Z",
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    }
   },
   {
     "id": "european-mobility-week-2026-car-light-slovenia",
@@ -4170,7 +4661,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-14T19:02:29.000Z",
-    "updatedAt": "2026-09-14T19:02:29.000Z"
+    "updatedAt": "2026-09-14T19:02:29.000Z",
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    }
   },
   {
     "id": "juliana-trail-autumn-slow-hiking-guide",
@@ -4184,7 +4681,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-14T07:02:17.000Z",
-    "updatedAt": "2026-09-14T07:02:17.000Z"
+    "updatedAt": "2026-09-14T07:02:17.000Z",
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    }
   },
   {
     "id": "first-international-day-caves-karst-slovenia-guide",
@@ -4198,7 +4701,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-13T19:01:47.000Z",
-    "updatedAt": "2026-09-13T19:01:47.000Z"
+    "updatedAt": "2026-09-13T19:01:47.000Z",
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    }
   },
   {
     "id": "king-matjaz-peca-legend-history-guide",
@@ -4212,7 +4721,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-13T13:02:16.000Z",
-    "updatedAt": "2026-09-13T13:02:16.000Z"
+    "updatedAt": "2026-09-13T13:02:16.000Z",
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    }
   },
   {
     "id": "paddling-lake-cerknica-water-level-guide",
@@ -4226,7 +4741,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-13T07:01:58.000Z",
-    "updatedAt": "2026-09-13T07:01:58.000Z"
+    "updatedAt": "2026-09-13T07:01:58.000Z",
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    }
   },
   {
     "id": "festival-maribor-2026-visitor-guide",
@@ -4240,7 +4761,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-12T18:59:57.000Z",
-    "updatedAt": "2026-09-12T18:59:57.000Z"
+    "updatedAt": "2026-09-12T18:59:57.000Z",
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    }
   },
   {
     "id": "erazem-predjama-history-legend-visitor-guide",
@@ -4254,7 +4781,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-12T13:02:13.000Z",
-    "updatedAt": "2026-09-12T13:02:13.000Z"
+    "updatedAt": "2026-09-12T13:02:13.000Z",
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    }
   },
   {
     "id": "cycling-parenzana-slovenian-coast-guide",
@@ -4268,7 +4801,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-12T06:58:48.000Z",
-    "updatedAt": "2026-09-12T06:58:48.000Z"
+    "updatedAt": "2026-09-12T06:58:48.000Z",
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    }
   },
   {
     "id": "september-strunjan-coast-responsible-day-guide",
@@ -4282,7 +4821,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-11T19:02:51.000Z",
-    "updatedAt": "2026-09-11T19:02:51.000Z"
+    "updatedAt": "2026-09-11T19:02:51.000Z",
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    }
   },
   {
     "id": "zlatorog-legend-trenta-valley-visitor-guide",
@@ -4296,7 +4841,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-11T12:59:04.000Z",
-    "updatedAt": "2026-09-11T12:59:04.000Z"
+    "updatedAt": "2026-09-11T12:59:04.000Z",
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    }
   },
   {
     "id": "world-rowing-masters-regatta-bled-2026-visitor-guide",
@@ -4310,7 +4861,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-11T06:58:20.000Z",
-    "updatedAt": "2026-09-11T06:58:20.000Z"
+    "updatedAt": "2026-09-11T06:58:20.000Z",
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    }
   },
   {
     "id": "vipava-harvest-festival-2026-guide",
@@ -4324,7 +4881,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-10T18:58:37.000Z",
-    "updatedAt": "2026-09-10T18:58:37.000Z"
+    "updatedAt": "2026-09-10T18:58:37.000Z",
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    }
   },
   {
     "id": "ljubljana-dragon-legend-walking-guide",
@@ -4338,7 +4901,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-10T13:03:45.000Z",
-    "updatedAt": "2026-09-10T13:03:45.000Z"
+    "updatedAt": "2026-09-10T13:03:45.000Z",
+    "heroImage": {
+      "url": "/media/articles/weekend-file-panorama-bled-01-jpg.jpg",
+      "alt": "Panorama of <a href=\"https://en.wikipedia.org/wiki/Lake_Bled\" class=\"extiw\" title=\"en:Lake Bled\">Lake Bled</a>",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Meho29\" title=\"User:Meho29\">Mihael Grmek</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APanorama_Bled%2001.jpg"
+    }
   },
   {
     "id": "velika-planina-hiking-guide-september",
@@ -4352,7 +4921,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-10T13:02:15.000Z",
-    "updatedAt": "2026-09-10T13:02:15.000Z"
+    "updatedAt": "2026-09-10T13:02:15.000Z",
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    }
   },
   {
     "id": "bepicolombo-zacel-prihod-k-merkurju",
@@ -4366,7 +4941,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-03T18:01:00.000Z",
-    "updatedAt": "2026-09-03T18:01:00.000Z"
+    "updatedAt": "2026-09-03T18:01:00.000Z",
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    }
   },
   {
     "id": "dublin-proracun-eu-siritev-demokraticna-odpornost",
@@ -4380,7 +4961,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-03T13:03:00.000Z",
-    "updatedAt": "2026-09-03T13:03:00.000Z"
+    "updatedAt": "2026-09-03T13:03:00.000Z",
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    }
   },
   {
     "id": "tiafoe-v-tretjem-krogu-op-zda",
@@ -4394,7 +4981,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-03T06:59:00.000Z",
-    "updatedAt": "2026-09-03T06:59:00.000Z"
+    "updatedAt": "2026-09-03T06:59:00.000Z",
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    }
   },
   {
     "id": "svet-bo-presegel-mejo-ena-cela-pet-stopinje",
@@ -4408,7 +5001,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-02T18:01:00.000Z",
-    "updatedAt": "2026-09-02T18:01:00.000Z"
+    "updatedAt": "2026-09-02T18:01:00.000Z",
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    }
   },
   {
     "id": "leipzig-dron-nemske-obtozbe-in-odziv-eu",
@@ -4422,7 +5021,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-02T13:00:00.000Z",
-    "updatedAt": "2026-09-02T13:00:00.000Z"
+    "updatedAt": "2026-09-02T13:00:00.000Z",
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    }
   },
   {
     "id": "slovenija-po-zmagi-nad-madzarsko-ostaja-v-igri-za-sp",
@@ -4436,7 +5041,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-02T07:02:00.000Z",
-    "updatedAt": "2026-09-02T07:02:00.000Z"
+    "updatedAt": "2026-09-02T07:02:00.000Z",
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    }
   },
   {
     "id": "nenavaden-signal-v-iskanju-temne-snovi",
@@ -4450,7 +5061,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-01T18:02:00.000Z",
-    "updatedAt": "2026-09-01T18:02:00.000Z"
+    "updatedAt": "2026-09-01T18:02:00.000Z",
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    }
   },
   {
     "id": "bledski-strateski-forum-evropa-pred-odlocitvami",
@@ -4464,7 +5081,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-01T12:03:00.000Z",
-    "updatedAt": "2026-09-01T12:03:00.000Z"
+    "updatedAt": "2026-09-01T12:03:00.000Z",
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    }
   },
   {
     "id": "pogacar-po-uspesni-operaciji-zacenja-okrevanje",
@@ -4478,7 +5101,13 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-01T08:00:00.000Z",
-    "updatedAt": "2026-09-01T08:00:00.000Z"
+    "updatedAt": "2026-09-01T08:00:00.000Z",
+    "heroImage": {
+      "url": "/media/articles/-port-file-sky-team---1st-stage-tour-of-slovenia-2015-jp.jpg",
+      "alt": "Salvatore Puccio from Sky team - 1st stage Tour of Slovenia 2015, Time trial on the streets of Ljubljana, Slovenia.",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:PetarM\" title=\"User:PetarM\">Petar Milošević</a> · Wikimedia Commons · CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASky_team%20-%201st%20stage%20Tour%20of%20Slovenia%202015.jpg"
+    }
   },
   {
     "id": "dobrodosli-v-blog-lab",
@@ -4491,6 +5120,12 @@
     "gallery": [],
     "sources": [],
     "createdAt": "2026-09-01T08:00:00.000Z",
-    "updatedAt": "2026-09-01T08:00:00.000Z"
+    "updatedAt": "2026-09-01T08:00:00.000Z",
+    "heroImage": {
+      "url": "/media/articles/aktualno-file-ljubljana-ljubljanica1-jpg.jpg",
+      "alt": "Ljubljana, Ljubljanica river",
+      "caption": "<a href=\"//commons.wikimedia.org/wiki/User:Andrejj\" title=\"User:Andrejj\">Andrejj</a> · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ALjubljana_Ljubljanica1.jpg"
+    }
   }
 ]
