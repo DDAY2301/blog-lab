@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-04T19:10:43+01:00",
-  "loop_count": 10967,
+  "updated_at": "2026-12-04T19:11:32+01:00",
+  "loop_count": 10968,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-04T19:10:22+01:00",
+      "last_learning_run": "2026-12-04T19:11:12+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -134,12 +134,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.502,
-          "seen": 168949,
-          "last_seen": "2026-12-04T19:10:22+01:00",
-          "last_title": "Giro 2027: Slovenija bo prvič gostila celotno etapo, kolesarji od Ljubljane do Kopra ~ - Portal24",
-          "last_provider": "google-news-si",
-          "published": 676602,
+          "score": 2.498,
+          "seen": 168960,
+          "last_seen": "2026-12-04T19:11:12+01:00",
+          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
+          "last_provider": "google-news-global",
+          "published": 676666,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,23 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 12,
+      "current_source_count": 11,
       "example_titles": {
         "news.google.com": [
           "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
           "Merkur zavarovalnica L'Etape Slovenija: na krajši in daljši trasi slavila Slovenca - 24ur.com",
-          "Slovenija pred svojim drugim svetovnim prvenstvom v floorballu, vse tekme na Šport TV - Šport TV"
-        ],
-        "global.honda": [
-          "Honda Motor Co.,Ltd.｜Honda Global Corporate Website"
-        ],
-        "corporate.honda.com": [
-          "Honda Operations and Locations | Honda"
+          "Šport ni več le igra: v Ljubljani razprava o prihodnosti ene najhitreje rastočih industrij - 24ur.com"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-04T19:10:32+01:00",
+      "last_learning_run": "2026-12-04T19:11:22+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -298,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 222568,
-          "last_seen": "2026-12-04T19:10:32+01:00",
+          "seen": 222585,
+          "last_seen": "2026-12-04T19:11:22+01:00",
           "last_title": "Brskali tudi po računih žene pomembnega politika: \"To je svinjarija prve vrste\" - N1 Slovenija",
           "last_provider": "google-news-global",
-          "published": 739914,
+          "published": 739984,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -463,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-04T19:10:43+01:00",
+      "last_learning_run": "2026-12-04T19:11:32+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -586,12 +580,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
-          "seen": 247812,
-          "last_seen": "2026-12-04T19:10:43+01:00",
-          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
-          "last_provider": "google-news-global",
-          "published": 404496,
+          "score": 2.506,
+          "seen": 247832,
+          "last_seen": "2026-12-04T19:11:32+01:00",
+          "last_title": "Kje v Sloveniji delujejo socialna podjetja? Nov interaktivni zemljevid - Eko Dežela",
+          "last_provider": "google-news-si",
+          "published": 404521,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,29 +649,18 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 12,
+      "current_source_count": 20,
       "example_titles": {
         "news.google.com": [
-          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
-          "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
-          "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
-        ],
-        "mo-stcharles-collector.publicaccessnow.com": [
-          "Welcome to the Collector of Revenue Website"
+          "(AKTUALNO) Še danes v prodaji 36. št. revije Demokracija: 30 let Demokracije, ki udejanja pravico vedeti več! Načrt za demografsko obnovo sl",
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
         ]
       }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261204-182741.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "prekratek"
-      ],
-      "title": "Slovenija je bela lisa na kolesarskem zemljevidu - Delo.si"
-    },
     {
       "file": "fallback-failed-20261204-182940.json",
       "category": "kolesarstvo",
@@ -757,10 +740,19 @@
       "title": "Slovenija je bela lisa na kolesarskem zemljevidu - Delo.si"
     },
     {
+      "file": "fallback-failed-20261204-191048.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
+    },
+    {
       "file": "agent-state",
       "category": "kolesarstvo",
       "errors": [
-        "prekratek"
+        "manjka_fotografija,prekratek"
       ]
     },
     {
@@ -773,8 +765,9 @@
     }
   ],
   "failure_summary": {
-    "prekratek": 21,
+    "prekratek": 20,
     "manjka_fotografija": 13,
+    "manjka_fotografija,prekratek": 1,
     "ponavljanje": 1
   }
 }
