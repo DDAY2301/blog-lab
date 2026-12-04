@@ -30,6 +30,33 @@ const CATEGORY_EMPTY_COPY = {
 
 const starterArticles = [
   {
+    "id": "predsednik-republike-vrocil-drzavno-odlikovanje-zlati-red-za-zasluge-narodnemu-muzeju-slov-fbc94129",
+    "title": "Predsednik republike vročil državno odlikovanje zlati red za zasluge Narodnemu muzeju Slovenije",
+    "excerpt": "Dediščina: pregled preverljivih informacij iz današnjih virov, z osrednjo zgodbo »Predsednik republike vročil državno odlikovanje zlati red za zasluge Narodnemu muzeju Slovenije«.",
+    "seoDescription": "Dediščina: pregled preverljivih informacij iz današnjih virov, z osrednjo zgodbo »Predsednik republike vročil državno odlikovanje zlati red za zasluge Narodne",
+    "content": "**Dediščina, 4. 12. 2026.** Predsednik republike vročil državno odlikovanje zlati red za zasluge Narodnemu muzeju Slovenije Demokracija\n\nSpodaj so zbrane le informacije, ki jih je mogoče neposredno povezati z objavljenimi viri. Kjer vir ne ponuja dovolj podrobnosti, besedilo ne zapolnjuje vrzeli z ugibanjem.\n\nVir: Demokracija. Objavljeno: Thu, 28 Oct 2021 07:00:00 GMT. [Odpri izvirni vir](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPajBQT25ZM2JkcGlhTmFGTVJXM25UMVBGUS1RZEZCNjBCbW9mbnBjd1lOYVBoRXpnaERxaUtFcDZEajd1WjRVMGl3TlBodFBOUWE0WFJGY0RTaUVoUmFObDB3S0gwVVhrZ3JJM25MQk1rcnlwaFJZQnRwaUZQbEVDY1ZxX3JocC1ldjZ6VDNsd2JaR1BkdWV3bHBlNFBiMjk1eE9TN2xXNG9udkdOeWctYl9xaU9mdUtjZGtvWGk0amdYazBlNVBkMg?oc=5)\n\n## Kaj spremljati naprej\n\nZgodbe se lahko po prvi objavi še dopolnijo z novimi podatki, popravki ali odzivi. Za spremembe, ki še niso zajete v teh virih, je smiselno preveriti neposredne povezave in poznejše objave istih uredništev.",
+    "category": "Dediščina",
+    "author": "Blog Lab Slovenia Publisher",
+    "status": "published",
+    "heroImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Tustanj_Castle_Slovenia_-_plaque.JPG/1920px-Tustanj_Castle_Slovenia_-_plaque.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "Plaque over the entrance to Tuštanj Castle, Zgornji Tuštanj, Municipality of Moravče, Slovenia",
+      "caption": "Doremo · Wikimedia Commons · CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tustanj_Castle_Slovenia_-_plaque.JPG"
+    },
+    "video": null,
+    "gallery": [],
+    "sources": [
+      {
+        "label": "Demokracija — Predsednik republike vročil državno odlikovanje zlati red za zasluge Narodnemu muzeju Slovenije - Demokracija",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPajBQT25ZM2JkcGlhTmFGTVJXM25UMVBGUS1RZEZCNjBCbW9mbnBjd1lOYVBoRXpnaERxaUtFcDZEajd1WjRVMGl3TlBodFBOUWE0WFJGY0RTaUVoUmFObDB3S0gwVVhrZ3JJM25MQk1rcnlwaFJZQnRwaUZQbEVDY1ZxX3JocC1ldjZ6VDNsd2JaR1BkdWV3bHBlNFBiMjk1eE9TN2xXNG9udkdOeWctYl9xaU9mdUtjZGtvWGk0amdYazBlNVBkMg?oc=5"
+      }
+    ],
+    "createdAt": "2026-12-04T18:53:52+01:00",
+    "updatedAt": "2026-12-04T18:53:52+01:00"
+  },
+
+  {
     id: "iska-river-okljuk-trail-day-trip-ljubljana",
     title: "Iška River Okljuk Trail: A Nature Day Trip from Ljubljana",
     excerpt: "Follow the Iška from its gorge toward the Ljubljana Marshes on a 13 km interpretive trail, with realistic transport, autumn safety and family advice.",
