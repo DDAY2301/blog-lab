@@ -29,8 +29,10 @@ function getEventColor(type) {
   }
 
 export default function EventCalendar({ events, limit = 100 }) {
-  const [view, setView] = useState('month'); // month, week, day, list
-  const [currentDate, setCurrentDate] = useState(new Date());
+  const requestedDate = new URLSearchParams(window.location.search).get("date") || "";
+  const validDate = /^\d{4}-\d{2}-\d{2}$/.test(requestedDate) && Number.isFinite(Date.parse(requestedDate));
+  const [view, setView] = useState(validDate ? 'day' : 'month');
+  const [currentDate, setCurrentDate] = useState(() => validDate ? new Date(requestedDate + "T12:00:00") : new Date());
   const [selectedEvent, setSelectedEvent] = useState(null);
   const [filters, setFilters] = useState({
     category: 'all',
@@ -69,7 +71,7 @@ export default function EventCalendar({ events, limit = 100 }) {
 
     // Apply filters
     if (filters.category !== 'all') {
-      result = result.filter(e => e.type === filters.category);
+      result = result.filter(e => String(e.type || '').toLowerCase().includes(filters.category.toLowerCase()));
     }
     if (filters.location !== 'all') {
       result = result.filter(e => e.place?.includes(filters.location) || e.source === filters.location);
@@ -165,11 +167,11 @@ export default function EventCalendar({ events, limit = 100 }) {
     return (
       <div className="calendar-month">
         <div className="calendar-header">
-          <button onClick={() => setCurrentDate(new Date(year, month - 1, 1))} className="nav-btn">
+          <button onClick={() => setCurrentDate(new Date(year, month - 1, 1))} className="nav-btn" aria-label="Prejšnji mesec">
             <svg className="icon" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
           </button>
           <h3>{firstDay.toLocaleDateString('sl-SI', { month: 'long', year: 'numeric' })}</h3>
-          <button onClick={() => setCurrentDate(new Date(year, month + 1, 1))} className="nav-btn">
+          <button onClick={() => setCurrentDate(new Date(year, month + 1, 1))} className="nav-btn" aria-label="Naslednji mesec">
             <svg className="icon" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
           </button>
         </div>
@@ -183,14 +185,14 @@ export default function EventCalendar({ events, limit = 100 }) {
             <div key={wi} className="calendar-week">
               {week.map((day, di) => (
                 <div key={di} className={`calendar-day ${!day.isCurrentMonth ? 'other-month' : ''} ${day.events.length > 0 ? 'has-events' : ''} ${day.day === new Date().getDate() && month === new Date().getMonth() && year === new Date().getFullYear() ? 'today' : ''}`}>
-                  <span className="day-number">{day.day}</span>
+                  {day.isCurrentMonth ? <button className="day-number" onClick={() => { setCurrentDate(new Date(day.dateStr + "T12:00:00")); setView("day"); }} aria-label={"Prikaži dogodke za " + day.dateStr}>{day.day}</button> : <span className="day-number">{day.day}</span>}
                   {day.events.slice(0, 3).map((event, ei) => (
-                    <div key={ei} className="day-event" style={{ backgroundColor: getEventColor(event.type) }} onClick={(e) => { e.stopPropagation(); handleEventClick(event); }}>
+                    <button type="button" key={ei} className="day-event" onClick={() => handleEventClick(event)} title={event.title}>
                       {formatTime(event.startAt)} {event.title}
-                    </div>
+                    </button>
                   ))}
                   {day.events.length > 3 && (
-                    <div className="day-more">+{day.events.length - 3} več</div>
+                    <button className="day-more" onClick={() => { setCurrentDate(new Date(day.dateStr + "T12:00:00")); setView("day"); }}>+{day.events.length - 3} več</button>
                   )}
                 </div>
               ))}
@@ -231,7 +233,7 @@ export default function EventCalendar({ events, limit = 100 }) {
           {['month', 'week', 'day', 'list'].map(v => (
             <button
               key={v}
-              className={`view-btn ${view === v ? 'active' : ''}`}
+              className={`view-btn ${view === v ? 'active' : ''}`} aria-pressed={view === v}
               onClick={() => setView(v)}
             >
               {v === 'month' && 'Mesec'}
@@ -250,7 +252,7 @@ export default function EventCalendar({ events, limit = 100 }) {
           >
             <option value="all">Vse kategorije</option>
             <option value="Koncert">Koncerti</option>
-            <option value="Izložba">Izložbe</option>
+            <option value="Exhibition">Razstave</option>
             <option value="Festival">Festivali</option>
             <option value="Club">Klubski dogodki</option>
           </select>
@@ -290,18 +292,14 @@ function EventCard({ event, onClick }) {
   const locationIcon = LOCATION_ICONS[event.source] || '📍';
 
   return (
-    <article
-      className="event-card"
-      onClick={() => onClick(event)}
-      style={{ borderLeftColor: getEventColor(event.type) }}
-    >
+    <article className="event-card">
       <div className="event-card-header">
         <span className={`event-category ${categoryStyle}`}>{event.type}</span>
         <time className="event-date" dateTime={event.startAt}>
           {new Date(event.startAt).toLocaleDateString('sl-SI', { weekday: 'short', day: 'numeric', month: 'short' })}
         </time>
       </div>
-      <h3 className="event-title">{event.title}</h3>
+      <h3 className="event-title"><button onClick={() => onClick(event)}>{event.title}</button></h3>
       <div className="event-meta">
         <span className="event-time">{new Date(event.startAt).toLocaleTimeString('sl-SI', { hour: '2-digit', minute: '2-digit' })}</span>
         <span className="event-location">{locationIcon} {event.place || event.source}</span>
@@ -316,8 +314,8 @@ function EventDetailModal({ event, onClose }) {
 
   return (
     <div className="modal-backdrop" onClick={onClose}>
-      <div className="event-modal" onClick={e => e.stopPropagation()}>
-        <button className="modal-close" onClick={onClose}>
+      <div className="event-modal" role="dialog" aria-modal="true" aria-label={event.title} onClick={e => e.stopPropagation()}>
+        <button className="modal-close" onClick={onClose} aria-label="Zapri podrobnosti">
           <svg className="icon" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
 
