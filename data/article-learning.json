@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-04T10:59:26+01:00",
-  "loop_count": 10780,
+  "updated_at": "2026-12-04T11:01:29+01:00",
+  "loop_count": 10781,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-04T10:59:04+01:00",
+      "last_learning_run": "2026-12-04T11:01:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -128,11 +128,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 167563,
-          "last_seen": "2026-12-04T10:59:04+01:00",
-          "last_title": "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
-          "last_provider": "google-news-global",
-          "published": 664455,
+          "seen": 167568,
+          "last_seen": "2026-12-04T11:01:04+01:00",
+          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "last_provider": "google-news-si",
+          "published": 664520,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -191,6 +191,13 @@
           "last_title": "Municipal Court",
           "last_provider": "bing-web"
         },
+        "temu.com": {
+          "score": 2.285,
+          "seen": 2,
+          "last_seen": "2026-12-04T11:01:04+01:00",
+          "last_title": "Shop All Categories - Temu",
+          "last_provider": "bing-web"
+        },
         "usctrojans.com": {
           "score": 2.285,
           "seen": 2,
@@ -218,26 +225,23 @@
           "last_seen": "2026-11-28T20:43:27+01:00",
           "last_title": "Colmek Indo - Link Bokep HOT - NgenTub",
           "last_provider": "bing-web"
-        },
-        "seahawks.net": {
-          "score": 2.194,
-          "seen": 2,
-          "last_seen": "2026-11-28T23:26:55+01:00",
-          "last_title": "U of Washington Huskies Forum",
-          "last_provider": "bing-web"
         }
       },
-      "current_source_count": 6,
+      "current_source_count": 7,
       "example_titles": {
         "news.google.com": [
           "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
           "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
           "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV"
+        ],
+        "temu.com": [
+          "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More",
+          "Shop All Categories - Temu"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-04T10:59:13+01:00",
+      "last_learning_run": "2026-12-04T11:01:16+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +296,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 219503,
-          "last_seen": "2026-12-04T10:59:13+01:00",
-          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
+          "seen": 219519,
+          "last_seen": "2026-12-04T11:01:16+01:00",
+          "last_title": "Bavčar o izbrisanih: Obžalujem, čeprav je zakon omogočal vsem ureditev državljanstva - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 726824,
+          "published": 726894,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +451,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 14,
+      "current_source_count": 16,
       "example_titles": {
         "news.google.com": [
-          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
           "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
+          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
           "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-04T10:59:26+01:00",
+      "last_learning_run": "2026-12-04T11:01:29+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -581,11 +585,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 244927,
-          "last_seen": "2026-12-04T10:59:26+01:00",
+          "seen": 244936,
+          "last_seen": "2026-12-04T11:01:29+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 399821,
+          "published": 399846,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -649,12 +653,16 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 10,
+      "current_source_count": 11,
       "example_titles": {
         "news.google.com": [
-          "Astrologinja Ema Kurent za razvojni zakon, a obenem dvomi, da bo sprejet zaradi močnega propagandnega aparata levice | Portal OS na najdi.si",
-          "Na Nova24TV danes 12-urni televizijski maraton, med gosti tudi Janša - Moja Dolenjska",
-          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik"
+          "Rokometašice Slovenije danes začenjajo s prvo bitko na Evropskem prvenstvu - Dnevne Novice",
+          "Evropa pred novo energetsko krizo: Cene elektrike v Sloveniji danes tudi okoli 800 evrov, industrija že ustavlja proizvodnjo - Telegraf",
+          "Deset let po sprejetju Nove urbane agende: Kje je danes Slovenija? - Portal GOV.SI"
+        ],
+        "rolltide.com": [
+          "Football",
+          "Men's Basketball - Alabama Athletics"
         ]
       }
     }
