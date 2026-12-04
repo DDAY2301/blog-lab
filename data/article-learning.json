@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-04T11:01:29+01:00",
-  "loop_count": 10781,
+  "updated_at": "2026-12-04T11:02:16+01:00",
+  "loop_count": 10782,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-04T11:01:04+01:00",
+      "last_learning_run": "2026-12-04T11:01:55+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -128,11 +128,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 167568,
-          "last_seen": "2026-12-04T11:01:04+01:00",
-          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "seen": 167575,
+          "last_seen": "2026-12-04T11:01:55+01:00",
+          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 664520,
+          "published": 664585,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -230,18 +230,14 @@
       "current_source_count": 7,
       "example_titles": {
         "news.google.com": [
-          "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
-          "\"Danes je enostavno biti kritičen, ker se je moč skriti za anonimnost\" - rtvslo.si",
-          "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV"
-        ],
-        "temu.com": [
-          "Temu | Explore the Latest Clothing, Beauty, Home, Jewelry & More",
-          "Shop All Categories - Temu"
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
+          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
+          "Slovenija bo bron lovila proti Finski, Francija po štirih nizih v finale - Delo.si"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-04T11:01:16+01:00",
+      "last_learning_run": "2026-12-04T11:02:05+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -270,7 +266,7 @@
         "dictionary.com",
         "hellovein.com",
         "nflauction.nfl.com",
-        "stateslaws.com"
+        "nyckel.com"
       ],
       "source_health": {
         "pewresearch.org": {
@@ -296,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 219519,
-          "last_seen": "2026-12-04T11:01:16+01:00",
-          "last_title": "Bavčar o izbrisanih: Obžalujem, čeprav je zakon omogočal vsem ureditev državljanstva - RTV SLO",
+          "seen": 219536,
+          "last_seen": "2026-12-04T11:02:05+01:00",
+          "last_title": "Zakaj je aktivist Mukijeve nevladne organizacije Danes je nov dan prejel 8 tisoč evrov s strani RTV Slovenija?! - prava.si",
           "last_provider": "google-news-si",
-          "published": 726894,
+          "published": 726964,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -350,6 +346,13 @@
           "seen": 1,
           "last_seen": "2026-12-04T05:08:32+01:00",
           "last_title": "NFL Auction | The official auction site of the National Football League",
+          "last_provider": "bing-web"
+        },
+        "nyckel.com": {
+          "score": 1.47,
+          "seen": 1,
+          "last_seen": "2026-12-04T11:02:05+01:00",
+          "last_title": "Same Same But Different: Content Moderation at Facebook, Twitter, TikTok, and Reddit | Nyckel",
           "last_provider": "bing-web"
         },
         "stateslaws.com": {
@@ -442,26 +445,22 @@
           "last_seen": "2026-11-28T05:53:44+01:00",
           "last_title": "Animal Kingdom Rides and Attractions: The Complete 2026 Guide | Magic in the Planning",
           "last_provider": "bing-web"
-        },
-        "mulhearnfuneralhome.com": {
-          "score": 0.945,
-          "seen": 1,
-          "last_seen": "2026-11-29T09:55:17+01:00",
-          "last_title": "Kenneth Don Pilgreen Obituary Jan 3, 2026 - Mulhearn Funeral Home",
-          "last_provider": "bing-web"
         }
       },
-      "current_source_count": 16,
+      "current_source_count": 18,
       "example_titles": {
         "news.google.com": [
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
+          "Dr. Vesna V. Godina: Referendumi so v Sloveniji v resnici edini ostanki prave demokracije - Onaplus",
+          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik"
+        ],
+        "nyckel.com": [
+          "Same Same But Different: Content Moderation at Facebook, Twitter, TikTok, and Reddit | Nyckel"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-04T11:01:29+01:00",
+      "last_learning_run": "2026-12-04T11:02:16+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -585,11 +584,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 244936,
-          "last_seen": "2026-12-04T11:01:29+01:00",
+          "seen": 244947,
+          "last_seen": "2026-12-04T11:02:16+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 399846,
+          "published": 399871,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -656,13 +655,9 @@
       "current_source_count": 11,
       "example_titles": {
         "news.google.com": [
-          "Rokometašice Slovenije danes začenjajo s prvo bitko na Evropskem prvenstvu - Dnevne Novice",
-          "Evropa pred novo energetsko krizo: Cene elektrike v Sloveniji danes tudi okoli 800 evrov, industrija že ustavlja proizvodnjo - Telegraf",
-          "Deset let po sprejetju Nove urbane agende: Kje je danes Slovenija? - Portal GOV.SI"
-        ],
-        "rolltide.com": [
-          "Football",
-          "Men's Basketball - Alabama Athletics"
+          "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
+          "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
+          "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
         ]
       }
     }
