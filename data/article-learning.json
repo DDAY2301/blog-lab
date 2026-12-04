@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-04T10:30:50+01:00",
-  "loop_count": 10769,
+  "updated_at": "2026-12-04T10:40:15+01:00",
+  "loop_count": 10770,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-04T10:30:28+01:00",
+      "last_learning_run": "2026-12-04T10:39:38+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -128,11 +128,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 167488,
-          "last_seen": "2026-12-04T10:30:28+01:00",
+          "seen": 167495,
+          "last_seen": "2026-12-04T10:39:38+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 663740,
+          "published": 663805,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-04T10:30:39+01:00",
+      "last_learning_run": "2026-12-04T10:39:56+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 219324,
-          "last_seen": "2026-12-04T10:30:39+01:00",
-          "last_title": "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
-          "last_provider": "google-news-global",
-          "published": 726054,
+          "seen": 219338,
+          "last_seen": "2026-12-04T10:39:56+01:00",
+          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
+          "last_provider": "google-news-si",
+          "published": 726124,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 18,
+      "current_source_count": 14,
       "example_titles": {
         "news.google.com": [
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
-          "Dr. Vesna V. Godina: Referendumi so v Sloveniji v resnici edini ostanki prave demokracije - Onaplus",
-          "»Politike danes težko spraviš v satiro, ker so že sami burkeži«: TV Poper se vrača - Dnevnik"
+          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
+          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-04T10:30:50+01:00",
+      "last_learning_run": "2026-12-04T10:40:15+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -497,9 +497,9 @@
           "last_provider": "bing-web"
         },
         "britannica.com": {
-          "score": 75.075,
-          "seen": 305,
-          "last_seen": "2026-12-04T09:40:18+01:00",
+          "score": 75.32,
+          "seen": 306,
+          "last_seen": "2026-12-04T10:40:15+01:00",
           "last_title": "Slovenia | History, Geography, & People | Britannica",
           "last_provider": "bing-web"
         },
@@ -513,9 +513,9 @@
           "last_provider": "bing-web"
         },
         "the-slovenia.com": {
-          "score": 22.05,
-          "seen": 15,
-          "last_seen": "2026-12-04T09:40:18+01:00",
+          "score": 23.52,
+          "seen": 16,
+          "last_seen": "2026-12-04T10:40:15+01:00",
           "last_title": "TOP 100 Facts about Slovenia You Probably Didn’t Know - THE Slovenia",
           "last_provider": "bing-web"
         },
@@ -581,11 +581,11 @@
         },
         "news.google.com": {
           "score": 2.505,
-          "seen": 244761,
-          "last_seen": "2026-12-04T10:30:50+01:00",
+          "seen": 244773,
+          "last_seen": "2026-12-04T10:40:15+01:00",
           "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
           "last_provider": "google-news-global",
-          "published": 399546,
+          "published": 399571,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -649,21 +649,18 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 15,
+      "current_source_count": 14,
       "example_titles": {
+        "britannica.com": [
+          "Slovenia | History, Geography, & People | Britannica"
+        ],
+        "the-slovenia.com": [
+          "TOP 100 Facts about Slovenia You Probably Didn’t Know - THE Slovenia"
+        ],
         "news.google.com": [
           "Kako svet vidi Slovenijo danes in kako je postala tako vroča evropska destinacija - Dnevnik",
           "Najboljši evropski kolesarji in kolesarke tudi v Ljubljani - Mestna občina Ljubljana",
           "Jugoslavija je imela zmagovalni recept za smučanje, Slovenija ga danes nima - Dnevnik"
-        ],
-        "softwaretestinghelp.com": [
-          "How To Open JNLP File On Windows 10, 11, Mac 2026"
-        ],
-        "fileinfo.com": [
-          ".JNLP File Extension - How to open .jnlp files"
-        ],
-        "java.com": [
-          "What is Java Web Start and how is it launched?"
         ]
       }
     }
