@@ -48,7 +48,7 @@ export default function ArticleList({
   useEffect(() => {
     async function loadArticles() {
       try {
-        const response = await fetch('/src/data/articles.json');
+        const response = await fetch('/data/articles.json');
         if (!response.ok) throw new Error('Failed to load articles');
         const data = await response.json();
         setArticles(data);

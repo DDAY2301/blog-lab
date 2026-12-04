@@ -313,7 +313,7 @@ function ArticleDetail({ articleId, onClose }) {
   useEffect(() => {
     async function loadArticle() {
       try {
-        const response = await fetch('/src/data/articles.json');
+        const response = await fetch('/data/articles.json');
         if (!response.ok) throw new Error('Failed to load');
         const data = await response.json();
         const found = data.find(a => a.id === articleId);
