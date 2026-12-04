@@ -17,7 +17,18 @@ const LOCATION_ICONS = {
   'Ljubljanski grad': '🏰',
 };
 
-export default function EventCalendar({ events = [], limit = 20 }) {
+function getEventColor(type) {
+    const colors = {
+      'Koncert': '#8b5cf6',
+      'Izložba': '#3b82f6',
+      'Festival': '#ec4899',
+      'Club': '#6366f1',
+      'Ostalo': '#6b7280',
+    };
+    return colors[type] || colors['Ostalo'];
+  }
+
+export default function EventCalendar({ events, limit = 100 }) {
   const [view, setView] = useState('month'); // month, week, day, list
   const [currentDate, setCurrentDate] = useState(new Date());
   const [selectedEvent, setSelectedEvent] = useState(null);
@@ -27,22 +38,31 @@ export default function EventCalendar({ events = [], limit = 20 }) {
     dateFrom: null,
     dateTo: null,
   });
-  const [loading, setLoading] = useState(false);
+  const [loading, setLoading] = useState(!Array.isArray(events));
+  const [remoteEvents, setRemoteEvents] = useState([]);
+  const [loadError, setLoadError] = useState(false);
 
   // Load events from JSON
   useEffect(() => {
-    // Events are passed as prop or loaded from public/events-feed.json
-  }, []);
+    if (Array.isArray(events)) return;
+    let active = true;
+    fetch(`${import.meta.env.BASE_URL || "/"}events-feed.json`, { cache: "no-cache" })
+      .then(response => { if (!response.ok) throw new Error("Events unavailable"); return response.json(); })
+      .then(data => { if (!Array.isArray(data.items)) throw new Error("Invalid event feed"); if (active) setRemoteEvents(data.items); })
+      .catch(() => { if (active) setLoadError(true); })
+      .finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
+  }, [events]);
 
   const filteredEvents = useMemo(() => {
-    let result = events;
+    let result = [...(Array.isArray(events) ? events : remoteEvents)];
 
     const now = new Date();
     now.setHours(0, 0, 0, 0);
 
     // Filter past events unless viewing archive
     result = result.filter(e => {
-      const eventDate = new Date(e.startAt);
+      const eventDate = new Date(e.endAt || e.startAt);
       eventDate.setHours(0, 0, 0, 0);
       return eventDate >= now;
     });
@@ -68,7 +88,7 @@ export default function EventCalendar({ events = [], limit = 20 }) {
     result.sort((a, b) => new Date(a.startAt) - new Date(b.startAt));
 
     return result.slice(0, limit);
-  }, [events, filters, limit]);
+  }, [events, remoteEvents, filters, limit]);
 
   const getCategoryStyle = (type) => {
     return CATEGORY_COLORS[type] || CATEGORY_COLORS['Ostalo'];
@@ -132,8 +152,8 @@ export default function EventCalendar({ events = [], limit = 20 }) {
           day++;
         } else {
           const date = new Date(year, month, day);
-          const dateStr = date.toISOString().split('T')[0];
-          const dayEvents = filteredEvents.filter(e => e.startAt?.startsWith(dateStr));
+          const dateStr = [date.getFullYear(), String(date.getMonth() + 1).padStart(2, '0'), String(date.getDate()).padStart(2, '0')].join('-');
+          const dayEvents = filteredEvents.filter(e => String(e.startAt || '').slice(0, 10) <= dateStr && String(e.endAt || e.startAt || '').slice(0, 10) >= dateStr);
           week.push({ day, isCurrentMonth: true, events: dayEvents, dateStr });
           day++;
         }
@@ -181,15 +201,18 @@ export default function EventCalendar({ events = [], limit = 20 }) {
     );
   };
 
-  const getEventColor = (type) => {
-    const colors = {
-      'Koncert': '#8b5cf6',
-      'Izložba': '#3b82f6',
-      'Festival': '#ec4899',
-      'Club': '#6366f1',
-      'Ostalo': '#6b7280',
-    };
-    return colors[type] || colors['Ostalo'];
+  const renderPeriod = (days) => {
+    const start = new Date(currentDate);
+    start.setHours(0, 0, 0, 0);
+    if (days === 7) start.setDate(start.getDate() - (start.getDay() + 6) % 7);
+    const end = new Date(start);
+    end.setDate(end.getDate() + days);
+    const items = filteredEvents.filter(e => new Date(e.startAt) < end && new Date(e.endAt || e.startAt) >= start);
+    const shift = direction => setCurrentDate(d => { const next = new Date(d); next.setDate(next.getDate() + direction * days); return next; });
+    return <div className="calendar-period">
+      <div className="calendar-header"><button className="secondary small" onClick={() => shift(-1)} aria-label="Prejšnje obdobje">←</button><h3>{formatDate(start)}{days === 7 ? " – " + formatDate(new Date(end.getTime() - 1)) : ""}</h3><button className="secondary small" onClick={() => shift(1)} aria-label="Naslednje obdobje">→</button></div>
+      {items.length ? items.map(event => <EventCard key={event.id} event={event} onClick={handleEventClick} />) : <p className="bl-feed-status">Za to obdobje ni dogodkov v koledarju.</p>}
+    </div>;
   };
 
   // List view
@@ -247,10 +270,12 @@ export default function EventCalendar({ events = [], limit = 20 }) {
       </div>
 
       <div className="calendar-content">
+        {loading && <p role="status">Nalaganje dogodkov …</p>}
+        {loadError && <p role="status">Koledar trenutno ni dosegljiv.</p>}
         {view === 'month' && renderMonthView()}
         {view === 'list' && renderListView()}
-        {view === 'week' && <div className="calendar-placeholder">Teden pogled - v razvoju</div>}
-        {view === 'day' && <div className="calendar-placeholder">Dneven pogled - v razvoju</div>}
+        {view === 'week' && renderPeriod(7)}
+        {view === 'day' && renderPeriod(1)}
       </div>
 
       {selectedEvent && (
