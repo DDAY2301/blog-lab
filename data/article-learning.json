@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-05T09:38:56+01:00",
-  "loop_count": 11135,
+  "updated_at": "2026-12-05T09:40:02+01:00",
+  "loop_count": 11136,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-05T09:38:30+01:00",
+      "last_learning_run": "2026-12-05T09:39:35+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -139,7 +139,7 @@
           "last_seen": "2026-12-05T09:24:07+01:00",
           "last_title": "Premier Janša ob ogledu finala mladih košarkarjev udaril po RTV Slovenija: »Plačujemo vas več kot Inštitut Jožef Stefan!« - Slovenske novice",
           "last_provider": "google-news-si",
-          "published": 687354,
+          "published": 687418,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,15 +227,19 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 1,
+      "current_source_count": 3,
       "example_titles": {
-        "medhut.en.uptodown.com": [
-          "Medhut (Android)"
+        "timeanddate.com": [
+          "Current Local Time in Chicago, Illinois, USA",
+          "Time Zone & Clock Changes in Chicago, Illinois, USA"
+        ],
+        "24timezones.com": [
+          "Time in Chicago, United States"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-05T09:38:43+01:00",
+      "last_learning_run": "2026-12-05T09:39:49+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -263,8 +267,8 @@
         "irs.gov",
         "dictionary.com",
         "hellovein.com",
-        "nflauction.nfl.com",
-        "nyckel.com"
+        "m.kaskus.co.id",
+        "nflauction.nfl.com"
       ],
       "source_health": {
         "pewresearch.org": {
@@ -294,7 +298,7 @@
           "last_seen": "2026-12-05T09:24:18+01:00",
           "last_title": "Po Janši, ki noče feministične zunanje politike, se je s kritiko na njegov račun oglasila predsednica Pirc Musar - Info360",
           "last_provider": "google-news-si",
-          "published": 751674,
+          "published": 751744,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -337,6 +341,13 @@
           "seen": 1,
           "last_seen": "2026-09-25T11:39:54+02:00",
           "last_title": "Syringe Size Guide: Types and How to Select the Right One",
+          "last_provider": "bing-web"
+        },
+        "m.kaskus.co.id": {
+          "score": 1.47,
+          "seen": 1,
+          "last_seen": "2026-12-05T09:39:49+01:00",
+          "last_title": "TKW Indonesia di Taiwan Ini Dirudapaksa Majikan, Videonya Jadi Viral | KASKUS",
           "last_provider": "bing-web"
         },
         "nflauction.nfl.com": {
@@ -436,24 +447,17 @@
           "last_seen": "2026-10-04T12:08:39+02:00",
           "last_title": "How to Dispute with Experian — 2026 Guide | CreditKaren",
           "last_provider": "bing-web"
-        },
-        "dailythemedcrosswordanswers.com": {
-          "score": 0.945,
-          "seen": 1,
-          "last_seen": "2026-12-05T09:38:43+01:00",
-          "last_title": "Daily Themed Crossword November 25 2026 Answers",
-          "last_provider": "bing-web"
         }
       },
       "current_source_count": 1,
       "example_titles": {
-        "dailythemedcrosswordanswers.com": [
-          "Daily Themed Crossword November 25 2026 Answers"
+        "m.kaskus.co.id": [
+          "TKW Indonesia di Taiwan Ini Dirudapaksa Majikan, Videonya Jadi Viral | KASKUS"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-05T09:38:56+01:00",
+      "last_learning_run": "2026-12-05T09:40:02+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -581,7 +585,7 @@
           "last_seen": "2026-12-05T09:24:30+01:00",
           "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 408696,
+          "published": 408721,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -645,21 +649,19 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 0,
-      "example_titles": {}
+      "current_source_count": 2,
+      "example_titles": {
+        "wordhippo.com": [
+          "What is the opposite of happy?"
+        ],
+        "thesaurus.com": [
+          "HAPPY Synonyms & Antonyms - 209 words | Thesaurus.com"
+        ]
+      }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261204-235331.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
-    },
     {
       "file": "fallback-failed-20261205-073947.json",
       "category": "kolesarstvo",
@@ -742,6 +744,15 @@
       "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
     },
     {
+      "file": "fallback-failed-20261205-093827.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
+    },
+    {
       "file": "agent-state",
       "category": "kolesarstvo",
       "errors": [
@@ -758,8 +769,8 @@
     }
   ],
   "failure_summary": {
+    "manjka_fotografija": 20,
     "prekratek": 20,
-    "manjka_fotografija": 19,
     "manjka_fotografija,prekratek": 1,
     "manjka_fotografija,ponavljanje": 1
   }
