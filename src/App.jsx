@@ -5,7 +5,6 @@ import LivePulse from "./LivePulse";
 import ArticleList from "./components/ArticleList";
 import { loadArticles } from "./article-data";
 import EventCalendar from "./components/EventCalendar";
-import LanguageTools from "./LanguageTools.jsx";
 import PrivateTerminalAccess from "./PrivateTerminalAccess.jsx";
 import "./styles.css";
 import "./production.css";
@@ -32,21 +31,21 @@ function Hero() {
       <div className="container">
         <div className="eyebrow">
           <span></span>
-          DIGITALNI MEDIJSKI PORTAL
+          ZGODBE, DOGODKI IN VSE VMES
         </div>
         <h1 id="hero-title">
-          BlogLab.eu — <em>svet v slovenskih zgodbah</em>
+          Tvoj dan. <em>Tvoje zgodbe.</em>
         </h1>
         <p>
-          Aktualno dogajanje, kultura, šport in nočno življenje. Zgodbe iz Slovenije in sveta na enem mestu.
+          Od svežih novic do koncertov in izletov. Manj šuma, več zanimivih zgodb — na enem mestu.
         </p>
         <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "8px" }}>
           <a href="/?view=aktualno" className="primary">
-            Najnovejše
+            Preberi najnovejše
             <svg className="icon" viewBox="0 0 24 24"><path d="M12 5v14M19 12H5"/></svg>
           </a>
           <a href="/?view=dogodki" className="secondary">
-            Koledar dogodkov
+            Kaj se dogaja?
             <svg className="icon" viewBox="0 0 24 24"><path d="M8 7v10M12 7v10M16 7v10"/></svg>
           </a>
         </div>
@@ -144,9 +143,8 @@ function App() {
     <div className="app bl-media">
       <header className="site-header" role="banner">
         <div className="container" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: "100%" }}>
-          <button className="brand" onClick={handleViewHome} aria-label="BlogLab.eu - domov">
-            <span className="brand-mark">B</span>
-            BlogLab.eu
+          <button className="brand" onClick={handleViewHome} aria-label="Blog Lab — domov">
+            <span className="brand-word">blog <span>lab</span></span>
           </button>
           <nav className="desktop-nav" style={{ display: "flex", gap: "4px" }}>
             {CATEGORIES.map((cat) => (
@@ -154,20 +152,6 @@ function App() {
                 key={cat.slug}
                 className={`nav-btn ${activeCategory === cat.slug ? "active" : ""}`}
                 onClick={() => handleCategoryChange(cat.slug)}
-                style={{
-                  border: "none",
-                  background: activeCategory === cat.slug ? "rgba(23,107,69,.1)" : "transparent",
-                  padding: "10px 16px",
-                  borderRadius: "10px",
-                  color: activeCategory === cat.slug ? "#176b45" : "#66716a",
-                  fontWeight: 600,
-                  cursor: "pointer",
-                  display: "flex",
-                  alignItems: "center",
-                  gap: "6px",
-                  fontSize: "14px",
-                  transition: "all .15s ease",
-                }}
               >
                 {cat.label}
               </button>
@@ -181,35 +165,32 @@ function App() {
         {view === "home" && (
           <>
             <Hero />
-            <Section title="Glavna tema" action="/?view=aktualno" actionLabel="Vsi članki">
-              <ArticleList featured={true} limit={7} />
-            </Section>
-
-            <Section title="Aktualno" action="/?view=aktualno" actionLabel="Več novic">
-              <ArticleList category="aktualno" limit={6} />
-            </Section>
-
-            <Section title="Kultura" action="/?view=kultura" actionLabel="Več kulture">
-              <ArticleList category="kultura" limit={4} />
-            </Section>
-
-            <Section title="Zabava" action="/?view=zabava" actionLabel="Več zabave">
-              <ArticleList category="zabava" limit={4} />
-            </Section>
-
-            <Section title="Šport" action="/?view=sport" actionLabel="Več športa">
-              <ArticleList category="sport" limit={4} />
-            </Section>
-
-            <Section title="Weekend priporočila" action="/?view=weekend" actionLabel="Vsa priporočila">
-              <ArticleList category="weekend" limit={4} />
+            <Section title="V ospredju" action="/?view=aktualno" actionLabel="Vse zgodbe">
+              <ArticleList featured={true} limit={5} />
             </Section>
 
             <LivePulse />
 
-            <Section title="Uredniška izbira" action="/?view=aktualno" actionLabel="Več">
-              <ArticleList limit={6} />
+            <Section title="Aktualno" action="/?view=aktualno" actionLabel="Več novic">
+              <ArticleList category="aktualno" limit={3} />
             </Section>
+
+            <Section title="Kultura" action="/?view=kultura" actionLabel="Več kulture">
+              <ArticleList category="kultura" limit={3} />
+            </Section>
+
+            <Section title="Zabava" action="/?view=zabava" actionLabel="Več zabave">
+              <ArticleList category="zabava" limit={3} />
+            </Section>
+
+            <Section title="Šport" action="/?view=sport" actionLabel="Več športa">
+              <ArticleList category="sport" limit={3} />
+            </Section>
+
+            <Section title="Weekend priporočila" action="/?view=weekend" actionLabel="Vsa priporočila">
+              <ArticleList category="weekend" limit={3} />
+            </Section>
+
           </>
         )}
 
@@ -265,7 +246,7 @@ function App() {
         color: "var(--muted)",
         fontSize: "13px",
       }}>
-        <span style={{ color: "var(--ink)", font: "700 20px Georgia, serif" }}>BlogLab.eu</span>
+        <span className="bl-footer-brand">blog lab</span>
         <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
           <a href="/zasebnost" style={{ color: "inherit", textDecoration: "none" }}>Zasebnost</a>
           <a href="/pravila" style={{ color: "inherit", textDecoration: "none" }}>Uredniška pravila</a>
@@ -275,7 +256,6 @@ function App() {
         <span>© 2026 BlogLab.eu — Vse pravice pridržane</span>
       </footer>
 
-      <LanguageTools />
       <PrivateTerminalAccess />
     </div>
   );

@@ -25,15 +25,21 @@ export default function ArticleList({ limit = 20, category = null, featured = fa
 
   const filtered = useMemo(() => {
     const excluded = new Set(excludeIds);
-    return articles.filter(a => !excluded.has(a.id) && (!category || categorySlug(a.category) === categorySlug(category))).slice(0, limit);
+    return articles.filter(a => !excluded.has(a.id) && !/^(?:contact old|test|untitled)$/i.test(String(a.title || "").trim()) && (!category || categorySlug(a.category) === categorySlug(category))).slice(0, limit);
   }, [articles, category, limit, excludeIds]);
+  // Featured stories must have traceable photography and avoid documented mismatches.
+  const unsuitableFeature = new Set(["iska-river-okljuk-trail-day-trip-ljubljana", "robba-fountain-ljubljana-original-replica-history"]);
+  const lead = featured
+    ? filtered.find(a => a.heroImage?.url && a.heroImage?.caption && a.heroImage?.sourceUrl && !unsuitableFeature.has(a.id) && !/naj gorska tekača sezone/i.test(a.title)) || filtered[0]
+    : null;
+  const rest = lead ? filtered.filter(a => a.id !== lead.id) : filtered;
   if (loading) return <p className="bl-feed-status" role="status">Pripravljamo pregled člankov …</p>;
   if (error) return <div className="bl-feed-status" role="status"><p>Članki trenutno niso dosegljivi.</p><button className="secondary small" onClick={() => setAttempt(n => n + 1)}>Poskusi znova</button></div>;
   if (!filtered.length) return <p className="bl-feed-status">V tej rubriki trenutno ni objavljenih člankov.</p>;
   return <div className="bl-article-list">
-    {featured && <ArticleCard article={filtered[0]} featured />}
+    {featured && lead && <ArticleCard article={lead} featured />}
     <div className="bl-article-grid">
-      {(featured ? filtered.slice(1) : filtered).map(article => <ArticleCard key={article.id} article={article} />)}
+      {rest.map(article => <ArticleCard key={article.id} article={article} />)}
     </div>
   </div>;
 }
