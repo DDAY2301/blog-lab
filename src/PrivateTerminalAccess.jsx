@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useState } from "react";
-import { createPortal } from "react-dom";
 
 const CONFIG_URL = `${import.meta.env.BASE_URL}terminal-config.json`;
 
@@ -15,24 +14,8 @@ function cleanUrl(value) {
 }
 
 export default function PrivateTerminalAccess() {
-  const [host, setHost] = useState(null);
   const [terminalUrl, setTerminalUrl] = useState(() => cleanUrl(import.meta.env.VITE_PRIVATE_TERMINAL_URL));
   const [configLoaded, setConfigLoaded] = useState(Boolean(terminalUrl));
-
-  useEffect(() => {
-    const attach = () => {
-      const header = document.querySelector(".site-header");
-      if (header) setHost(header);
-      return Boolean(header);
-    };
-
-    if (attach()) return undefined;
-    const observer = new MutationObserver(() => {
-      if (attach()) observer.disconnect();
-    });
-    observer.observe(document.documentElement, { childList: true, subtree: true });
-    return () => observer.disconnect();
-  }, []);
 
   useEffect(() => {
     if (terminalUrl) return undefined;
@@ -54,9 +37,7 @@ export default function PrivateTerminalAccess() {
 
   const fallbackUrl = useMemo(() => `${import.meta.env.BASE_URL}terminal-access.html`, []);
 
-  if (!host) return null;
-
-  return createPortal(
+  return (
     <a
       className={`terminal-login-button${terminalUrl ? " is-ready" : " is-setup"}`}
       href={terminalUrl || fallbackUrl}
@@ -74,7 +55,6 @@ export default function PrivateTerminalAccess() {
         <path d="M4.5 21a7.5 7.5 0 0 1 15 0" />
       </svg>
       <span>Prijava</span>
-    </a>,
-    host
+    </a>
   );
 }
