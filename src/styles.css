@@ -1118,7 +1118,8 @@ footer { background: rgba(242,248,253,.84); }
 
 
 /* === BLOGLAB SLOVENIA TOURISM DIRECTION · 2026-10-07 === */
-body{background:#0b1710}
+/* Overridden by design-tokens.css — light editorial background */
+body{background:var(--color-background)}
 .tourism-site{position:relative;min-height:100vh;overflow-x:clip}
 .travel-motion-bg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:#102119}
 .travel-motion-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,16,10,.42),rgba(6,19,12,.68)),radial-gradient(circle at 18% 12%,rgba(221,239,216,.12),transparent 32%)}
