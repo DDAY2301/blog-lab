@@ -41,11 +41,11 @@ function Hero() {
           Aktualno dogajanje, kultura, šport in nočno življenje. Zgodbe iz Slovenije in sveta na enem mestu.
         </p>
         <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "8px" }}>
-          <a href="/?view=aktualno" className="primary">
+          <a href="?view=aktualno" className="primary">
             Najnovejše
             <svg className="icon" viewBox="0 0 24 24"><path d="M12 5v14M19 12H5"/></svg>
           </a>
-          <a href="/?view=dogodki" className="secondary">
+          <a href="?view=dogodki" className="secondary">
             Koledar dogodkov
             <svg className="icon" viewBox="0 0 24 24"><path d="M8 7v10M12 7v10M16 7v10"/></svg>
           </a>
@@ -180,7 +180,10 @@ function App() {
       <main id="main-content" role="main">
         {view === "home" && (
           <>
-            <Hero />
+            <div className="bl-front-page">
+              <Hero />
+              <LivePulse />
+            </div>
             <Section title="Glavna tema" action="/?view=aktualno" actionLabel="Vsi članki">
               <ArticleList featured={true} limit={7} />
             </Section>
@@ -204,8 +207,6 @@ function App() {
             <Section title="Weekend priporočila" action="/?view=weekend" actionLabel="Vsa priporočila">
               <ArticleList category="weekend" limit={4} />
             </Section>
-
-            <LivePulse />
 
             <Section title="Uredniška izbira" action="/?view=aktualno" actionLabel="Več">
               <ArticleList limit={6} />

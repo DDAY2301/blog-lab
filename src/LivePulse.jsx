@@ -28,7 +28,7 @@ export default function LivePulse() {
   return (
     <section className="bl-events-preview" id="events-today" aria-labelledby="bl-events-heading">
       <div className="bl-events-top">
-        <div><p className="bl-events-kicker">KULTURA / GLASBA / NOČNO ŽIVLJENJE</p><h2 id="bl-events-heading">Kam ta teden?</h2></div>
+        <div><p className="bl-events-kicker">KOLEDAR DOGODKOV</p><h2 id="bl-events-heading">Prihajajoči dogodki</h2></div>
         <a className="bl-calendar-link" href={calendarUrl}>Odpri koledar <span aria-hidden="true">→</span></a>
       </div>
       <div className="bl-week-strip" aria-label="Naslednjih sedem dni">
@@ -39,7 +39,7 @@ export default function LivePulse() {
         })}
       </div>
       <div className="bl-event-preview-grid">
-        {selected.map(e => <article key={e.id || e.url} className="bl-event-preview-card"><div className="bl-event-date">{Date.parse(e.startAt) < Date.now() ? "V teku · do " + dateLabel(e.endAt || e.startAt) : dateLabel(e.startAt) + " · " + timeLabel(e.startAt)}</div><h3><a href={safeLink(e.url)} target="_blank" rel="noopener noreferrer">{e.title}</a></h3><p>{e.place || e.source || "Slovenija"}</p><a className="bl-event-source" href={safeLink(e.url)} target="_blank" rel="noopener noreferrer">Organizator ↗</a></article>)}
+        {selected.map(e => <article key={e.id || e.url} className="bl-event-preview-card"><div className="bl-event-date">{Date.parse(e.startAt) < Date.now() ? "V teku · do " + dateLabel(e.endAt || e.startAt) : dateLabel(e.startAt) + " · " + timeLabel(e.startAt)}</div><h3><a href={safeLink(e.url)} target="_blank" rel="noopener noreferrer">{e.title}</a></h3><p>{e.place || e.source || "Slovenija"}</p></article>)}
         {!selected.length && <p role="status">{feed.status === "loading" ? "Nalaganje dogodkov …" : feed.status === "unavailable" ? "Dogodki trenutno niso dosegljivi." : "Trenutno ni prihajajočih dogodkov v zbirki."}</p>}
       </div>
       {feed.status === "partial" && <p className="bl-events-note">Koledar je delno osvežen. Pred obiskom preverite program pri organizatorju.</p>}
