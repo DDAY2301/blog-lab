@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 const dateLabel = value => new Intl.DateTimeFormat("sl-SI", { day:"numeric", month:"short", timeZone:"Europe/Ljubljana" }).format(new Date(value));
 const timeLabel = value => new Intl.DateTimeFormat("sl-SI", { hour:"2-digit", minute:"2-digit", timeZone:"Europe/Ljubljana" }).format(new Date(value));
 const dayKey = value => new Intl.DateTimeFormat("en-CA", { year:"numeric", month:"2-digit", day:"2-digit", timeZone:"Europe/Ljubljana" }).format(new Date(value));
+const isLongRunning = e => Number.isFinite(Date.parse(e?.startAt || "")) && Number.isFinite(Date.parse(e?.endAt || "")) && Date.parse(e.endAt) - Date.parse(e.startAt) > 48 * 60 * 60 * 1000;
 const safeLink = value => { try { const u = new URL(value); return u.protocol === "https:" || u.protocol === "http:" ? u.href : null; } catch { return null; } };
 
 export default function LivePulse() {
@@ -21,8 +22,8 @@ export default function LivePulse() {
       .filter(e => e?.title && safeLink(e.url) && e.status !== "cancelled" && e.status !== "canceled" && Number.isFinite(Date.parse(e.startAt)) && Date.parse(e.endAt || e.startAt) >= now)
       .sort((a,b) => Math.max(now, Date.parse(a.startAt)) - Math.max(now, Date.parse(b.startAt)));
   }, [feed.items]);
-  const upcoming = items.filter(e => Date.parse(e.startAt) >= Date.now());
-  const selected = [...upcoming, ...items.filter(e => Date.parse(e.startAt) < Date.now())].slice(0,3);
+  const upcoming = items.filter(e => !isLongRunning(e) && Date.parse(e.startAt) >= Date.now());
+  const selected = [...upcoming, ...items.filter(e => isLongRunning(e) && Date.parse(e.endAt) >= Date.now())].slice(0,3);
   const calendarUrl = `${import.meta.env.BASE_URL || "/"}?view=dogodki`;
   const days = Array.from({length:7}, (_,i) => { const d = new Date(); d.setDate(d.getDate()+i); return d; });
   return (

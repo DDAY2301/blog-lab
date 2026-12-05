@@ -277,3 +277,14 @@ body { background:#fffaf6; }
 @media (prefers-reduced-motion:reduce) {
   .bl-media .bl-story,.bl-media .bl-story-media img,.bl-media .primary { transition:none!important; transform:none!important; }
 }
+/* Long exhibitions are grouped once, leaving the dated calendar readable. */
+.bl-media .bl-ongoing-programmes { padding:18px 20px; margin:4px 0 22px; border:1px solid #e6dcef; border-radius:17px; background:linear-gradient(115deg,#f3efff,#fff4f8); }
+.bl-media .bl-ongoing-head { display:flex; flex-wrap:wrap; align-items:baseline; gap:9px 18px; margin:0 0 12px; }
+.bl-media .bl-ongoing-head strong { color:#272c5c; font:850 16px/1.2 system-ui,sans-serif; }
+.bl-media .bl-ongoing-head span { color:#75718a; font-size:12px; }
+.bl-media .bl-ongoing-list { display:flex; flex-wrap:wrap; gap:9px; }
+.bl-media .bl-ongoing-item { display:flex; flex-direction:column; align-items:flex-start; gap:5px; background:#fff; color:#202945; border:1px solid #e2dbe9; border-radius:12px; cursor:pointer; padding:11px 14px; min-width:155px; text-align:left; font:750 13px/1.25 system-ui,sans-serif; }
+.bl-media .bl-ongoing-item:hover { border-color:#d94886; background:#fff9fc; }
+.bl-media .bl-ongoing-item small { color:#766c87; font:500 11px/1.25 system-ui,sans-serif; }
+.bl-media .calendar-day .day-event { border-radius:5px; background:#fff0f6; padding:6px; font-size:11px!important; }
+@media(max-width:680px) { .bl-media .bl-ongoing-programmes { padding:14px; margin-bottom:16px; } .bl-media .bl-ongoing-list { display:grid; grid-template-columns:1fr; gap:8px; } .bl-media .bl-ongoing-item { min-width:0; width:100%; } }

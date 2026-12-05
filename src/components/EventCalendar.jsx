@@ -1,4 +1,8 @@
 import { useState, useEffect, useMemo } from "react";
+const isLongRunning = e => Number.isFinite(Date.parse(e?.startAt || "")) &&
+  Number.isFinite(Date.parse(e?.endAt || "")) &&
+  Date.parse(e.endAt) - Date.parse(e.startAt) > 48 * 60 * 60 * 1000;
+const startDay = e => String(e?.startAt || "").slice(0, 10);
 
 const CATEGORY_COLORS = {
   'Koncert': 'bg-purple-100 text-purple-800 border-purple-300',
@@ -141,6 +145,9 @@ export default function EventCalendar({ events, limit = 100 }) {
     const prevMonth = new Date(year, month, 0);
     const prevDays = prevMonth.getDate();
 
+    const monthStart = new Date(year, month, 1).getTime();
+    const monthEnd = new Date(year, month + 1, 1).getTime();
+    const ongoingProgrammes = filteredEvents.filter(e => isLongRunning(e) && Date.parse(e.startAt) < monthEnd && Date.parse(e.endAt) >= monthStart);
     const weeks = [];
     let day = 1;
 
@@ -155,7 +162,7 @@ export default function EventCalendar({ events, limit = 100 }) {
         } else {
           const date = new Date(year, month, day);
           const dateStr = [date.getFullYear(), String(date.getMonth() + 1).padStart(2, '0'), String(date.getDate()).padStart(2, '0')].join('-');
-          const dayEvents = filteredEvents.filter(e => String(e.startAt || '').slice(0, 10) <= dateStr && String(e.endAt || e.startAt || '').slice(0, 10) >= dateStr);
+          const dayEvents = filteredEvents.filter(e => startDay(e) === dateStr);
           week.push({ day, isCurrentMonth: true, events: dayEvents, dateStr });
           day++;
         }
@@ -175,6 +182,16 @@ export default function EventCalendar({ events, limit = 100 }) {
             <svg className="icon" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
           </button>
         </div>
+        {ongoingProgrammes.length > 0 && (
+          <section className="bl-ongoing-programmes" aria-label="Razstave in daljši programi">
+            <div className="bl-ongoing-head"><strong>Razstave in daljši programi</strong><span>Prikazani enkrat, ne vsak dan posebej</span></div>
+            <div className="bl-ongoing-list">
+              {ongoingProgrammes.map(e => <button key={e.id || e.title} type="button" className="bl-ongoing-item" onClick={() => handleEventClick(e)}>
+                <span>{e.title}</span><small>Do {formatDate(e.endAt, {year:"numeric"})}</small>
+              </button>)}
+            </div>
+          </section>
+        )}
         <div className="calendar-weekdays">
           {['Pon', 'Tor', 'Sre', 'Čet', 'Pet', 'Sob', 'Ned'].map(d => (
             <div key={d} className="weekday">{d}</div>
@@ -186,13 +203,13 @@ export default function EventCalendar({ events, limit = 100 }) {
               {week.map((day, di) => (
                 <div key={di} className={`calendar-day ${!day.isCurrentMonth ? 'other-month' : ''} ${day.events.length > 0 ? 'has-events' : ''} ${day.day === new Date().getDate() && month === new Date().getMonth() && year === new Date().getFullYear() ? 'today' : ''}`}>
                   {day.isCurrentMonth ? <button className="day-number" onClick={() => { setCurrentDate(new Date(day.dateStr + "T12:00:00")); setView("day"); }} aria-label={"Prikaži dogodke za " + day.dateStr}>{day.day}</button> : <span className="day-number">{day.day}</span>}
-                  {day.events.slice(0, 3).map((event, ei) => (
+                  {day.events.slice(0, 2).map((event, ei) => (
                     <button type="button" key={ei} className="day-event" onClick={() => handleEventClick(event)} title={event.title}>
                       {formatTime(event.startAt)} {event.title}
                     </button>
                   ))}
-                  {day.events.length > 3 && (
-                    <button className="day-more" onClick={() => { setCurrentDate(new Date(day.dateStr + "T12:00:00")); setView("day"); }}>+{day.events.length - 3} več</button>
+                  {day.events.length > 2 && (
+                    <button className="day-more" onClick={() => { setCurrentDate(new Date(day.dateStr + "T12:00:00")); setView("day"); }}>+{day.events.length - 2} več</button>
                   )}
                 </div>
               ))}
@@ -209,7 +226,8 @@ export default function EventCalendar({ events, limit = 100 }) {
     if (days === 7) start.setDate(start.getDate() - (start.getDay() + 6) % 7);
     const end = new Date(start);
     end.setDate(end.getDate() + days);
-    const items = filteredEvents.filter(e => new Date(e.startAt) < end && new Date(e.endAt || e.startAt) >= start);
+    const items = filteredEvents.filter(e => new Date(e.startAt) < end && new Date(e.endAt || e.startAt) >= start)
+      .sort((a,b) => Number(isLongRunning(a)) - Number(isLongRunning(b)) || Date.parse(a.startAt) - Date.parse(b.startAt));
     const shift = direction => setCurrentDate(d => { const next = new Date(d); next.setDate(next.getDate() + direction * days); return next; });
     return <div className="calendar-period">
       <div className="calendar-header"><button className="secondary small" onClick={() => shift(-1)} aria-label="Prejšnje obdobje">←</button><h3>{formatDate(start)}{days === 7 ? " – " + formatDate(new Date(end.getTime() - 1)) : ""}</h3><button className="secondary small" onClick={() => shift(1)} aria-label="Naslednje obdobje">→</button></div>
@@ -220,7 +238,7 @@ export default function EventCalendar({ events, limit = 100 }) {
   // List view
   const renderListView = () => (
     <div className="event-list">
-      {filteredEvents.map((event, index) => (
+      {[...filteredEvents].sort((a,b) => Number(isLongRunning(a)) - Number(isLongRunning(b)) || Date.parse(a.startAt) - Date.parse(b.startAt)).map((event, index) => (
         <EventCard key={event.id || index} event={event} onClick={handleEventClick} />
       ))}
     </div>
@@ -301,7 +319,7 @@ function EventCard({ event, onClick }) {
       </div>
       <h3 className="event-title"><button onClick={() => onClick(event)}>{event.title}</button></h3>
       <div className="event-meta">
-        <span className="event-time">{new Date(event.startAt).toLocaleTimeString('sl-SI', { hour: '2-digit', minute: '2-digit' })}</span>
+        <span className="event-time">{isLongRunning(event) ? "Razstava v teku" : new Date(event.startAt).toLocaleTimeString('sl-SI', { hour: '2-digit', minute: '2-digit' })}</span>
         <span className="event-location">{locationIcon} {event.place || event.source}</span>
       </div>
       {event.price && <div className="event-price">Cena: {event.price}</div>}
