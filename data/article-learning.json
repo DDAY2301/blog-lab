@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-05T12:19:32+01:00",
-  "loop_count": 11206,
+  "updated_at": "2026-12-05T12:20:24+01:00",
+  "loop_count": 11207,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-05T12:19:01+01:00",
+      "last_learning_run": "2026-12-05T12:20:03+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 170846,
-          "last_seen": "2026-12-05T12:19:01+01:00",
+          "seen": 170855,
+          "last_seen": "2026-12-05T12:20:03+01:00",
           "last_title": "Premier Janša ob ogledu finala mladih košarkarjev udaril po RTV Slovenija: »Plačujemo vas več kot Inštitut Jožef Stefan!« - Slovenske novice",
           "last_provider": "google-news-si",
-          "published": 691898,
+          "published": 691962,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-05T12:19:19+01:00",
+      "last_learning_run": "2026-12-05T12:20:13+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 226159,
-          "last_seen": "2026-12-05T12:19:19+01:00",
-          "last_title": "Brskali tudi po računih žene pomembnega politika: \"To je svinjarija prve vrste\" - N1 Slovenija",
-          "last_provider": "google-news-global",
-          "published": 756644,
+          "seen": 226173,
+          "last_seen": "2026-12-05T12:20:13+01:00",
+          "last_title": "Bavčar o izbrisanih: Obžalujem, čeprav je zakon omogočal vsem ureditev državljanstva - RTV SLO",
+          "last_provider": "google-news-si",
+          "published": 756714,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,16 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 2,
+      "current_source_count": 14,
       "example_titles": {
         "news.google.com": [
-          "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si",
-          "Brskali tudi po računih žene pomembnega politika: \"To je svinjarija prve vrste\" - N1 Slovenija"
+          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
+          "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-05T12:19:32+01:00",
+      "last_learning_run": "2026-12-05T12:20:24+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -580,11 +581,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 252042,
-          "last_seen": "2026-12-05T12:19:32+01:00",
+          "seen": 252060,
+          "last_seen": "2026-12-05T12:20:24+01:00",
           "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 410471,
+          "published": 410496,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -660,15 +661,6 @@
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261205-115527.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
-    },
     {
       "file": "fallback-failed-20261205-115731.json",
       "category": "kolesarstvo",
@@ -751,10 +743,19 @@
       "title": "Zaradi kolesarske dirke v soboto obsežne zapore cest na Gorenjskem in na Vršiču - Delo.si"
     },
     {
+      "file": "fallback-failed-20261205-121900.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
+    },
+    {
       "file": "agent-state",
       "category": "kolesarstvo",
       "errors": [
-        "prekratek,manjka_fotografija"
+        "manjka_fotografija,prekratek"
       ]
     },
     {
@@ -769,7 +770,7 @@
   "failure_summary": {
     "manjka_fotografija": 20,
     "prekratek": 20,
-    "prekratek,manjka_fotografija": 1,
+    "manjka_fotografija,prekratek": 1,
     "manjka_fotografija,ponavljanje": 1
   }
 }
