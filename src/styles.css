@@ -1119,3 +1119,8 @@ footer { background: rgba(242,248,253,.84); }
 
 /* BLOGLAB — Premium Editorial Design (UI/UX Pro Max)
    All dark theme overrides removed. Light editorial background per design tokens. */
+.tourism-site, .tourism-site .site-header, .tourism-site .hero, .tourism-site .home-content, .tourism-site .feed, .tourism-site .post-card, .tourism-site .live-pulse, .tourism-site .events-pulse, .tourism-site .live-pulse-head, .tourism-site .live-pulse-item, .tourism-site .live-pulse-ad, .tourism-site > footer {
+  background: var(--color-background) !important;
+  color: var(--color-foreground) !important;
+  border-color: var(--color-border) !important;
+}
