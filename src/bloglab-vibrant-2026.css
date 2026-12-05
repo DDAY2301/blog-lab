@@ -288,3 +288,9 @@ body { background:#fffaf6; }
 .bl-media .bl-ongoing-item small { color:#766c87; font:500 11px/1.25 system-ui,sans-serif; }
 .bl-media .calendar-day .day-event { border-radius:5px; background:#fff0f6; padding:6px; font-size:11px!important; }
 @media(max-width:680px) { .bl-media .bl-ongoing-programmes { padding:14px; margin-bottom:16px; } .bl-media .bl-ongoing-list { display:grid; grid-template-columns:1fr; gap:8px; } .bl-media .bl-ongoing-item { min-width:0; width:100%; } }
+
+/* Editorial text-first cards: no fake photos when metadata/subject is unverified. */
+.bl-media .bl-story-text { background:linear-gradient(145deg,#fff,#fbf8ff); }
+.bl-media .bl-story-text .bl-story-copy { border-top:4px solid #efdff9; }
+.bl-media .bl-story-text:nth-child(3n+2) .bl-story-copy { border-top-color:#fbdde8; }
+.bl-media .bl-story-text:nth-child(3n+3) .bl-story-copy { border-top-color:#e3e5ff; }

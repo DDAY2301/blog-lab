@@ -12,7 +12,7 @@ const safeUrl = value => {
 
 export default function ArticleCard({ article, featured = false }) {
   const [failed, setFailed] = useState(false);
-  const image = article.heroImage;
+  const image = article.displayHeroImage;
   const imageUrl = safeUrl(image?.url);
   const credit = stripTags(image?.caption);
   const source = safeUrl(image?.sourceUrl);
