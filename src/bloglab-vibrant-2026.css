@@ -29,9 +29,43 @@ body { background:#fffaf6; }
   backdrop-filter:blur(16px);
 }
 .bl-media .site-header > .container { min-height:72px; width:min(1220px,calc(100% - 24px)); }
-.bl-media .brand { font:900 clamp(24px,2.4vw,32px)/1 ui-sans-serif,system-ui,sans-serif; letter-spacing:-.075em; color:var(--bl-ink); white-space:nowrap; padding:0; }
-.bl-media .brand-word { white-space:nowrap; }
-.bl-media .brand-word span { color:var(--bl-accent); }
+/* Explicitly override the legacy .bl-media .site-header .brand { color:#fff }
+   rule. This is a text wordmark, not a decorative image. */
+.bl-media .site-header .brand {
+  display:inline-flex;
+  align-items:center;
+  flex:0 0 auto;
+  border:0;
+  background:transparent;
+  padding:7px 0;
+  color:#1a2640;
+  font:900 clamp(26px,2.7vw,34px)/1 ui-sans-serif,system-ui,sans-serif;
+  letter-spacing:-.08em;
+  white-space:nowrap;
+  cursor:pointer;
+}
+.bl-media .site-header .brand-word {
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  color:#1a2640;
+  white-space:nowrap;
+  line-height:1;
+}
+.bl-media .site-header .brand-word > span {
+  display:inline-block;
+  color:#cc285f;
+  background:#ffe5ef;
+  padding:5px 9px 7px;
+  border-radius:11px;
+  letter-spacing:-.08em;
+}
+.bl-media .site-header .brand:hover .brand-word > span { background:#ffd2e4; }
+.bl-media .site-header .brand:focus-visible {
+  outline:3px solid #424cda;
+  outline-offset:3px;
+  border-radius:10px;
+}
 .bl-media .desktop-nav { flex-wrap:nowrap; justify-content:flex-end; overflow-x:auto; scrollbar-width:none; }
 .bl-media .desktop-nav::-webkit-scrollbar { display:none; }
 .bl-media .desktop-nav .nav-btn {
