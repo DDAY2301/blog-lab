@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-05T06:54:24+01:00",
-  "loop_count": 11114,
+  "updated_at": "2026-12-05T07:08:57+01:00",
+  "loop_count": 11115,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-05T06:54:04+01:00",
+      "last_learning_run": "2026-12-05T07:08:33+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 170062,
-          "last_seen": "2026-12-05T06:54:04+01:00",
+          "seen": 170072,
+          "last_seen": "2026-12-05T07:08:33+01:00",
           "last_title": "Premier Janša ob ogledu finala mladih košarkarjev udaril po RTV Slovenija: »Plačujemo vas več kot Inštitut Jožef Stefan!« - Slovenske novice",
           "last_provider": "google-news-si",
-          "published": 686010,
+          "published": 686074,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,7 +227,7 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 8,
+      "current_source_count": 10,
       "example_titles": {
         "news.google.com": [
           "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-05T06:54:14+01:00",
+      "last_learning_run": "2026-12-05T07:08:45+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 224834,
-          "last_seen": "2026-12-05T06:54:14+01:00",
-          "last_title": "Bavčar o izbrisanih: Obžalujem, čeprav je zakon omogočal vsem ureditev državljanstva - RTV SLO",
+          "seen": 224850,
+          "last_seen": "2026-12-05T07:08:45+01:00",
+          "last_title": "Po Janši, ki noče feministične zunanje politike, se je s kritiko na njegov račun oglasila predsednica Pirc Musar - Info360",
           "last_provider": "google-news-si",
-          "published": 750204,
+          "published": 750274,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 14,
+      "current_source_count": 16,
       "example_titles": {
         "news.google.com": [
+          "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
           "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
-          "Nataša Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Slovenske novice",
-          "Janša diplomatom: Zunanjo politiko vodi vlada, samo to je uradna politika Slovenije - Siol.net"
+          "Nataša Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Slovenske novice"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-05T06:54:24+01:00",
+      "last_learning_run": "2026-12-05T07:08:57+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -580,12 +580,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
-          "seen": 250367,
-          "last_seen": "2026-12-05T06:54:24+01:00",
-          "last_title": "Policija razkrila dramatične podrobnosti nesreče v predoru Pletovarje: Tovornjak odbil vozilo še v druga dva - Žurnal24",
+          "score": 2.506,
+          "seen": 250387,
+          "last_seen": "2026-12-05T07:08:57+01:00",
+          "last_title": "Kje v Sloveniji delujejo socialna podjetja? Nov interaktivni zemljevid - Eko Dežela",
           "last_provider": "google-news-si",
-          "published": 408171,
+          "published": 408196,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -649,7 +649,7 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 21,
+      "current_source_count": 20,
       "example_titles": {
         "news.google.com": [
           "(AKTUALNO) Še danes v prodaji 36. št. revije Demokracija: 30 let Demokracije, ki udejanja pravico vedeti več! Načrt za demografsko obnovo sl",
