@@ -30,16 +30,7 @@ function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-title">
       <div className="container">
-        <div className="eyebrow">
-          <span></span>
-          DIGITALNI MEDIJSKI PORTAL
-        </div>
-        <h1 id="hero-title">
-          BlogLab.eu — <em>svet v slovenskih zgodbah</em>
-        </h1>
-        <p>
-          Aktualno dogajanje, kultura, šport in nočno življenje. Zgodbe iz Slovenije in sveta na enem mestu.
-        </p>
+        <h1 id="hero-title">Blog Lab</h1>
         <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "8px" }}>
           <a href="?view=aktualno" className="primary">
             Najnovejše
@@ -144,8 +135,8 @@ function App() {
     <div className="app bl-media">
       <header className="site-header" role="banner">
         <div className="container bl-masthead">
-          <button className="brand" onClick={handleViewHome} aria-label="BlogLab.eu – domov">
-            BlogLab<span>.eu</span>
+          <button className="brand" onClick={handleViewHome} aria-label="Blog Lab – domov">
+            Blog <span>Lab</span>
           </button>
           <a className="bl-calendar-shortcut" href="?view=dogodki">Koledar</a>
           <PrivateTerminalAccess />
@@ -228,14 +219,14 @@ function App() {
         color: "var(--muted)",
         fontSize: "13px",
       }}>
-        <span style={{ color: "var(--ink)", font: "700 20px Georgia, serif" }}>BlogLab.eu</span>
+        <span style={{ color: "var(--ink)", font: "700 20px Georgia, serif" }}>Blog Lab</span>
         <div style={{ display: "flex", gap: "16px", flexWrap: "wrap" }}>
           <a href="/zasebnost" style={{ color: "inherit", textDecoration: "none" }}>Zasebnost</a>
           <a href="/pravila" style={{ color: "inherit", textDecoration: "none" }}>Uredniška pravila</a>
           <a href="/kontakt" style={{ color: "inherit", textDecoration: "none" }}>Kontakt</a>
           <a href="/impressum" style={{ color: "inherit", textDecoration: "none" }}>Impressum</a>
         </div>
-        <span>© 2026 BlogLab.eu — Vse pravice pridržane</span>
+        <span>© 2026 Blog Lab — Vse pravice pridržane</span>
         <LanguageTools />
       </footer>
     </div>
