@@ -1,5 +1,21 @@
 let pending;
 
+// Keep the verified editorial correction when the publisher refreshes the feed.
+function correctTourismLead(article) {
+  if (article.id !== "fedja-pobegajlo-direktor-turisticno-gostinske-zbornice-slovenije-letosnja-turisticna-sezon-6603a284" ||
+      !article.heroImage?.url?.includes("Black_and_white_Paris_landscape")) return article;
+  return {
+    ...article,
+    title: "Fedja Pobegajlo: Letošnja turistična sezona utegne biti še celo slabša od lanske",
+    heroImage: {
+      url: import.meta.env.BASE_URL + "media/articles/weekend-file-koper--45--jpg.jpg",
+      alt: "Koper na slovenski obali",
+      caption: "Koper · John (Picasa) · Wikimedia Commons · CC BY-SA 3.0",
+      sourceUrl: "https://commons.wikimedia.org/wiki/File:Koper_(45).jpg",
+    },
+  };
+}
+
 export function loadArticles() {
   if (!pending) {
     pending = fetch(`${import.meta.env.BASE_URL || "/"}data/articles.json`, { cache: "no-cache" })
@@ -12,7 +28,7 @@ export function loadArticles() {
           if (!article || typeof article.id !== "string" || !article.id || typeof article.title !== "string" || !article.title.trim() || article.status !== "published" || seen.has(article.id)) return false;
           seen.add(article.id);
           return true;
-        }).sort((a,b) => (Date.parse(b.createdAt) || 0) - (Date.parse(a.createdAt) || 0));
+        }).map(correctTourismLead).sort((a,b) => (Date.parse(b.createdAt) || 0) - (Date.parse(a.createdAt) || 0));
       })
       .catch(error => { pending = undefined; throw error; });
   }

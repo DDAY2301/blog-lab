@@ -143,37 +143,20 @@ function App() {
   return (
     <div className="app bl-media">
       <header className="site-header" role="banner">
-        <div className="container" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: "100%" }}>
-          <button className="brand" onClick={handleViewHome} aria-label="BlogLab.eu - domov">
-            <span className="brand-mark">B</span>
-            BlogLab.eu
+        <div className="container bl-masthead">
+          <button className="brand" onClick={handleViewHome} aria-label="BlogLab.eu – domov">
+            BlogLab<span>.eu</span>
           </button>
-          <nav className="desktop-nav" style={{ display: "flex", gap: "4px" }}>
-            {CATEGORIES.map((cat) => (
-              <button
-                key={cat.slug}
-                className={`nav-btn ${activeCategory === cat.slug ? "active" : ""}`}
-                onClick={() => handleCategoryChange(cat.slug)}
-                style={{
-                  border: "none",
-                  background: activeCategory === cat.slug ? "rgba(23,107,69,.1)" : "transparent",
-                  padding: "10px 16px",
-                  borderRadius: "10px",
-                  color: activeCategory === cat.slug ? "#176b45" : "#66716a",
-                  fontWeight: 600,
-                  cursor: "pointer",
-                  display: "flex",
-                  alignItems: "center",
-                  gap: "6px",
-                  fontSize: "14px",
-                  transition: "all .15s ease",
-                }}
-              >
+          <a className="bl-calendar-shortcut" href="?view=dogodki">Koledar</a>
+          <PrivateTerminalAccess />
+          <nav className="desktop-nav" aria-label="Rubrike">
+            {CATEGORIES.map(cat => (
+              <a key={cat.slug} href={`?view=${cat.slug}`}
+                aria-current={activeCategory === cat.slug ? "page" : undefined}>
                 {cat.label}
-              </button>
+              </a>
             ))}
           </nav>
-          
         </div>
       </header>
 
@@ -227,31 +210,10 @@ function App() {
         )}
 
         {view === "category" && (
-          <>
-            <div className="container" style={{ padding: "24px 4vw 0" }}>
-              <button className="back" onClick={handleViewHome} style={{
-                border: "none",
-                background: "transparent",
-                color: "#176b45",
-                fontWeight: 700,
-                padding: "8px 0",
-                cursor: "pointer",
-                display: "inline-flex",
-                alignItems: "center",
-                gap: "6px",
-                fontSize: "14px",
-              }}>
-                <svg className="icon" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-                Nazaj na domov
-              </button>
-              <h1 className="page-title" style={{ margin: "16px 0 8px", font: "700 42px/1.1 Georgia, serif" }}>
-                {CATEGORIES.find(c => c.slug === activeCategory)?.label || activeCategory}
-              </h1>
-            </div>
-            <Section title="Objavljeni članki">
-              <ArticleList category={activeCategory} limit={20} />
-            </Section>
-          </>
+          <section className="container bl-category" aria-labelledby="category-title">
+            <h1 id="category-title">{CATEGORIES.find(cat => cat.slug === activeCategory)?.label}</h1>
+            <ArticleList category={activeCategory} limit={20} featured />
+          </section>
         )}
       </main>
 
@@ -274,10 +236,8 @@ function App() {
           <a href="/impressum" style={{ color: "inherit", textDecoration: "none" }}>Impressum</a>
         </div>
         <span>© 2026 BlogLab.eu — Vse pravice pridržane</span>
+        <LanguageTools />
       </footer>
-
-      <LanguageTools />
-      <PrivateTerminalAccess />
     </div>
   );
 }
