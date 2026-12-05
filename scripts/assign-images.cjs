@@ -1,96 +1,61 @@
 #!/usr/bin/env node
 /**
- * Assign downloaded images to articles by category
+ * BlogLab explicit photo curation only. No generic category-image fallback.
+ *
+ * The old importer silently recycled the first image when a category ran out,
+ * and assigned unrelated stock photos to stories. That behaviour is disabled.
+ *
+ * Optional manifest: data/approved-photo-assignments.json
+ * Each entry: {articleId, photo:{url,alt,caption,sourceUrl},
+ *              subjectVerified:true,rightsVerified:true}
+ *
+ * Preview: node scripts/assign-images.cjs
+ * Apply:   node scripts/assign-images.cjs --apply
  */
+const fs = require("node:fs");
+const path = require("node:path");
+const root = path.join(__dirname, "..");
+const approvalsPath = path.join(root, "data", "approved-photo-assignments.json");
+const publicPath = path.join(root, "public", "data", "articles.json");
+const sourcePath = path.join(root, "src", "data", "articles.json");
+const apply = process.argv.includes("--apply");
 
-const fs = require('fs');
-const path = require('path');
-
-const ARTICLES_FILE = path.join(__dirname, '..', 'src', 'data', 'articles.json');
-const IMAGE_MAP_FILE = path.join(__dirname, '..', 'public', 'media', 'articles', 'image-map.json');
-
-function main() {
-  const articles = JSON.parse(fs.readFileSync(ARTICLES_FILE, 'utf-8'));
-  const imageMap = JSON.parse(fs.readFileSync(IMAGE_MAP_FILE, 'utf-8'));
-
-  console.log(`Loaded ${articles.length} articles`);
-  console.log('Available images by category:');
-  for (const [cat, imgs] of Object.entries(imageMap)) {
-    console.log(`  ${cat}: ${imgs.length} images`);
-  }
-
-  // Track used images per category to avoid duplicates
-  const usedImages = {};
-  for (const cat of Object.keys(imageMap)) {
-    usedImages[cat] = new Set();
-  }
-
-  let assigned = 0;
-  let skipped = 0;
-
-  for (const article of articles) {
-    // Skip if already has hero image
-    if (article.heroImage && article.heroImage.url) {
-      skipped++;
-      continue;
-    }
-
-    // Map old categories to new ones for image assignment
-    const categoryMap = {
-      'Kolesarstvo': 'Šport',
-      'Dediščina': 'Kultura',
-      'Sezonsko': 'Weekend',
-      'Gore & traili': 'Šport',
-      'Gourmet': 'Zabava',
-      'Vodniki': 'Weekend',
-      'Politika': 'Aktualno',
-      'Aktualno': 'Aktualno',
-      'aktualno': 'Aktualno',
-      'Novice': 'Aktualno',
-    };
-
-    const targetCategory = categoryMap[article.category] || article.category;
-    const images = imageMap[targetCategory];
-
-    if (!images || images.length === 0) {
-      console.log(`No images for category: ${targetCategory} (original: ${article.category})`);
-      skipped++;
-      continue;
-    }
-
-    // Find an unused image
-    let assignedImage = null;
-    for (const img of images) {
-      if (!usedImages[targetCategory].has(img.filename)) {
-        assignedImage = img;
-        usedImages[targetCategory].add(img.filename);
-        break;
-      }
-    }
-
-    // If all used, pick the first one
-    if (!assignedImage) {
-      assignedImage = images[0];
-    }
-
-    article.heroImage = {
-      url: assignedImage.url,
-      alt: assignedImage.alt || article.title,
-      caption: assignedImage.caption,
-      sourceUrl: assignedImage.sourceUrl,
-    };
-
-    assigned++;
-    console.log(`Assigned "${assignedImage.filename}" to "${article.title.substring(0, 50)}..." (${article.category} -> ${targetCategory})`);
-  }
-
-  fs.writeFileSync(ARTICLES_FILE, JSON.stringify(articles, null, 2), 'utf-8');
-
-  console.log(`\nDone! Assigned: ${assigned}, Skipped (already had image): ${skipped}`);
-
-  // Verify
-  const withImages = articles.filter(a => a.heroImage?.url).length;
-  console.log(`Articles with hero images: ${withImages}/${articles.length}`);
+if (!fs.existsSync(approvalsPath)) {
+  console.log("SAFE: Automatic category photo assignments are disabled. No individually verified photo manifest found.");
+  process.exit(0);
 }
-
-main();
+const approvals = JSON.parse(fs.readFileSync(approvalsPath, "utf8"));
+if (!Array.isArray(approvals)) throw new Error("Approved photo manifest must be an array");
+const articles = JSON.parse(fs.readFileSync(publicPath, "utf8"));
+const index = new Map(articles.map((a,i) => [a.id,i]));
+const overrides = new Map();
+const normalize = u => String(u || "").trim().split("?")[0].toLowerCase();
+for (const item of approvals) {
+  if (!item || item.subjectVerified !== true || item.rightsVerified !== true) throw new Error("Photo must be individually subject/rights verified");
+  const {articleId,photo} = item;
+  if (!index.has(articleId)) throw new Error("Unknown article ID: " + articleId);
+  if (overrides.has(articleId)) throw new Error("Duplicate approved article: " + articleId);
+  if (!photo || ["url","alt","caption","sourceUrl"].some(x => !String(photo[x] || "").trim())) throw new Error("Photo metadata incomplete: " + articleId);
+  if (!(photo.url.startsWith("/") && !photo.url.startsWith("//")) && !/^https:\/\//.test(photo.url)) throw new Error("Unsafe image URL: " + articleId);
+  if (!/^https:\/\//.test(photo.sourceUrl)) throw new Error("HTTPS source citation required: " + articleId);
+  overrides.set(articleId,photo);
+}
+const seenUrls = new Set();
+const next = articles.map(a => ({...a,...(overrides.has(a.id) ? {heroImage:overrides.get(a.id)} : {})}));
+const approvedIds = new Set(overrides.keys());
+const otherUrls = new Set(articles.filter(a => !approvedIds.has(a.id)).map(a => normalize(a.heroImage?.url)).filter(Boolean));
+for (const a of next) {
+  if (!approvedIds.has(a.id)) continue;
+  const u = normalize(a.heroImage.url);
+  if (seenUrls.has(u) || otherUrls.has(u)) throw new Error("Photo URL already used by another article: " + a.id);
+  seenUrls.add(u);
+}
+console.log((apply ? "Applying" : "Previewing") + " " + overrides.size + " approved, unique article-photo assignments.");
+if (apply) {
+  const serialized = JSON.stringify(next,null,2)+"\n";
+  fs.writeFileSync(publicPath,serialized,"utf8");
+  if (fs.existsSync(sourcePath)) fs.writeFileSync(sourcePath,serialized,"utf8");
+  console.log("Updated curated article photos. Run npm run content:check.");
+} else {
+  console.log("No data files changed. Use --apply only after manually reviewing the manifest.");
+}
