@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-05T22:39:36+01:00",
-  "loop_count": 11459,
+  "updated_at": "2026-12-05T22:40:24+01:00",
+  "loop_count": 11460,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-05T22:39:15+01:00",
+      "last_learning_run": "2026-12-05T22:40:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 172914,
-          "last_seen": "2026-12-05T22:39:15+01:00",
-          "last_title": "Premier Janša ob ogledu finala mladih košarkarjev udaril po RTV Slovenija: »Plačujemo vas več kot Inštitut Jožef Stefan!« - Slovenske novice",
+          "seen": 172923,
+          "last_seen": "2026-12-05T22:40:04+01:00",
+          "last_title": "Danes praznuje slovenski šport: Zakaj je prav 23. september postal njegov dan? - telegraf.si",
           "last_provider": "google-news-si",
-          "published": 708090,
+          "published": 708154,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-05T22:39:26+01:00",
+      "last_learning_run": "2026-12-05T22:40:14+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 229946,
-          "last_seen": "2026-12-05T22:39:26+01:00",
+          "seen": 229961,
+          "last_seen": "2026-12-05T22:40:14+01:00",
           "last_title": "[Video] Lojze Peterle: Nikoli nismo mislili na plan B (Slo 35 let, 5. 7. 2026) - Domovina.je",
           "last_provider": "google-news-si",
-          "published": 774354,
+          "published": 774424,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-05T22:39:36+01:00",
+      "last_learning_run": "2026-12-05T22:40:24+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -581,11 +581,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 256941,
-          "last_seen": "2026-12-05T22:39:36+01:00",
+          "seen": 256961,
+          "last_seen": "2026-12-05T22:40:24+01:00",
           "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 416796,
+          "published": 416821,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -662,15 +662,6 @@
   "recent_articles": [],
   "recent_failures": [
     {
-      "file": "fallback-failed-20261205-214627.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
-    },
-    {
       "file": "fallback-failed-20261205-215438.json",
       "category": "kolesarstvo",
       "errors": [
@@ -744,6 +735,15 @@
     },
     {
       "file": "fallback-failed-20261205-222657.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
+    },
+    {
+      "file": "fallback-failed-20261205-223927.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
