@@ -1,3 +1,4 @@
+import { attachPhotoPresentation } from "./photo-quality.js";
 let pending;
 
 export function loadArticles() {
@@ -8,11 +9,12 @@ export function loadArticles() {
         const data = await response.json();
         if (!Array.isArray(data)) throw new Error("Invalid article data");
         const seen = new Set();
-        return data.filter(article => {
+        const articles = data.filter(article => {
           if (!article || typeof article.id !== "string" || !article.id || typeof article.title !== "string" || !article.title.trim() || article.status !== "published" || seen.has(article.id)) return false;
           seen.add(article.id);
           return true;
         }).sort((a,b) => (Date.parse(b.createdAt) || 0) - (Date.parse(a.createdAt) || 0));
+        return attachPhotoPresentation(articles);
       })
       .catch(error => { pending = undefined; throw error; });
   }

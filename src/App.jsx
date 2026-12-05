@@ -172,23 +172,23 @@ function App() {
             <LivePulse />
 
             <Section title="Aktualno" action="/?view=aktualno" actionLabel="Več novic">
-              <ArticleList category="aktualno" limit={3} />
+              <ArticleList category="aktualno" limit={3} excludeFeatured />
             </Section>
 
             <Section title="Kultura" action="/?view=kultura" actionLabel="Več kulture">
-              <ArticleList category="kultura" limit={3} />
+              <ArticleList category="kultura" limit={3} excludeFeatured />
             </Section>
 
             <Section title="Zabava" action="/?view=zabava" actionLabel="Več zabave">
-              <ArticleList category="zabava" limit={3} />
+              <ArticleList category="zabava" limit={3} excludeFeatured />
             </Section>
 
             <Section title="Šport" action="/?view=sport" actionLabel="Več športa">
-              <ArticleList category="sport" limit={3} />
+              <ArticleList category="sport" limit={3} excludeFeatured />
             </Section>
 
             <Section title="Weekend priporočila" action="/?view=weekend" actionLabel="Vsa priporočila">
-              <ArticleList category="weekend" limit={3} />
+              <ArticleList category="weekend" limit={3} excludeFeatured />
             </Section>
 
           </>
@@ -323,7 +323,7 @@ function ArticleDetail({ articleId, onClose }) {
     );
   }
 
-  const heroImage = article.heroImage;
+  const heroImage = article.displayHeroImage;
   const hasImage = heroImage && heroImage.url;
 
   return (
