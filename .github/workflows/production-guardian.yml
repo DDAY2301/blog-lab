@@ -91,8 +91,17 @@ jobs:
           python scripts/lock_public_editor_and_chat.py
           node --check terminal/worker/src/index.js
           grep -q 'PUBLIC_WRITE_LOCK_NOTICE' src/App.jsx
-          grep -q 'false && view === "editor"' src/App.jsx
-          grep -q 'Objavljanje zaklenjeno' src/App.jsx
+          # Old monolithic UI had a hidden editor. Modern BlogLab is reader-only.
+          if grep -q 'view === "editor"' src/App.jsx; then
+            grep -q 'false && view === "editor"' src/App.jsx
+            grep -q 'Objavljanje zaklenjeno' src/App.jsx
+          else
+            if grep -Eq 'function (saveArticle|removeArticle|importArticles)\(' src/App.jsx; then
+              echo "::error::Public write method unexpectedly exposed."
+              exit 1
+            fi
+            echo "Public App has no editor route or write methods."
+          fi
           grep -q 'function cleanTerminalChatAnswer' terminal/worker/src/index.js
           npm run build
           if git diff --quiet -- src/App.jsx src/styles.css terminal/worker/src/index.js; then

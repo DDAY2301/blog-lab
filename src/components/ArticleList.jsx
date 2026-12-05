@@ -25,7 +25,7 @@ export default function ArticleList({ limit = 20, category = null, featured = fa
 
   const filtered = useMemo(() => {
     const excluded = new Set(excludeIds);
-    return articles.filter(a => !excluded.has(a.id) && !/^(?:contact old|test|untitled)$/i.test(String(a.title || "").trim()) && (!category || categorySlug(a.category) === categorySlug(category))).slice(0, limit);
+    return articles.filter(a => !excluded.has(a.id) && a.id !== "blog-lab-system-test-persistent" && !/^(?:contact old|test|untitled)$/i.test(String(a.title || "").trim()) && (!category || categorySlug(a.category) === categorySlug(category))).slice(0, limit);
   }, [articles, category, limit, excludeIds]);
   // Featured stories must have traceable photography and avoid documented mismatches.
   const unsuitableFeature = new Set(["iska-river-okljuk-trail-day-trip-ljubljana", "robba-fountain-ljubljana-original-replica-history"]);

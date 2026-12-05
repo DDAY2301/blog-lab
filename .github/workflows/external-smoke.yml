@@ -227,5 +227,6 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          grep -Fq 'blog-lab-system-test-persistent' src/App.jsx
-          grep -Fq 'Testni članek Blog Lab: trajna objava na vseh napravah' src/App.jsx
+          # Articles are persisted in the public JSON feed, not the React shell.
+          grep -Fq '"id": "blog-lab-system-test-persistent"' public/data/articles.json
+          grep -Fq 'Testni članek Blog Lab: trajna objava na vseh napravah' public/data/articles.json
