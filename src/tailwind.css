@@ -1288,10 +1288,6 @@ footer a {
 
 /* Responsive breakpoints */
 @media (max-width: 1050px) {
-  .bl-article-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
-  }
   .site-header > .container {
     flex-wrap: wrap;
     justify-content: space-between;
@@ -1370,11 +1366,6 @@ footer a {
   .section-heading a {
     padding: 5px 10px;
     font-size: 11px;
-  }
-  .bl-article-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 12px;
   }
   .bl-story,
   .bl-story-featured {
@@ -3625,16 +3616,17 @@ footer a {
 
 .bl-article-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  grid-template-columns: 1fr;
   gap: var(--space-6);
 }
 
-@media (max-width: 768px) {
+@media (min-width: 768px) {
   .bl-article-grid {
-    grid-template-columns: 1fr;
-    gap: var(--space-4);
+    grid-template-columns: repeat(3, 1fr);
   }
+}
 
+@media (max-width: 768px) {
   .bl-story-featured {
     flex-direction: column;
     min-height: 0;
