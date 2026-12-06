@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-05T07:54:34+01:00",
-  "loop_count": 11122,
+  "updated_at": "2026-12-06T20:12:25+01:00",
+  "loop_count": 11902,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-05T07:54:14+01:00",
+      "last_learning_run": "2026-12-06T20:12:01+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -57,9 +57,9 @@
           "last_provider": "bing-web"
         },
         "microsoft.com": {
-          "score": 46.471,
-          "seen": 67,
-          "last_seen": "2026-12-04T19:45:57+01:00",
+          "score": 47.742,
+          "seen": 69,
+          "last_seen": "2026-12-06T19:59:49+01:00",
           "last_title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
           "last_provider": "bing-web"
         },
@@ -134,12 +134,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.502,
-          "seen": 170132,
-          "last_seen": "2026-12-05T07:54:14+01:00",
-          "last_title": "Premier Janša ob ogledu finala mladih košarkarjev udaril po RTV Slovenija: »Plačujemo vas več kot Inštitut Jožef Stefan!« - Slovenske novice",
+          "score": 2.498,
+          "seen": 176178,
+          "last_seen": "2026-12-06T20:11:02+01:00",
+          "last_title": "(VIDEO) Domen Prevc je olimpijski prvak! \"Kot otrok o tem nisem niti sanjal\" - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 686522,
+          "published": 736442,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 8,
-      "example_titles": {
-        "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "politika": {
-      "last_learning_run": "2026-12-05T07:54:24+01:00",
+      "last_learning_run": "2026-12-06T20:12:13+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -265,8 +259,8 @@
         "irs.gov",
         "dictionary.com",
         "hellovein.com",
-        "nflauction.nfl.com",
-        "nyckel.com"
+        "m.kaskus.co.id",
+        "nflauction.nfl.com"
       ],
       "source_health": {
         "pewresearch.org": {
@@ -292,11 +286,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 224962,
-          "last_seen": "2026-12-05T07:54:24+01:00",
+          "seen": 237016,
+          "last_seen": "2026-12-06T20:11:12+01:00",
           "last_title": "Bavčar o izbrisanih: Obžalujem, čeprav je zakon omogočal vsem ureditev državljanstva - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 750764,
+          "published": 805364,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -339,6 +333,13 @@
           "seen": 1,
           "last_seen": "2026-09-25T11:39:54+02:00",
           "last_title": "Syringe Size Guide: Types and How to Select the Right One",
+          "last_provider": "bing-web"
+        },
+        "m.kaskus.co.id": {
+          "score": 1.47,
+          "seen": 1,
+          "last_seen": "2026-12-05T09:39:49+01:00",
+          "last_title": "TKW Indonesia di Taiwan Ini Dirudapaksa Majikan, Videonya Jadi Viral | KASKUS",
           "last_provider": "bing-web"
         },
         "nflauction.nfl.com": {
@@ -438,26 +439,13 @@
           "last_seen": "2026-10-04T12:08:39+02:00",
           "last_title": "How to Dispute with Experian — 2026 Guide | CreditKaren",
           "last_provider": "bing-web"
-        },
-        "github.com": {
-          "score": 0.945,
-          "seen": 1,
-          "last_seen": "2026-09-30T14:39:48+02:00",
-          "last_title": "GitHub - bramses/chatgpt-md: A (nearly) seamless integration of ChatGPT into Obsidian.",
-          "last_provider": "bing-web"
         }
       },
-      "current_source_count": 15,
-      "example_titles": {
-        "news.google.com": [
-          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
-          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si",
-          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "aktualno": {
-      "last_learning_run": "2026-12-05T07:54:34+01:00",
+      "last_learning_run": "2026-12-06T20:12:25+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -485,8 +473,8 @@
         "tastyblacks.com",
         "medicalnewstoday.com",
         "sandals.com",
-        "timesofindia.indiatimes.com",
-        "sanrio.com"
+        "sportsbookreview.com",
+        "timesofindia.indiatimes.com"
       ],
       "source_health": {
         "lonelyplanet.com": {
@@ -565,6 +553,13 @@
           "last_title": "SANDALS® Entertainment & Nightlife | Drinks Are On Us!",
           "last_provider": "bing-web"
         },
+        "sportsbookreview.com": {
+          "score": 2.793,
+          "seen": 4,
+          "last_seen": "2026-12-06T19:31:51+01:00",
+          "last_title": "Orioles vs. Dodgers Prediction | MLB Picks & Odds for Friday, June 19",
+          "last_provider": "bing-web"
+        },
         "timesofindia.indiatimes.com": {
           "score": 2.793,
           "seen": 4,
@@ -580,12 +575,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
-          "seen": 250530,
-          "last_seen": "2026-12-05T07:54:34+01:00",
-          "last_title": "Kje v Sloveniji delujejo socialna podjetja? Nov interaktivni zemljevid - Eko Dežela",
+          "score": 2.502,
+          "seen": 265840,
+          "last_seen": "2026-12-06T20:11:22+01:00",
+          "last_title": "Od propada do ponosa Slovenije: čez mitnico je šlo vse, od soli do žafrana - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 408371,
+          "published": 427871,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -642,27 +637,16 @@
           "score": 2.498,
           "published": 4010,
           "last_output_id": "tabla-de-az-cares-de-las-frutas-la-cantidad-de-az-car-que-contiene-72b6c67d"
-        },
-        "seaofthieves.com": {
-          "score": 2.498,
-          "published": 7569,
-          "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 20,
-      "example_titles": {
-        "news.google.com": [
-          "(AKTUALNO) Še danes v prodaji 36. št. revije Demokracija: 30 let Demokracije, ki udejanja pravico vedeti več! Načrt za demografsko obnovo sl",
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     }
   },
   "recent_articles": [],
   "recent_failures": [
     {
-      "file": "fallback-failed-20261204-223835.json",
+      "file": "fallback-failed-20261206-193549.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
@@ -671,7 +655,7 @@
       "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
     },
     {
-      "file": "fallback-failed-20261204-224701.json",
+      "file": "fallback-failed-20261206-194010.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
@@ -680,7 +664,7 @@
       "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
     },
     {
-      "file": "fallback-failed-20261204-225333.json",
+      "file": "fallback-failed-20261206-194141.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
@@ -689,7 +673,7 @@
       "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
     },
     {
-      "file": "fallback-failed-20261204-230832.json",
+      "file": "fallback-failed-20261206-194331.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
@@ -698,7 +682,7 @@
       "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
     },
     {
-      "file": "fallback-failed-20261204-232332.json",
+      "file": "fallback-failed-20261206-195525.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
@@ -707,7 +691,7 @@
       "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
     },
     {
-      "file": "fallback-failed-20261204-233826.json",
+      "file": "fallback-failed-20261206-195730.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
@@ -716,7 +700,7 @@
       "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
     },
     {
-      "file": "fallback-failed-20261204-235331.json",
+      "file": "fallback-failed-20261206-195941.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
@@ -725,7 +709,7 @@
       "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
     },
     {
-      "file": "fallback-failed-20261205-073947.json",
+      "file": "fallback-failed-20261206-200050.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
@@ -734,7 +718,7 @@
       "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
     },
     {
-      "file": "fallback-failed-20261205-074032.json",
+      "file": "fallback-failed-20261206-200933.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
@@ -743,7 +727,7 @@
       "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
     },
     {
-      "file": "fallback-failed-20261205-075343.json",
+      "file": "fallback-failed-20261206-201047.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
@@ -762,15 +746,14 @@
       "file": "agent-state",
       "category": "kolesarstvo",
       "errors": [
-        "manjka_fotografija,ponavljanje"
+        "manjka_fotografija"
       ],
-      "slot": "2026-12-05|07:35|kolesarstvo"
+      "slot": "2026-12-06|07:35|kolesarstvo"
     }
   ],
   "failure_summary": {
+    "manjka_fotografija": 21,
     "prekratek": 20,
-    "manjka_fotografija": 15,
-    "manjka_fotografija,prekratek": 1,
-    "manjka_fotografija,ponavljanje": 1
+    "manjka_fotografija,prekratek": 1
   }
 }
