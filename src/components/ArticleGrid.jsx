@@ -2,7 +2,7 @@
 
 import { useEffect, useState, useMemo } from "react";
 import ArticleCard from "./ArticleCard";
-import { loadArticles } from "@/utils/article-data";
+import { filterByCategory, loadArticles } from "@/utils/article-data";
 
 export default function ArticleGrid({ limit = 9, category = null, excludeFeatured = false }) {
   const [articles, setArticles] = useState([]);
@@ -24,7 +24,7 @@ export default function ArticleGrid({ limit = 9, category = null, excludeFeature
     let result = articles.filter(valid);
 
     if (category) {
-      result = result.filter(a => a.category?.toLowerCase() === category.toLowerCase());
+      result = filterByCategory(result, category);
     }
 
     if (excludeFeatured) {
@@ -36,28 +36,18 @@ export default function ArticleGrid({ limit = 9, category = null, excludeFeature
   }, [articles, category, limit, excludeFeatured]);
 
   if (loading) return (
-    <div className="article-grid" role="status" aria-label="Loading articles">
-      {[...Array(6)].map((_, i) => (
-        <ArticleCard key={i} article={{
-          id: `skeleton-${i}`,
-          title: "Loading article title...",
-          excerpt: "Loading excerpt content...",
-          category: "Aktualno",
-          createdAt: new Date().toISOString(),
-        }} />
-      ))}
-    </div>
+    <p role="status">Nalaganje člankov …</p>
   );
 
   if (error) return (
     <div className="text-center py-12">
-      <p className="text-brand-muted mb-4">Articles currently unavailable.</p>
-      <button className="btn btn-secondary" onClick={() => window.location.reload()}>Retry</button>
+      <p className="text-brand-muted mb-4">Članki trenutno niso dosegljivi.</p>
+      <button className="btn btn-secondary" onClick={() => window.location.reload()}>Poskusi znova</button>
     </div>
   );
 
   if (!filtered.length) return (
-    <p className="text-center text-brand-muted py-12">No articles in this category.</p>
+    <p className="text-center text-brand-muted py-12">Ta rubrika še nima objav.</p>
   );
 
   return (

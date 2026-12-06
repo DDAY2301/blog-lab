@@ -13,12 +13,22 @@ export async function loadArticles() {
       });
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const data = await response.json();
-      articlesCache = Array.isArray(data) ? data : [];
+      if (!Array.isArray(data)) throw new Error("Neveljaven seznam člankov");
+      const published = data.filter(a => a?.status === "published" && a.id && a.title);
+      const uses = new Map();
+      for (const { heroImage } of published) {
+        if (heroImage?.url) uses.set(heroImage.url, (uses.get(heroImage.url) || 0) + 1);
+      }
+      articlesCache = published.map(article => {
+        const image = article.heroImage;
+        const show = image?.alt && image.caption && image.sourceUrl && uses.get(image.url) === 1;
+        return { ...article, displayHeroImage: show ? image : null };
+      }).sort((a, b) => Date.parse(b.createdAt) - Date.parse(a.createdAt));
       return articlesCache;
     } catch (err) {
       console.error('Failed to load articles:', err);
-      articlesCache = [];
-      return [];
+      articlesPromise = null;
+      throw err;
     }
   })();
 
@@ -45,5 +55,6 @@ export function categorySlug(name) {
 export function filterByCategory(articles, category) {
   if (!category || category === 'all') return articles;
   const target = categorySlug(category);
-  return articles.filter(a => categorySlug(a.category) === target);
+  const primary = { dediscina: "kultura", kolesarstvo: "sport", "gore-traili": "sport", sezonsko: "weekend", gourmet: "weekend", vodniki: "weekend" };
+  return articles.filter(a => (primary[categorySlug(a.category)] || categorySlug(a.category)) === target);
 }

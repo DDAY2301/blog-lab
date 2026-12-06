@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 
-const CATEGORIES = [
+export const categories = [
   { slug: "aktualno", label: "Aktualno" },
   { slug: "kultura", label: "Kultura" },
   { slug: "zabava", label: "Zabava" },
@@ -56,29 +56,28 @@ export default function Header({ activeCategory = "all", onCategoryChange }) {
   ];
 
   return (
-    <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-normal ${
+    <header className={`sticky top-0 bg-brand-paperWarm dark:bg-brand-ink z-50 transition-all duration-normal ${
       scrolled ? 'bg-brand-paperWarm/90 dark:bg-brand-ink/90 backdrop-blur-md shadow-soft' : 'bg-transparent'
     }`}>
       <div className="container header-inner">
         {/* Logo */}
-        <Link href="/" className="header-logo flex items-center gap-2" aria-label="Blog Lab - Home">
-          <span className="font-display font-semibold text-xl text-brand-charcoal dark:text-brand-paper">Blog</span>
-          <span className="font-display font-semibold text-xl text-brand-accent">Lab</span>
+        <Link to="/" className="header-logo flex items-center gap-2" aria-label="blog lab – domov">
+          <span className="wordmark">blog lab</span>
         </Link>
 
         {/* Desktop Navigation */}
         <nav className="hidden lg:flex items-center gap-8 header-nav" aria-label="Main navigation">
-          {CATEGORIES.map((cat) => (
+          {categories.map((cat) => (
             <Link
               key={cat.slug}
-              href={`/?view=${cat.slug}`}
+              to={`/?view=${cat.slug}`}
               className={`header-nav-link relative py-2 text-sm font-medium transition-colors ${
                 activeCategory === cat.slug
                   ? 'text-brand-charcoal dark:text-brand-paper'
                   : 'text-brand-muted dark:text-brand-mutedLight hover:text-brand-charcoal dark:hover:text-brand-paper'
               }`}
               aria-current={activeCategory === cat.slug ? 'page' : undefined}
-              onClick={(e) => { e.preventDefault(); onCategoryChange(cat.slug); }}
+
             >
               {cat.label}
               <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-brand-accent origin-center scale-x-0 transition-transform duration-normal ${
@@ -122,24 +121,7 @@ export default function Header({ activeCategory = "all", onCategoryChange }) {
 
         {/* Mobile Controls */}
         <div className="lg:hidden flex items-center gap-2 mobile-controls">
-          <div className="theme-toggle flex items-center gap-1" role="group" aria-label="Theme selection">
-            {themes.map((t) => (
-              <button
-                key={t.value}
-                className={`theme-btn px-2 py-1.5 rounded-full transition-all duration-fast ${
-                  theme === t.value
-                    ? 'bg-brand-accent text-brand-charcoal'
-                    : 'bg-transparent text-brand-muted hover:text-brand-charcoal dark:hover:text-brand-paper'
-                }`}
-                onClick={() => handleThemeChange(t.value)}
-                aria-pressed={theme === t.value}
-                aria-label={t.label}
-              >
-                <span>{t.icon}</span>
-              </button>
-            ))}
-          </div>
-
+          <Link to="/?view=dogodki" className="calendar-shortcut" onClick={() => setMobileMenuOpen(false)}>Koledar</Link>
           <button
             className="mobile-menu-toggle p-2 rounded-lg bg-transparent text-brand-muted hover:text-brand-charcoal dark:hover:text-brand-paper hover:bg-brand-muted dark:hover:bg-brand-mutedDark transition-colors"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -183,7 +165,7 @@ export default function Header({ activeCategory = "all", onCategoryChange }) {
               ))}
             </div>
             <ul className="space-y-1" role="navigation" aria-label="Mobile navigation">
-              {CATEGORIES.map((cat) => (
+              {categories.map((cat) => (
                 <li key={cat.slug}>
                   <button
                     className={`w-full text-left px-4 py-3 rounded-lg text-base font-medium transition-all duration-fast ${

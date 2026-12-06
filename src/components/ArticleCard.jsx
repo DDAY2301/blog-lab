@@ -19,7 +19,7 @@ const CATEGORY_COLORS = {
 };
 
 export default function ArticleCard({ article, featured = false }) {
-  const image = article.heroImage || article.displayHeroImage;
+  const image = article.displayHeroImage;
   const imageUrl = image?.url;
   const credit = image?.caption;
   const source = image?.sourceUrl;
@@ -32,24 +32,25 @@ export default function ArticleCard({ article, featured = false }) {
   return (
     <article className={`article-card group relative bg-brand-paper dark:bg-brand-charcoalLight rounded-xl overflow-hidden transition-all duration-normal ${featured ? 'article-card-featured' : ''}`}>
       {imageUrl && (
-        <Link href={href} className="article-image-wrapper block relative overflow-hidden" aria-label={`Read: ${article.title}`}>
+        <figure><Link to={href} className="article-image-wrapper block relative overflow-hidden" aria-label={`Read: ${article.title}`}>
           <img
             src={imageUrl}
-            alt={credit || article.title}
+            alt={image.alt}
             className="article-image w-full h-[200px] lg:h-[220px] object-cover transition-transform duration-500 group-hover:scale-105"
             loading={featured ? "eager" : "lazy"}
             decoding="async"
           />
+        </Link>
           {(credit || source) && (
-            <figcaption className="absolute bottom-0 left-0 right-0 p-3 bg-gradient-to-t from-black/80 to-transparent text-white text-xs leading-normal">
+            <figcaption className="px-3 py-1 text-xs text-brand-muted">
               {credit && (
                 <a href={source || "#"} target="_blank" rel="noopener noreferrer" className="underline hover:opacity-80 transition-opacity">
-                  {credit}
+                  {credit.replace(/<[^>]*>/g, "")}
                 </a>
               )}
             </figcaption>
           )}
-        </Link>
+        </figure>
       )}
 
       <div className="article-content p-5 lg:p-6 flex flex-col h-full">
@@ -60,7 +61,7 @@ export default function ArticleCard({ article, featured = false }) {
         </div>
 
         <h3 className="article-title mb-3">
-          <Link href={href} className="text-h3 font-display font-semibold text-brand-charcoal dark:text-brand-paper group-hover:text-brand-accent dark:group-hover:text-brand-accentLight transition-colors line-clamp-2">
+          <Link to={href} className="text-h3 font-display font-semibold text-brand-charcoal dark:text-brand-paper group-hover:text-brand-accent dark:group-hover:text-brand-accentLight transition-colors line-clamp-2">
             {article.title}
           </Link>
         </h3>
@@ -78,10 +79,10 @@ export default function ArticleCard({ article, featured = false }) {
         </div>
 
         <Link
-          href={href}
+          to={href}
           className="article-readmore inline-flex items-center gap-1.5 text-sm font-semibold text-brand-accent dark:text-brand-accentLight hover:text-brand-accentDark dark:hover:text-brand-accent transition-colors mt-4 pt-4 border-t border-brand-border dark:border-brand-borderDark group"
         >
-          Read more
+          Preberi članek
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="group-hover:translate-x-1 transition-transform">
             <path d="M5 12h14M12 5l7 7-7 7"/>
           </svg>

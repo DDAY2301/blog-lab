@@ -19,12 +19,16 @@ const EVENT_ICONS = {
   other: '📍',
 };
 
+const dayKey = date => new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Ljubljana", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(date));
+
 export default function EventCalendar() {
   const [events, setEvents] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
-  const [view, setView] = useState('week'); // 'week', 'month', 'list'
-  const [currentDate, setCurrentDate] = useState(new Date());
+  const requested = new URLSearchParams(location.search).get("date");
+  const validDay = /^\d{4}-\d{2}-\d{2}$/.test(requested) && Number.isFinite(Date.parse(requested));
+  const [view, setView] = useState(validDay ? "day" : "week");
+  const [currentDate, setCurrentDate] = useState(() => new Date((validDay ? requested : dayKey(new Date())) + "T12:00:00Z"));
 
   useEffect(() => {
     async function loadEvents() {
@@ -32,7 +36,9 @@ export default function EventCalendar() {
         const response = await fetch('/events-feed.json', { cache: 'no-store' });
         if (!response.ok) throw new Error('Failed to load events');
         const data = await response.json();
-        setEvents(data.items || []);
+        setEvents(data.items.filter(e => Number.isFinite(Date.parse(e.startAt || e.start)) && !["cancelled","canceled"].includes(e.status))
+          .map(e => ({ ...e, start: e.startAt || e.start, venue: e.place || e.venue }))
+          .sort((a,b) => Date.parse(a.start) - Date.parse(b.start)));
       } catch (err) {
         console.error('Failed to load events:', err);
         setError(true);
@@ -46,24 +52,20 @@ export default function EventCalendar() {
   const filteredEvents = useMemo(() => {
     if (view === 'list') return events;
 
-    const startOfWeek = new Date(currentDate);
-    startOfWeek.setDate(startOfWeek.getDate() - startOfWeek.getDay());
-    startOfWeek.setHours(0, 0, 0, 0);
+    const first = new Date(currentDate);
+    if (view === "week") first.setUTCDate(first.getUTCDate() - (first.getUTCDay() + 6) % 7);
+    if (view === "month") first.setUTCDate(1);
+    const last = new Date(first);
+    if (view === "month") last.setUTCMonth(last.getUTCMonth() + 1, 0);
+    if (view === "week") last.setUTCDate(last.getUTCDate() + 6);
+    return events.filter(e => dayKey(e.start) <= dayKey(last) && dayKey(e.endAt || e.start) >= dayKey(first));
 
-    const endOfWeek = new Date(startOfWeek);
-    endOfWeek.setDate(endOfWeek.getDate() + (view === 'month' ? 28 : 6));
-    endOfWeek.setHours(23, 59, 59, 999);
-
-    return events.filter(event => {
-      const eventDate = new Date(event.start);
-      return eventDate >= startOfWeek && eventDate <= endOfWeek;
-    }).sort((a, b) => new Date(a.start) - new Date(b.start));
   }, [events, view, currentDate]);
 
   const groupedByDay = useMemo(() => {
     const groups = {};
     filteredEvents.forEach(event => {
-      const date = new Date(event.start).toDateString();
+      const date = dayKey(event.start);
       if (!groups[date]) groups[date] = [];
       groups[date].push(event);
     });
@@ -71,12 +73,12 @@ export default function EventCalendar() {
   }, [filteredEvents]);
 
   const formatDay = (dateStr) => {
-    const date = new Date(dateStr);
+    const date = new Date(dateStr + 'T12:00:00Z');
     return date.toLocaleDateString('sl-SI', { weekday: 'short', day: 'numeric', month: 'short' });
   };
 
   const formatTime = (dateStr) => {
-    return new Date(dateStr).toLocaleTimeString('sl-SI', { hour: '2-digit', minute: '2-digit' });
+    return new Date(dateStr).toLocaleTimeString('sl-SI', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Ljubljana' });
   };
 
   if (loading) return (
@@ -95,15 +97,15 @@ export default function EventCalendar() {
   );
 
   if (!events.length) return (
-    <p className="text-center text-brand-muted py-12">No events found.</p>
+    <p className="text-center text-brand-muted py-12">V koledarju še ni dogodkov.</p>
   );
 
   return (
     <div className="event-calendar">
       {/* View Toggle */}
-      <div className="flex items-center justify-between mb-6">
+      <div className="flex flex-wrap gap-3 items-center justify-between mb-6">
         <div className="flex gap-2" role="tablist" aria-label="Calendar view">
-          {['week', 'month', 'list'].map((v) => (
+          {['day', 'week', 'month', 'list'].map((v) => (
             <button
               key={v}
               role="tab"
@@ -115,25 +117,25 @@ export default function EventCalendar() {
                   : 'bg-brand-muted/50 dark:bg-brand-mutedDark/50 text-brand-muted hover:text-brand-charcoal dark:hover:text-brand-paper'
               }`}
             >
-              {v === 'week' && 'Teden'}
+              {v === 'day' && 'Dan'}{v === 'week' && 'Teden'}
               {v === 'month' && 'Mesec'}
               {v === 'list' && 'Seznam'}
             </button>
           ))}
         </div>
-        <div className="flex items-center gap-2">
+        <div hidden={view === "list"} className={view === "list" ? "hidden" : "flex items-center gap-2"}>
           <button
-            onClick={() => setCurrentDate(d => new Date(d.setDate(d.getDate() - (view === 'month' ? 28 : 7))))}
+            onClick={() => setCurrentDate(d => { const n = new Date(d); if (view === "month") n.setUTCMonth(n.getUTCMonth() - 1, 1); else n.setUTCDate(n.getUTCDate() - (view === "week" ? 7 : 1)); return n; })}
             className="p-2 rounded-lg bg-brand-muted/50 dark:bg-brand-mutedDark/50 text-brand-muted hover:text-brand-charcoal dark:hover:text-brand-paper transition-colors"
             aria-label="Previous"
           >
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M15 18l-6-6 6-6"/></svg>
           </button>
           <span className="text-sm font-medium text-brand-charcoal dark:text-brand-paper min-w-[150px] text-center">
-            {view === 'list' ? 'Vsi dogodki' : currentDate.toLocaleDateString('sl-SI', { month: 'long', year: 'numeric' })}
+            {view === 'list' ? 'Vsi dogodki' : currentDate.toLocaleDateString('sl-SI', { day: view === 'month' ? undefined : 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Ljubljana' })}
           </span>
           <button
-            onClick={() => setCurrentDate(d => new Date(d.setDate(d.getDate() + (view === 'month' ? 28 : 7))))}
+            onClick={() => setCurrentDate(d => { const n = new Date(d); if (view === "month") n.setUTCMonth(n.getUTCMonth() + 1, 1); else n.setUTCDate(n.getUTCDate() + (view === "week" ? 7 : 1)); return n; })}
             className="p-2 rounded-lg bg-brand-muted/50 dark:bg-brand-mutedDark/50 text-brand-muted hover:text-brand-charcoal dark:hover:text-brand-paper transition-colors"
             aria-label="Next"
           >
@@ -142,6 +144,7 @@ export default function EventCalendar() {
         </div>
       </div>
 
+      {!filteredEvents.length && <p>Za izbrano obdobje ni dogodkov.</p>}
       {view === 'list' ? (
         <div className="space-y-3">
           {filteredEvents.map((event) => (
@@ -185,7 +188,7 @@ function EventCard({ event, compact = false }) {
         <div className="flex items-center gap-3 mt-1 text-sm text-brand-muted">
           <time dateTime={event.start} className="flex items-center gap-1">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-            {new Date(event.start).toLocaleTimeString('sl-SI', { hour: '2-digit', minute: '2-digit' })}
+            {new Date(event.start).toLocaleTimeString('sl-SI', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Ljubljana' })}
           </time>
           {event.venue && (
             <span className="flex items-center gap-1">
@@ -195,8 +198,8 @@ function EventCard({ event, compact = false }) {
           )}
         </div>
       </div>
-      {event.url && !compact && (
-        <a href={event.url} target="_blank" rel="noopener noreferrer" className="btn btn-secondary px-3 py-1.5 text-xs">Podrobnosti</a>
+      {event.url && (
+        <a href={event.url} target="_blank" rel="noopener noreferrer" className="underline px-2 py-2 text-sm">Podrobnosti</a>
       )}
     </article>
   );

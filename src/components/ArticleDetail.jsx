@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Markdown from "react-markdown";
 import { Link } from "react-router-dom";
 import { loadArticles } from "@/utils/article-data";
 import { formatArticleDate } from "@/utils/date";
@@ -50,23 +51,23 @@ export default function ArticleDetail({ articleId, onClose }) {
       <article className="article-page prose max-w-3xl mx-auto py-12 px-4 text-center animate-fade-in">
         <h1 className="text-h1 font-display font-semibold text-brand-charcoal dark:text-brand-paper mb-4">Article not found</h1>
         <p className="text-brand-muted mb-6">{error || `Article with ID ${articleId} does not exist.`}</p>
-        <button onClick={onClose} className="btn btn-primary">Back to Home</button>
+        <button onClick={onClose} className="btn btn-primary">Na naslovnico</button>
       </article>
     );
   }
 
-  const heroImage = article.heroImage || article.displayHeroImage;
+  const heroImage = article.displayHeroImage;
   const hasImage = heroImage?.url;
 
   return (
     <article className="article-page max-w-4xl mx-auto py-12 px-4 animate-fade-in">
       <Link
-        href="/"
+        to="/"
         onClick={(e) => { e.preventDefault(); onClose(); }}
         className="btn btn-ghost mb-8 inline-flex items-center gap-2 text-sm font-medium"
       >
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-        Back to articles
+        Na naslovnico
       </Link>
 
       <header className="article-header mb-10">
@@ -116,22 +117,10 @@ export default function ArticleDetail({ articleId, onClose }) {
 
       <div className="article-layout grid lg:grid-cols-[1fr_300px] gap-8 lg:gap-12">
         <div className="article-main prose prose-lg dark:prose-invert max-w-none">
-          <div
-            className="article-body"
-            dangerouslySetInnerHTML={{ __html: article.content || article.excerpt }}
-          />
+          <div className="article-body"><Markdown>{article.content || article.excerpt}</Markdown></div>
         </div>
 
         <aside className="article-sidebar space-y-5 lg:sticky lg:top-24">
-          <div className="bg-brand-paperWarm dark:bg-brand-charcoalLight rounded-xl p-5 border border-brand-border dark:border-brand-borderDark">
-            <h4 className="font-semibold text-brand-charcoal dark:text-brand-paper mb-4">In this article</h4>
-            <ol className="space-y-3 text-sm text-brand-charcoal dark:text-brand-paper">
-              <li>Introduction &amp; context</li>
-              <li>Main description &amp; data</li>
-              <li>Practical information</li>
-              <li>Sources &amp; further reading</li>
-            </ol>
-          </div>
           <div className="bg-brand-muted/50 dark:bg-brand-mutedDark/50 rounded-xl p-5 border border-brand-border dark:border-brand-borderDark">
             <p className="text-sm text-brand-muted mb-2"><strong className="text-brand-charcoal dark:text-brand-paper">Published:</strong> {formatArticleDate(article.createdAt)}</p>
             <p className="text-sm text-brand-muted mb-2"><strong className="text-brand-charcoal dark:text-brand-paper">Author:</strong> {article.author}</p>
@@ -167,7 +156,7 @@ export default function ArticleDetail({ articleId, onClose }) {
 
       <footer className="article-footer mt-12 pt-6 border-t border-brand-border dark:border-brand-borderDark flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-brand-muted">
         <span>Published: {formatArticleDate(article.createdAt)}</span>
-        <button onClick={onClose} className="btn btn-secondary">Back to articles</button>
+        <button onClick={onClose} className="btn btn-secondary">Na naslovnico</button>
       </footer>
     </article>
   );
