@@ -22,149 +22,39 @@ const PUBLIC_WRITE_LOCK_NOTICE = "Javno pisanje in lokalno objavljanje sta zakle
 
 function Hero() {
   return (
-    <section className="hero" aria-labelledby="hero-title" style={{
-      minHeight: "80vh",
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "center",
-      position: "relative",
-      overflow: "hidden",
-      background: "linear-gradient(180deg, var(--bg-base) 0%, var(--bg-muted) 100%)"
-    }}>
-      {/* Subtle gradient accent */}
-      <div style={{
-        position: "absolute",
-        inset: 0,
-        background:
-          "radial-gradient(ellipse 60% 40% at 50% 10%, rgba(180, 150, 195, 0.08) 0%, transparent 50%)," +
-          "radial-gradient(ellipse 40% 30% at 80% 90%, rgba(143, 160, 181, 0.06) 0%, transparent 40%)",
-        pointerEvents: "none"
-      }} />
+    <section className="hero-modern" aria-labelledby="hero-title">
+      <div className="grid-pattern" aria-hidden="true" />
 
-      {/* Subtle grid pattern */}
-      <div style={{
-        position: "absolute",
-        inset: 0,
-        backgroundImage:
-          "linear-gradient(rgba(180, 150, 195, 0.03) 1px, transparent 1px)," +
-          "linear-gradient(90deg, rgba(180, 150, 195, 0.03) 1px, transparent 1px)",
-        backgroundSize: "80px 80px",
-        maskImage: "radial-gradient(ellipse 120% 100% at 50% 50%, black 30%, transparent 80%)",
-        pointerEvents: "none",
-        opacity: 0.4
-      }} />
-
-      <div className="container" style={{ position: "relative", zIndex: 1, maxWidth: "800px", paddingTop: "var(--space-16)", paddingBottom: "var(--space-16)" }}>
-        <div className="eyebrow" style={{
-          display: "inline-flex",
-          alignItems: "center",
-          gap: "var(--space-2)",
-          padding: "var(--space-2) var(--space-4)",
-          background: "rgba(180, 150, 195, 0.12)",
-          border: "1px solid rgba(180, 150, 195, 0.2)",
-          borderRadius: "var(--radius-full)",
-          width: "fit-content",
-          marginBottom: "var(--space-5)"
-        }}>
-          <span style={{ width: "6px", height: "6px", background: "var(--accent-pink)", borderRadius: "50%", boxShadow: "0 0 12px rgba(180, 150, 195, 0.4)" }} />
-          <span style={{
-            fontSize: "var(--text-xs)",
-            fontWeight: 700,
-            letterSpacing: "var(--tracking-widest)",
-            textTransform: "uppercase",
-            color: "var(--accent-pink)"
-          }}>
-            Blog Lab — Urejeni vsebini
-          </span>
+      <div className="hero-content">
+        <div className="eyebrow-badge">
+          <span className="eyebrow-dot" />
+          <span className="eyebrow-text">Blog Lab — Urejeni vsebini</span>
         </div>
 
-        <h1 id="hero-title" style={{
-          maxWidth: "780px",
-          margin: "var(--space-5) 0 var(--space-7)",
-          font: "700 var(--text-5xl)/var(--leading-tight) var(--font-heading)",
-          letterSpacing: "var(--tracking-tighter)",
-          textWrap: "balance",
-          color: "var(--text-primary)"
-        }}>
-          Tvoj dan. <em style={{ color: "var(--accent-pink)", fontWeight: 400 }}>Tvoje zgodbe.</em>
+        <h1 id="hero-title" className="hero-title">
+          Tvoj dan. <em>Tvoje zgodbe.</em>
         </h1>
 
-        <p style={{
-          maxWidth: "560px",
-          margin: "0 0 var(--space-8)",
-          fontSize: "var(--text-xl)",
-          lineHeight: "1.65",
-          color: "var(--text-secondary)",
-          fontWeight: 400
-        }}>
+        <p className="hero-subtitle">
           Od svežih novic do koncertov in izletov. Manj šuma, več zanimivih zgodb — na enem mestu.
         </p>
 
-        <div style={{ display: "flex", gap: "var(--space-4)", flexWrap: "wrap", marginTop: "var(--space-4)" }}>
-          <a href="/?view=aktualno" className="btn btn-primary btn-lg" style={{
-            minHeight: "52px",
-            padding: "0 var(--space-8)",
-            borderRadius: "var(--radius-full)",
-            display: "inline-flex",
-            alignItems: "center",
-            justifyContent: "center",
-            gap: "var(--space-3)",
-            cursor: "pointer",
-            fontWeight: 700,
-            background: "linear-gradient(135deg, var(--accent-pink) 0%, var(--accent-pink-hover) 100%)",
-            color: "var(--text-inverse)",
-            boxShadow: "0 8px 24px rgba(180, 150, 195, 0.3)",
-            textDecoration: "none",
-            transition: "transform var(--duration-normal), box-shadow var(--duration-normal)"
-          }}>
+        <div className="hero-actions">
+          <a href="/?view=aktualno" className="btn-clean btn-clean-primary">
             Preberi najnovejše
-            <svg className="icon" viewBox="0 0 24 24" style={{ width: "20px", height: "20px", fill: "none", stroke: "currentColor", strokeWidth: 2, strokeLinecap: "round", strokeLinejoin: "round" }}><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            <svg className="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
-          <a href="/?view=dogodki" className="btn btn-secondary btn-lg" style={{
-            minHeight: "52px",
-            padding: "0 var(--space-8)",
-            borderRadius: "var(--radius-full)",
-            display: "inline-flex",
-            alignItems: "center",
-            justifyContent: "center",
-            gap: "var(--space-3)",
-            cursor: "pointer",
-            fontWeight: 700,
-            background: "rgba(180, 150, 195, 0.12)",
-            border: "1px solid rgba(180, 150, 195, 0.2)",
-            color: "var(--text-primary)",
-            textDecoration: "none",
-            transition: "all var(--duration-normal)"
-          }}>
+          <a href="/?view=dogodki" className="btn-clean btn-clean-secondary">
             Kaj se dogaja?
-            <svg className="icon" viewBox="0 0 24 24" style={{ width: "20px", height: "20px", fill: "none", stroke: "currentColor", strokeWidth: 2, strokeLinecap: "round", strokeLinejoin: "round" }}><path d="M8 7v10M12 7v10M16 7v10"/></svg>
+            <svg className="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M8 7v10M12 7v10M16 7v10"/></svg>
           </a>
         </div>
       </div>
 
       {/* Scroll indicator */}
-      <div style={{
-        position: "absolute",
-        bottom: "var(--space-10)",
-        left: "50%",
-        transform: "translateX(-50%)",
-        display: "flex",
-        flexDirection: "column",
-        alignItems: "center",
-        gap: "var(--space-3)",
-        color: "var(--text-muted)",
-        fontSize: "var(--text-xs)",
-        letterSpacing: "var(--tracking-widest)",
-        textTransform: "uppercase",
-        opacity: 0.6
-      }}>
+      <div className="scroll-indicator" aria-hidden="true">
         <span>Scroll to Explore</span>
-        <div style={{
-          width: "1px",
-          height: "48px",
-          background: "linear-gradient(180deg, transparent, var(--accent-pink), transparent)",
-          animation: "scroll-line 2s ease-in-out infinite"
-        }} />
+        <div className="scroll-line" />
       </div>
     </section>
   );
@@ -222,43 +112,19 @@ function CategoryNav({ activeCategory, onCategoryChange }) {
 
 function Section({ title, children, action, actionLabel }) {
   return (
-    <section className="feed" aria-labelledby={title.toLowerCase().replace(/\s+/g, '-')} style={{ padding: "var(--space-16) 0" }}>
+    <section className="section-modern" aria-labelledby={title.toLowerCase().replace(/\s+/g, '-')}>
       <div className="container-prose">
-        <header className="section-heading" style={{
-          display: "flex",
-          justifyContent: "space-between",
-          alignItems: "flex-end",
-          marginBottom: "var(--space-10)",
-          paddingBottom: "var(--space-5)",
-          borderBottom: "1px solid var(--border-default)"
-        }}>
-          <h2 id={title.toLowerCase().replace(/\s+/g, '-')} style={{
-            margin: 0,
-            font: "700 var(--text-3xl)/var(--leading-tight) var(--font-heading)",
-            letterSpacing: "var(--tracking-tighter)",
-            color: "var(--text-primary)"
-          }}>
+        <header className="section-header-modern">
+          <h2 id={title.toLowerCase().replace(/\s+/g, '-')} className="section-title-modern">
             {title}
           </h2>
           {action && (
-            <a href={action} style={{
-              color: "var(--accent-blue)",
-              textDecoration: "underline",
-              textUnderlineOffset: "3px",
-              fontSize: "var(--text-sm)",
-              fontWeight: 600
-            }}>
+            <a href={action} className="section-link-modern">
               {actionLabel || "Poglej vse"}
             </a>
           )}
         </header>
-        <div style={{
-          background: "var(--bg-card)",
-          border: "1px solid var(--border-default)",
-          borderRadius: "var(--radius-lg)",
-          padding: "var(--space-8)",
-          boxShadow: "var(--shadow-soft)"
-        }}>
+        <div className="card-clean">
           {children}
         </div>
       </div>
@@ -309,49 +175,30 @@ function App() {
 
   return (
     <div className="app bl-media" style={{ minHeight: "100vh", display: "flex", flexDirection: "column", background: "var(--bg-base)" }}>
-      <header className="site-header" role="banner" style={{
-        height: "72px",
-        padding: "0 var(--space-6)",
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "space-between",
-        borderBottom: "1px solid var(--border-default)",
-        background: "rgba(253, 251, 247, 0.95)",
-        backdropFilter: "blur(20px)",
-        position: "sticky",
-        top: 0,
-        zIndex: "var(--z-sticky)",
-        boxShadow: "var(--shadow-soft)"
-      }}>
-        <div className="container" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: "100%" }}>
-          <button className="brand" onClick={handleViewHome} aria-label="Blog Lab — domov" style={{
-            border: 0,
-            background: "transparent",
-            display: "flex",
-            alignItems: "center",
-            gap: "var(--space-3)",
-            fontFamily: "var(--font-sans)",
-            fontWeight: 700,
-            fontSize: "var(--text-xl)",
-            letterSpacing: "-0.03em",
-            cursor: "pointer",
-            color: "var(--text-primary)"
-          }}>
-            <span className="brand-word">blog <span style={{ color: "var(--accent-pink)" }}>lab</span></span>
+      <header className="navbar-clean" role="banner">
+        <div className="container">
+          <button className="navbar-brand" onClick={handleViewHome} aria-label="Blog Lab — domov">
+            blog <span>lab</span>
           </button>
 
-          <nav className="desktop-nav" style={{ display: "flex", gap: "var(--space-2)", alignItems: "center" }}>
+          <nav className="navbar-nav desktop-nav" style={{ display: "flex", gap: "var(--space-1)", alignItems: "center" }}>
             {CATEGORIES.map((cat) => (
               <button
                 key={cat.slug}
-                className={`nav-btn ${activeCategory === cat.slug ? "active" : ""}`}
+                className={`nav-link ${activeCategory === cat.slug ? "active" : ""}`}
                 onClick={() => handleCategoryChange(cat.slug)}
                 style={{
-                  border: 0,
-                  background: activeCategory === cat.slug ? "var(--accent-pink)" : "transparent",
-                  color: activeCategory === cat.slug ? "var(--text-inverse)" : "var(--text-secondary)",
                   padding: "var(--space-2) var(--space-4)",
                   borderRadius: "var(--radius-full)",
+                  fontWeight: 600,
+                  fontSize: "var(--text-sm)",
+                  color: "var(--text-secondary)",
+                  textDecoration: "none",
+                  transition: "all var(--duration-fast)",
+                  border: "1px solid transparent",
+                  background: activeCategory === cat.slug ? "var(--accent-pink-light)" : "transparent",
+                  color: activeCategory === cat.slug ? "var(--accent-pink)" : "var(--text-secondary)",
+                  borderColor: activeCategory === cat.slug ? "rgba(180, 150, 195, 0.2)" : "transparent",
                   cursor: "pointer",
                   fontWeight: 600,
                   fontSize: "var(--text-sm)",
@@ -429,13 +276,8 @@ function App() {
         )}
 
         {view === "dogodki" && (
-          <div className="container bl-calendar-page" style={{ padding: "var(--space-6) var(--space-10) var(--space-20)" }}>
-            <h1 className="page-title" style={{
-              margin: "var(--space-4) 0 var(--space-2)",
-              font: "700 var(--text-4xl)/var(--leading-tight) var(--font-heading)",
-              letterSpacing: "var(--tracking-tight)",
-              color: "var(--text-primary)"
-            }}>
+          <div className="container-prose" style={{ padding: "var(--space-6) var(--space-10) var(--space-20)" }}>
+            <h1 className="section-title-modern" style={{ margin: "var(--space-4) 0 var(--space-2)", font: "700 var(--text-4xl)/var(--leading-tight) var(--font-heading)", letterSpacing: "var(--tracking-tight)", color: "var(--text-primary)" }}>
               Koledar dogodkov
             </h1>
             <p style={{ color: "var(--text-secondary)", marginBottom: "var(--space-6)" }}>
@@ -447,7 +289,7 @@ function App() {
 
         {view === "category" && (
           <>
-            <div className="container" style={{ padding: "var(--space-6) var(--space-10) 0" }}>
+            <div className="container-prose" style={{ padding: "var(--space-6) var(--space-10) 0" }}>
               <button className="back" onClick={handleViewHome} style={{
                 border: "none",
                 background: "transparent",
@@ -463,12 +305,7 @@ function App() {
                 <svg className="icon" viewBox="0 0 24 24" style={{ width: "18px", height: "18px", fill: "none", stroke: "currentColor", strokeWidth: 1.8, strokeLinecap: "round", strokeLinejoin: "round" }}><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
                 Nazaj na domov
               </button>
-              <h1 className="page-title" style={{
-                margin: "var(--space-4) 0 var(--space-2)",
-                font: "700 var(--text-4xl)/var(--leading-tight) var(--font-heading)",
-                letterSpacing: "var(--tracking-tight)",
-                color: "var(--text-primary)"
-              }}>
+              <h1 className="section-title-modern" style={{ margin: "var(--space-4) 0 var(--space-2)", font: "700 var(--text-4xl)/var(--leading-tight) var(--font-heading)", letterSpacing: "var(--tracking-tight)", color: "var(--text-primary)" }}>
                 {CATEGORIES.find(c => c.slug === activeCategory)?.label || activeCategory}
               </h1>
             </div>
@@ -509,10 +346,10 @@ function App() {
       {/* Sticky CTA Bar on Article Pages */}
       {view === "article" && articleId && (
         <div className="cta-bar" role="complementary" aria-label="Article actions">
-          <a href="/?view=dogodki" className="btn btn-secondary btn-lg">
+          <a href="/?view=dogodki" className="btn-clean btn-clean-secondary btn-clean" style={{ minHeight: "52px", padding: "0 var(--space-8)", fontSize: "var(--text-sm)" }}>
             📅 Prijavi se na dogodek
           </a>
-          <a href="mailto:urednistvo@bloglab.eu?subject=Predlog članka - {encodeURIComponent(article?.title || '')}" className="btn btn-primary btn-lg">
+          <a href="mailto:urednistvo@bloglab.eu?subject=Predlog članka - {encodeURIComponent(article?.title || '')}" className="btn-clean btn-clean-primary btn-clean" style={{ minHeight: "52px", padding: "0 var(--space-8)", fontSize: "var(--text-sm)" }}>
             ✍️ Prijavi delo
           </a>
         </div>
@@ -591,15 +428,7 @@ function ArticleDetail({ articleId, onClose }) {
       }}>
         <h1 style={{ font: "700 var(--text-3xl)/var(--leading-tight) var(--font-heading)", marginBottom: "var(--space-4)", color: "var(--text-primary)" }}>Članek ni najden</h1>
         <p style={{ color: "var(--text-secondary)", marginBottom: "var(--space-6)" }}>{error || "Članek z ID " + articleId + " ne obstaja."}</p>
-        <button onClick={onClose} className="btn btn-primary" style={{
-          background: "var(--accent-pink)",
-          color: "var(--text-inverse)",
-          border: "none",
-          padding: "var(--space-3) var(--space-6)",
-          borderRadius: "var(--radius-md)",
-          fontWeight: 700,
-          cursor: "pointer"
-        }}>Nazaj na domov</button>
+        <button onClick={onClose} className="btn-clean btn-clean-primary" style={{ padding: "var(--space-3) var(--space-6)", borderRadius: "var(--radius-md)", fontWeight: 700, cursor: "pointer" }}>Nazaj na domov</button>
       </div>
     );
   }
@@ -815,7 +644,7 @@ function ArticleDetail({ articleId, onClose }) {
             </p>
           </div>
           <div
-            className="article-body prose"
+            className="article-body prose-modern"
             style={{
               color: "var(--text-primary)",
               font: "400 var(--text-base)/1.65 var(--font-heading)",
@@ -832,13 +661,7 @@ function ArticleDetail({ articleId, onClose }) {
           gap: "var(--space-4)",
           order: 2
         }}>
-          <div className="article-side-card" style={{
-            padding: "var(--space-6)",
-            border: "1px solid var(--border-default)",
-            borderRadius: "var(--radius-xl)",
-            background: "var(--bg-card)",
-            boxShadow: "var(--shadow-soft)"
-          }}>
+          <div className="card-clean">
             <h3 style={{ margin: "0 0 var(--space-4)", font: "700 var(--text-lg) var(--font-heading)", color: "var(--text-primary)" }}>V članku</h3>
             <ol style={{ margin: "var(--space-4) 0 0", paddingLeft: "var(--space-5)", color: "var(--text-primary)" }}>
               <li style={{ margin: "0 0 var(--space-3)", lineHeight: "var(--leading-normal)", fontSize: "var(--text-sm)" }}>Uvod in kontekst</li>
@@ -847,13 +670,7 @@ function ArticleDetail({ articleId, onClose }) {
               <li style={{ margin: "0", lineHeight: "var(--leading-normal)", fontSize: "var(--text-sm)" }}>Viri in nadaljnje branje</li>
             </ol>
           </div>
-          <div className="article-side-card muted-card" style={{
-            padding: "var(--space-6)",
-            border: "1px solid var(--border-default)",
-            borderRadius: "var(--radius-xl)",
-            background: "var(--bg-muted)",
-            boxShadow: "var(--shadow-soft)"
-          }}>
+          <div className="card-clean" style={{ background: "var(--bg-muted)" }}>
             <p style={{ margin: "0 0 var(--space-3)", color: "var(--text-muted)", lineHeight: "var(--leading-relaxed)", fontSize: "var(--text-sm)" }}>
               <strong style={{ color: "var(--text-primary)" }}>Objavljeno:</strong> {formatDate(article.createdAt)}
             </p>
@@ -869,15 +686,7 @@ function ArticleDetail({ articleId, onClose }) {
 
       {article.sources && article.sources.length > 0 && (
         <section className="article-sources" style={{ maxWidth: "900px", margin: "var(--space-14) auto 0" }}>
-          <div className="sources-surface" style={{
-            position: "relative",
-            overflow: "hidden",
-            padding: "clamp(var(--space-6), 4vw, var(--space-10))",
-            border: "1px solid var(--border-default)",
-            borderRadius: "var(--radius-xl)",
-            background: "var(--bg-card)",
-            boxShadow: "var(--shadow-soft)"
-          }}>
+          <div className="card-clean" style={{ maxWidth: "900px", margin: "var(--space-14) auto 0" }}>
             <div className="sources-heading" style={{ marginBottom: "var(--space-5)" }}>
               <h2 style={{
                 margin: "var(--space-2) 0 var(--space-2)",
@@ -959,15 +768,7 @@ function ArticleDetail({ articleId, onClose }) {
         fontSize: "var(--text-sm)"
       }}>
         <span>Objavljeno: {formatDate(article.createdAt)}</span>
-        <button onClick={onClose} className="btn btn-secondary" style={{
-          background: "var(--bg-card)",
-          border: "1px solid var(--border-default)",
-          color: "var(--text-primary)",
-          padding: "var(--space-2) var(--space-4)",
-          borderRadius: "var(--radius-md)",
-          fontWeight: 700,
-          cursor: "pointer"
-        }}>Nazaj na seznam</button>
+        <button onClick={onClose} className="btn-clean btn-clean-secondary" style={{ padding: "var(--space-2) var(--space-4)", borderRadius: "var(--radius-md)", fontWeight: 700, cursor: "pointer" }}>Nazaj na seznam</button>
       </footer>
     </article>
   );
