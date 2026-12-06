@@ -213,9 +213,10 @@ jobs:
           URL="https://bloglab.eu/"
           for attempt in {1..24}; do
             echo "Pages probe $attempt/24"
-            body="$(curl -LfsS --max-time 20 "$URL" || true)"
-            if grep -Fq 'Blog Lab' <<<"$body"; then
-              echo "Public Blog Lab is reachable on the production domain."
+            if timeout 25 google-chrome --headless --disable-gpu --no-sandbox --virtual-time-budget=5000 --dump-dom "$URL" > "$RUNNER_TEMP/public-dom.html" &&
+               grep -Fq 'class="wordmark">blog lab</span>' "$RUNNER_TEMP/public-dom.html" &&
+               grep -Fq 'id="bl-events-heading"' "$RUNNER_TEMP/public-dom.html"; then
+              echo "The public homepage rendered its masthead and calendar."
               exit 0
             fi
             sleep 10
