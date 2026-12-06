@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-06T14:40:11+01:00",
+  "updatedAt": "2026-12-06T17:12:45+01:00",
   "status": "partial",
   "sourcesChecked": [
     "Kino Šiška",
-    "Gala Hala",
     "Klub K4",
     "Cirkus Klub"
   ],
   "sourcesFailed": [
-    "Visit Ljubljana: HTTPError"
+    "Visit Ljubljana: HTTPError",
+    "Gala Hala: HTTPError"
   ],
   "items": [
     {
