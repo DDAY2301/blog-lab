@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-06T13:37:00+01:00",
-  "loop_count": 11669,
+  "updated_at": "2026-12-06T13:38:57+01:00",
+  "loop_count": 11670,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-06T13:36:39+01:00",
+      "last_learning_run": "2026-12-06T13:38:37+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 174484,
-          "last_seen": "2026-12-06T13:36:39+01:00",
+          "seen": 174491,
+          "last_seen": "2026-12-06T13:38:37+01:00",
           "last_title": "Pozor, vozniki: Danes bodo zaradi kolesarske dirke veljale obsežne zapore cest - Delo.si",
           "last_provider": "google-news-si",
-          "published": 721530,
+          "published": 721594,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-06T13:36:49+01:00",
+      "last_learning_run": "2026-12-06T13:38:47+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 233211,
-          "last_seen": "2026-12-06T13:36:49+01:00",
+          "seen": 233227,
+          "last_seen": "2026-12-06T13:38:47+01:00",
           "last_title": "Po Janši, ki noče feministične zunanje politike, se je s kritiko na njegov račun oglasila predsednica Pirc Musar - Info360",
           "last_provider": "google-news-si",
-          "published": 789054,
+          "published": 789124,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-06T13:37:00+01:00",
+      "last_learning_run": "2026-12-06T13:38:57+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -580,12 +580,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
-          "seen": 261152,
-          "last_seen": "2026-12-06T13:37:00+01:00",
-          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
-          "last_provider": "google-news-global",
-          "published": 422046,
+          "score": 2.506,
+          "seen": 261173,
+          "last_seen": "2026-12-06T13:38:57+01:00",
+          "last_title": "Policija razkrila dramatične podrobnosti nesreče v predoru Pletovarje: Tovornjak odbil vozilo še v druga dva - Žurnal24",
+          "last_provider": "google-news-si",
+          "published": 422071,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -649,15 +649,12 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 12,
+      "current_source_count": 21,
       "example_titles": {
         "news.google.com": [
-          "SLOVENIJA DANES ODLOČA O INTERVENTNEM ZAKONU: Volišča odprta do 19. ure, prvi izidi uro pozneje - Regional Obala",
-          "Janša, Stevanovič in Pirc Musarjeva s sporočilom ob oddaji referendumskega glasu - Siol.net",
-          "REFERENDUM V ŽIVO: Slovenija odloča, spremljajte udeležbo in rezultate - NaDlani.si"
-        ],
-        "my.clevelandclinic.org": [
-          "Is COVID Still Here?"
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
+          "Slovenska glasbenica ostro nad aktualno oblast: \"Ne vem, ali naj temu rečem ironija, paradoks ali vzporedni svet\" - Večer"
         ]
       }
     }
