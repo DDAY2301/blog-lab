@@ -40,6 +40,7 @@ export default function ArticleCard({ article, featured = false }) {
               alt={stripTags(image.alt) || "Ilustrativna fotografija"}
               loading={featured ? "eager" : "lazy"}
               decoding="async"
+              fetchPriority={featured ? "high" : "auto"}
               onError={() => setFailed(true)}
               style={{
                 width: "100%",
@@ -112,11 +113,39 @@ export default function ArticleCard({ article, featured = false }) {
         }}>
           {article.excerpt}
         </p>
+
+        {/* CTA Buttons */}
+        <div style={{
+          marginTop: "auto",
+          paddingTop: "var(--space-4)",
+          borderTop: "1px solid var(--color-border)",
+          display: "flex",
+          flexWrap: "wrap",
+          gap: "var(--space-3)"
+        }}>
+          <a
+            href={href}
+            className="btn btn-primary"
+            style={{ flex: 1, minWidth: "140px", textAlign: "center" }}
+            aria-label={`Preberi članek: ${article.title}`}
+          >
+            Preberi članek
+          </a>
+          <a
+            href={`mailto:urednistvo@bloglab.eu?subject=Predlog: ${encodeURIComponent(article.title)}`}
+            className="btn btn-secondary"
+            style={{ flex: 1, minWidth: "140px", textAlign: "center" }}
+            aria-label={`Predlagaj spremembo: ${article.title}`}
+          >
+            Predlagaj
+          </a>
+        </div>
+
         <a
           className="bl-story-link"
           href={href}
           style={{
-            marginTop: "auto",
+            marginTop: "var(--space-4)",
             paddingTop: "var(--space-4)",
             borderTop: "1px solid var(--color-border)",
             display: "inline-flex",
@@ -131,7 +160,7 @@ export default function ArticleCard({ article, featured = false }) {
           onMouseEnter={e => e.currentTarget.style.gap = "var(--space-3)"}
           onMouseLeave={e => e.currentTarget.style.gap = "var(--space-2)"}
         >
-          Preberi članek
+          Podrobneje
           <span aria-hidden="true" style={{ transition: "transform var(--duration-fast)" }}>→</span>
         </a>
       </div>

@@ -6,13 +6,7 @@ import ArticleList from "./components/ArticleList";
 import { loadArticles } from "./article-data";
 import EventCalendar from "./components/EventCalendar";
 import PrivateTerminalAccess from "./PrivateTerminalAccess.jsx";
-import "./design-tokens.css";
-import "./styles.css";
-import "./production.css";
-import "./language-tools.css";
-import "./product-platform.css";
-import "./editorial-theme.css";
-import "./media-v2.css";
+import "./tailwind.css";
 
 const CATEGORIES = [
   { slug: "aktualno", label: "Aktualno", icon: "📰" },
@@ -418,6 +412,24 @@ function App() {
         </div>
         <span>© 2026 BlogLab.eu — Vse pravice pridržane</span>
       </footer>
+
+      {/* Cookie Banner (GDPR) */}
+      <CookieBanner />
+
+      {/* Sticky CTA Bar on Article Pages */}
+      {view === "article" && articleId && (
+        <div className="cta-bar" role="complementary" aria-label="Article actions">
+          <a href="/?view=dogodki" className="btn btn-secondary btn-lg">
+            📅 Prijavi se na dogodek
+          </a>
+          <a href="mailto:urednistvo@bloglab.eu?subject=Predlog članka - {encodeURIComponent(article?.title || '')}" className="btn btn-primary btn-lg">
+            ✍️ Prijavi delo
+          </a>
+        </div>
+      )}
+
+      {/* Contact Editor Widget */}
+      <ContactEditorWidget />
 
       <PrivateTerminalAccess />
     </div>
@@ -869,6 +881,128 @@ function ArticleDetail({ articleId, onClose }) {
         }}>Nazaj na seznam</button>
       </footer>
     </article>
+  );
+}
+
+// Cookie Banner Component (GDPR)
+function CookieBanner() {
+  const [show, setShow] = useState(false);
+  const [consent, setConsent] = useState(null);
+
+  useEffect(() => {
+    const saved = localStorage.getItem('cookie-consent');
+    if (!saved) {
+      setShow(true);
+    } else {
+      setConsent(saved);
+    }
+  }, []);
+
+  const handleAccept = (type) => {
+    localStorage.setItem('cookie-consent', type);
+    setConsent(type);
+    setShow(false);
+  };
+
+  if (!show) return null;
+
+  return (
+    <div className="cookie-banner" role="dialog" aria-label="Cookie consent" aria-describedby="cookie-desc">
+      <div className="cookie-banner__content">
+        <p id="cookie-desc" className="cookie-banner__text">
+          Uporabljamo piškotke za izboljšanje vašega doživljanja, analitiko in personalizacijo vsebin.
+          Z klikom na "Sprejmi vse" se strinjate z uporabo vseh piškotkov.
+          <a href="/zasebnost" className="cookie-banner__link">Preberite več</a>
+        </p>
+        <div className="cookie-banner__actions">
+          <button
+            className="cookie-banner__btn cookie-banner__btn--reject"
+            onClick={() => handleAccept('reject')}
+            aria-label="Zavrni vse piškotke"
+          >
+            Zavrni
+          </button>
+          <button
+            className="cookie-banner__btn cookie-banner__btn--settings"
+            onClick={() => handleAccept('settings')}
+            aria-label="Nastavitve piškotkov"
+          >
+            Nastavitve
+          </button>
+          <button
+            className="cookie-banner__btn cookie-banner__btn--accept"
+            onClick={() => handleAccept('accept')}
+            aria-label="Sprejmi vse piškotke"
+          >
+            Sprejmi vse
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+// Contact Editor Widget
+function ContactEditorWidget() {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <div className="contact-editor-widget" role="region" aria-label="Contact editor">
+      <button
+        className="contact-editor-widget__trigger"
+        onClick={() => setOpen(!open)}
+        aria-expanded={open}
+        aria-controls="contact-editor-panel"
+        aria-label={open ? "Zapri kontakt urejavo" : "Odpri kontakt urejavo"}
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+        {open ? "Zapri" : "Kontaktiraj urejavo"}
+      </button>
+      <div id="contact-editor-panel" className={`contact-editor-widget__panel ${open ? 'open' : ''}`} role="dialog" aria-label="Kontaktiraj urejavo">
+        <button className="contact-editor-widget__close" onClick={() => setOpen(false)} aria-label="Zapri">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+        <h3 className="contact-editor-widget__title">Kontaktiraj urejavo</h3>
+        <p className="contact-editor-widget__description">
+          Imate vprašanje, predlog ali želite objaviti prispevek? Urejništvo vam odgovori v 24 urah.
+        </p>
+        <div className="contact-editor-widget__actions">
+          <a
+            href="mailto:urednistvo@bloglab.eu"
+            className="contact-editor-widget__action"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg className="contact-editor-widget__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span>E-pošta: urednistvo@bloglab.eu</span>
+          </a>
+          <a
+            href="tel:+38612345678"
+            className="contact-editor-widget__action"
+          >
+            <svg className="contact-editor-widget__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+            </svg>
+            <span>Telefon: +386 1 234 56 78</span>
+          </a>
+          <a
+            href="/kontakt"
+            className="contact-editor-widget__action"
+          >
+            <svg className="contact-editor-widget__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>Obrazec za kontakt</span>
+          </a>
+        </div>
+      </div>
+    </div>
   );
 }
 
