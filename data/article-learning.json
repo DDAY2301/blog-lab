@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-06T15:54:37+01:00",
-  "loop_count": 11761,
+  "updated_at": "2026-12-06T15:55:32+01:00",
+  "loop_count": 11762,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-06T15:54:12+01:00",
+      "last_learning_run": "2026-12-06T15:55:03+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 175172,
-          "last_seen": "2026-12-06T15:54:12+01:00",
+          "seen": 175180,
+          "last_seen": "2026-12-06T15:55:03+01:00",
           "last_title": "Danes na olimpijskih igrah (14. februar): skakalci v boj za drugo zlato odličje - Delo.si",
           "last_provider": "google-news-si",
-          "published": 727418,
+          "published": 727482,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-06T15:54:27+01:00",
+      "last_learning_run": "2026-12-06T15:55:13+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 234709,
-          "last_seen": "2026-12-06T15:54:27+01:00",
-          "last_title": "[Video] Lojze Peterle: Nikoli nismo mislili na plan B (Slo 35 let, 5. 7. 2026) - Domovina.je",
+          "seen": 234726,
+          "last_seen": "2026-12-06T15:55:13+01:00",
+          "last_title": "Po Janši, ki noče feministične zunanje politike, se je s kritiko na njegov račun oglasila predsednica Pirc Musar - Info360",
           "last_provider": "google-news-si",
-          "published": 795494,
+          "published": 795564,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-06T15:54:37+01:00",
+      "last_learning_run": "2026-12-06T15:55:32+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -581,11 +581,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 263074,
-          "last_seen": "2026-12-06T15:54:37+01:00",
-          "last_title": "Od propada do ponosa Slovenije: čez mitnico je šlo vse, od soli do žafrana - Dnevnik",
+          "seen": 263096,
+          "last_seen": "2026-12-06T15:55:32+01:00",
+          "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
           "last_provider": "google-news-si",
-          "published": 424346,
+          "published": 424371,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -649,27 +649,18 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 20,
+      "current_source_count": 22,
       "example_titles": {
         "news.google.com": [
+          "(AKTUALNO) Še danes v prodaji 36. št. revije Demokracija: 30 let Demokracije, ki udejanja pravico vedeti več! Načrt za demografsko obnovo sl",
           "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Slovenska glasbenica ostro nad aktualno oblast: \"Ne vem, ali naj temu rečem ironija, paradoks ali vzporedni svet\" - Večer"
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
         ]
       }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261206-152952.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
-    },
     {
       "file": "fallback-failed-20261206-153139.json",
       "category": "kolesarstvo",
@@ -744,6 +735,15 @@
     },
     {
       "file": "fallback-failed-20261206-155104.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
+    },
+    {
+      "file": "fallback-failed-20261206-155423.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
