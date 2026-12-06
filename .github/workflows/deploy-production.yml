@@ -5,30 +5,45 @@ on:
     branches: [main]
 
 jobs:
-  deploy:
+  deploy-production:
     runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
 
-      - name: Setup Node
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
           cache: 'npm'
 
-      - name: Install dependencies
+      - name: Install Dependencies
         run: npm ci
 
-      - name: Build production
+      - name: Run Build
         run: npm run build
 
-      - name: Deploy to server
+      - name: Upload Build Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: production-build
+          path: dist/
+          retention-days: 7
+
+      - name: Deploy to Server
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         env:
           DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
           DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
           DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
           DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
         run: |
+          if [ -z "$DEPLOY_KEY" ] || [ -z "$DEPLOY_USER" ] || [ -z "$DEPLOY_HOST" ] || [ -z "$DEPLOY_PATH" ]; then
+            echo "::warning:: Deployment secrets not configured. Skipping server deployment."
+            echo "Uploaded build artifact for manual deployment."
+            exit 0
+          fi
           # Install sshpass for passwordless deploy
           sudo apt-get update && sudo apt-get install -y sshpass rsync
 
