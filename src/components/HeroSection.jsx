@@ -1,7 +1,5 @@
 "use client";
 
-import { useState, useEffect } from "react";
-
 export default function HeroSection({
   title = "Tvoj dan. <em>Tvoje zgodbe.</em>",
   subtitle = "Od svežih novic do koncertov in izletov. Manj šuma, več zanimivih zgodb — na enem mestu.",
@@ -9,33 +7,6 @@ export default function HeroSection({
   secondaryCTA = { label: "Kaj se dogaja?", href: "/?view=dogodki" },
   showScrollIndicator = true,
 }) {
-  const [theme, setTheme] = useState('auto');
-
-  useEffect(() => {
-    const saved = localStorage.getItem('theme') || 'auto';
-    setTheme(saved);
-    applyTheme(saved);
-  }, []);
-
-  const applyTheme = (t) => {
-    const root = document.documentElement;
-    if (t === 'dark') root.classList.add('dark');
-    else if (t === 'light') root.classList.remove('dark');
-    else {
-      if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        root.classList.add('dark');
-      } else {
-        root.classList.remove('dark');
-      }
-    }
-  };
-
-  const handleThemeChange = (t) => {
-    setTheme(t);
-    localStorage.setItem('theme', t);
-    applyTheme(t);
-  };
-
   return (
     <>
       {/* Banner wrapper - Fuwari-inspired overlap */}

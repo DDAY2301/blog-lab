@@ -3,12 +3,12 @@
 import { useState, useEffect } from "react";
 
 const CATEGORIES = [
-  { slug: "aktualno", label: "Aktualno", icon: "📰" },
-  { slug: "kultura", label: "Kultura", icon: "🏛️" },
-  { slug: "zabava", label: "Zabava", icon: "🎭" },
-  { slug: "sport", label: "Šport", icon: "⚽" },
-  { slug: "weekend", label: "Weekend", icon: "🍷" },
-  { slug: "dogodki", label: "Koledar", icon: "🎪" },
+  { slug: "aktualno", label: "Aktualno" },
+  { slug: "kultura", label: "Kultura" },
+  { slug: "zabava", label: "Zabava" },
+  { slug: "sport", label: "Šport" },
+  { slug: "weekend", label: "Weekend" },
+  { slug: "dogodki", label: "Koledar" },
 ];
 
 function ThemeToggle() {
@@ -69,53 +69,77 @@ function ThemeToggle() {
   );
 }
 
+function LoginButton({ onClick }) {
+  return (
+    <button
+      className="header-login-btn"
+      onClick={onClick}
+      aria-label="Prijava v terminal"
+    >
+      Prijava
+    </button>
+  );
+}
+
+function ProfileIcon() {
+  return (
+    <button
+      className="header-profile-btn"
+      aria-label="Uporabniški profil"
+      aria-expanded="false"
+    >
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+        <circle cx="12" cy="7" r="4"></circle>
+      </svg>
+    </button>
+  );
+}
+
 export default function HeaderNav({
   activeCategory = "all",
   onCategoryChange,
   onHomeClick,
+  onLoginClick,
   showThemeToggle = true,
 }) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <header className="navbar-clean" role="banner">
-      <div className="container navbar-inner">
+    <header className="nordpass-header" role="banner">
+      <div className="container header-inner">
+        {/* Logo - Left */}
         <button
-          className="navbar-brand"
+          className="header-logo"
           onClick={onHomeClick}
           aria-label="Blog Lab — domov"
         >
           blog <span>lab</span>
         </button>
 
-        <nav className="navbar-nav desktop-nav" aria-label="Glavna navigacija">
+        {/* Navigation - Center */}
+        <nav className="header-nav" aria-label="Glavna navigacija">
           {CATEGORIES.map((cat) => (
-            <button
+            <a
               key={cat.slug}
-              className={`nav-link ${activeCategory === cat.slug ? "active" : ""}`}
-              onClick={() => onCategoryChange(cat.slug)}
-              aria-pressed={activeCategory === cat.slug}
+              href={`/?view=${cat.slug}`}
+              className={`header-nav-link ${activeCategory === cat.slug ? "active" : ""}`}
+              aria-current={activeCategory === cat.slug ? "page" : undefined}
+              onClick={(e) => {
+                e.preventDefault();
+                onCategoryChange(cat.slug);
+              }}
             >
               {cat.label}
-            </button>
+            </a>
           ))}
-          {showThemeToggle && <ThemeToggle />}
         </nav>
 
-        <div className="mobile-nav-controls">
-          <select
-            value={activeCategory}
-            onChange={(e) => onCategoryChange(e.target.value)}
-            className="mobile-category-select"
-            aria-label="Izberi kategorijo"
-          >
-            <option value="all">Vse kategorije</option>
-            {CATEGORIES.map((cat) => (
-              <option key={cat.slug} value={cat.slug}>{cat.label}</option>
-            ))}
-          </select>
-
+        {/* Actions - Right */}
+        <div className="header-actions">
           {showThemeToggle && <ThemeToggle />}
+          <LoginButton onClick={onLoginClick} />
+          <ProfileIcon />
 
           <button
             className="mobile-menu-toggle"
@@ -136,27 +160,29 @@ export default function HeaderNav({
             </svg>
           </button>
         </div>
-
-        {mobileMenuOpen && (
-          <div id="mobile-menu" className="mobile-menu-panel">
-            <nav className="mobile-nav">
-              {CATEGORIES.map((cat) => (
-                <button
-                  key={cat.slug}
-                  className={`mobile-nav-link ${activeCategory === cat.slug ? "active" : ""}`}
-                  onClick={() => {
-                    onCategoryChange(cat.slug);
-                    setMobileMenuOpen(false);
-                  }}
-                  aria-pressed={activeCategory === cat.slug}
-                >
-                  {cat.icon} {cat.label}
-                </button>
-              ))}
-            </nav>
-          </div>
-        )}
       </div>
+
+      {mobileMenuOpen && (
+        <div id="mobile-menu" className="mobile-menu-panel">
+          <nav className="mobile-nav">
+            {CATEGORIES.map((cat) => (
+              <a
+                key={cat.slug}
+                href={`/?view=${cat.slug}`}
+                className={`mobile-nav-link ${activeCategory === cat.slug ? "active" : ""}`}
+                onClick={(e) => {
+                  e.preventDefault();
+                  onCategoryChange(cat.slug);
+                  setMobileMenuOpen(false);
+                }}
+                aria-current={activeCategory === cat.slug ? "page" : undefined}
+              >
+                {cat.label}
+              </a>
+            ))}
+          </nav>
+        </div>
+      )}
     </header>
   );
 }
