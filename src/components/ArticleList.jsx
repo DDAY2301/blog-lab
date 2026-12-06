@@ -41,17 +41,13 @@ export default function ArticleList({ limit = 20, category = null, featured = fa
   const rest = lead ? filtered.filter(a => a.id !== lead.id) : filtered;
 
   if (loading) return <p className="bl-feed-status" role="status">Pripravljamo pregled člankov …</p>;
-  if (error) return <div className="bl-feed-status" role="status"><p>Članki trenutno niso dosegljivi.</p><button className="secondary small" onClick={() => setAttempt(n => n + 1)}>Poskusi znova</button></div>;
+  if (error) return <div className="bl-feed-status" role="status"><p>Članki trenutno niso dosegljivi.</p><button className="btn btn-secondary btn-sm" onClick={() => setAttempt(n => n + 1)}>Poskusi znova</button></div>;
   if (!filtered.length) return <p className="bl-feed-status">V tej rubriki trenutno ni objavljenih člankov.</p>;
 
   return (
     <div className="bl-article-list">
       {featured && lead && <ArticleCard article={lead} featured />}
-      <div className="bl-article-grid" style={{
-        display: "grid",
-        gridTemplateColumns: "repeat(auto-fill, minmax(320px, 1fr))",
-        gap: "var(--space-6)"
-      }}>
+      <div className="bl-article-grid">
         {rest.map(article => <ArticleCard key={article.id} article={article} />)}
       </div>
     </div>
