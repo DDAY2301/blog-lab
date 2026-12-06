@@ -23,22 +23,21 @@ const PUBLIC_WRITE_LOCK_NOTICE = "Javno pisanje in lokalno objavljanje sta zakle
 function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-title" style={{
-      minHeight: "100vh",
+      minHeight: "80vh",
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
       position: "relative",
       overflow: "hidden",
-      background: "linear-gradient(180deg, var(--color-bg-dark) 0%, var(--color-ink) 50%, var(--color-ink-soft) 100%)"
+      background: "linear-gradient(180deg, var(--bg-base) 0%, var(--bg-muted) 100%)"
     }}>
-      {/* Subtle atmospheric background */}
+      {/* Subtle gradient accent */}
       <div style={{
         position: "absolute",
         inset: 0,
         background:
-          "radial-gradient(ellipse 80% 60% at 50% 20%, rgba(201, 168, 76, 0.06) 0%, transparent 60%)," +
-          "radial-gradient(ellipse 60% 40% at 80% 80%, rgba(184, 124, 76, 0.05) 0%, transparent 50%)," +
-          "radial-gradient(ellipse 40% 30% at 10% 90%, rgba(201, 168, 76, 0.04) 0%, transparent 50%)",
+          "radial-gradient(ellipse 60% 40% at 50% 10%, rgba(180, 150, 195, 0.08) 0%, transparent 50%)," +
+          "radial-gradient(ellipse 40% 30% at 80% 90%, rgba(143, 160, 181, 0.06) 0%, transparent 40%)",
         pointerEvents: "none"
       }} />
 
@@ -47,33 +46,33 @@ function Hero() {
         position: "absolute",
         inset: 0,
         backgroundImage:
-          "linear-gradient(rgba(201, 168, 76, 0.02) 1px, transparent 1px)," +
-          "linear-gradient(90deg, rgba(201, 168, 76, 0.02) 1px, transparent 1px)",
+          "linear-gradient(rgba(180, 150, 195, 0.03) 1px, transparent 1px)," +
+          "linear-gradient(90deg, rgba(180, 150, 195, 0.03) 1px, transparent 1px)",
         backgroundSize: "80px 80px",
         maskImage: "radial-gradient(ellipse 120% 100% at 50% 50%, black 30%, transparent 80%)",
         pointerEvents: "none",
-        opacity: 0.5
+        opacity: 0.4
       }} />
 
-      <div className="container" style={{ position: "relative", zIndex: 1, maxWidth: "800px", paddingTop: "var(--space-24)", paddingBottom: "var(--space-24)" }}>
+      <div className="container" style={{ position: "relative", zIndex: 1, maxWidth: "800px", paddingTop: "var(--space-16)", paddingBottom: "var(--space-16)" }}>
         <div className="eyebrow" style={{
           display: "inline-flex",
           alignItems: "center",
           gap: "var(--space-2)",
           padding: "var(--space-2) var(--space-4)",
-          background: "rgba(201, 168, 76, 0.1)",
-          border: "1px solid rgba(201, 168, 76, 0.2)",
+          background: "rgba(180, 150, 195, 0.12)",
+          border: "1px solid rgba(180, 150, 195, 0.2)",
           borderRadius: "var(--radius-full)",
           width: "fit-content",
-          marginBottom: "var(--space-6)"
+          marginBottom: "var(--space-5)"
         }}>
-          <span style={{ width: "6px", height: "6px", background: "var(--color-accent)", borderRadius: "50%", boxShadow: "0 0 12px rgba(201, 168, 76, 0.5)" }} />
+          <span style={{ width: "6px", height: "6px", background: "var(--accent-pink)", borderRadius: "50%", boxShadow: "0 0 12px rgba(180, 150, 195, 0.4)" }} />
           <span style={{
             fontSize: "var(--text-xs)",
             fontWeight: 700,
             letterSpacing: "var(--tracking-widest)",
             textTransform: "uppercase",
-            color: "var(--color-accent)"
+            color: "var(--accent-pink)"
           }}>
             Blog Lab — Urejeni vsebini
           </span>
@@ -81,21 +80,21 @@ function Hero() {
 
         <h1 id="hero-title" style={{
           maxWidth: "780px",
-          margin: "var(--space-6) 0 var(--space-8)",
-          font: "800 var(--text-5xl)/var(--leading-tight) var(--font-heading)",
+          margin: "var(--space-5) 0 var(--space-7)",
+          font: "700 var(--text-5xl)/var(--leading-tight) var(--font-heading)",
           letterSpacing: "var(--tracking-tighter)",
           textWrap: "balance",
-          color: "var(--color-paper)"
+          color: "var(--text-primary)"
         }}>
-          Tvoj dan. <em style={{ color: "var(--color-accent)", fontWeight: 400 }}>Tvoje zgodbe.</em>
+          Tvoj dan. <em style={{ color: "var(--accent-pink)", fontWeight: 400 }}>Tvoje zgodbe.</em>
         </h1>
 
         <p style={{
           maxWidth: "560px",
-          margin: "0 0 var(--space-10)",
+          margin: "0 0 var(--space-8)",
           fontSize: "var(--text-xl)",
-          lineHeight: "var(--leading-relaxed)",
-          color: "var(--color-muted-foreground)",
+          lineHeight: "1.65",
+          color: "var(--text-secondary)",
           fontWeight: 400
         }}>
           Od svežih novic do koncertov in izletov. Manj šuma, več zanimivih zgodb — na enem mestu.
@@ -112,9 +111,9 @@ function Hero() {
             gap: "var(--space-3)",
             cursor: "pointer",
             fontWeight: 700,
-            background: "linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-hover) 100%)",
-            color: "var(--color-on-accent)",
-            boxShadow: "0 8px 32px rgba(236, 72, 153, 0.25)",
+            background: "linear-gradient(135deg, var(--accent-pink) 0%, var(--accent-pink-hover) 100%)",
+            color: "var(--text-inverse)",
+            boxShadow: "0 8px 24px rgba(180, 150, 195, 0.3)",
             textDecoration: "none",
             transition: "transform var(--duration-normal), box-shadow var(--duration-normal)"
           }}>
@@ -131,9 +130,9 @@ function Hero() {
             gap: "var(--space-3)",
             cursor: "pointer",
             fontWeight: 700,
-            background: "rgba(255, 255, 255, 0.06)",
-            border: "1px solid rgba(255, 255, 255, 0.12)",
-            color: "var(--color-foreground)",
+            background: "rgba(180, 150, 195, 0.12)",
+            border: "1px solid rgba(180, 150, 195, 0.2)",
+            color: "var(--text-primary)",
             textDecoration: "none",
             transition: "all var(--duration-normal)"
           }}>
@@ -153,7 +152,7 @@ function Hero() {
         flexDirection: "column",
         alignItems: "center",
         gap: "var(--space-3)",
-        color: "var(--color-muted)",
+        color: "var(--text-muted)",
         fontSize: "var(--text-xs)",
         letterSpacing: "var(--tracking-widest)",
         textTransform: "uppercase",
@@ -163,7 +162,7 @@ function Hero() {
         <div style={{
           width: "1px",
           height: "48px",
-          background: "linear-gradient(180deg, transparent, var(--color-accent), transparent)",
+          background: "linear-gradient(180deg, transparent, var(--accent-pink), transparent)",
           animation: "scroll-line 2s ease-in-out infinite"
         }} />
       </div>
@@ -173,7 +172,7 @@ function Hero() {
 
 function CategoryNav({ activeCategory, onCategoryChange }) {
   return (
-    <nav className="category-nav" aria-label="Kategorije" style={{ borderBottom: "1px solid var(--color-border)", background: "var(--color-background)" }}>
+    <nav className="category-nav" aria-label="Kategorije" style={{ borderBottom: "1px solid var(--border-default)", background: "var(--bg-base)" }}>
       <div className="container" style={{ display: "flex", gap: "var(--space-2)", overflowX: "auto", padding: "var(--space-3) var(--space-10)", flexWrap: "wrap" }}>
         <button
           className={`category-btn ${activeCategory === "all" ? "active" : ""}`}
@@ -181,8 +180,8 @@ function CategoryNav({ activeCategory, onCategoryChange }) {
           aria-pressed={activeCategory === "all"}
           style={{
             border: 0,
-            background: activeCategory === "all" ? "var(--color-accent)" : "transparent",
-            color: activeCategory === "all" ? "var(--color-on-accent)" : "var(--color-muted-foreground)",
+            background: activeCategory === "all" ? "var(--accent-pink)" : "transparent",
+            color: activeCategory === "all" ? "var(--text-inverse)" : "var(--text-muted)",
             padding: "var(--space-2) var(--space-4)",
             borderRadius: "var(--radius-full)",
             cursor: "pointer",
@@ -202,8 +201,8 @@ function CategoryNav({ activeCategory, onCategoryChange }) {
             aria-pressed={activeCategory === cat.slug}
             style={{
               border: 0,
-              background: activeCategory === cat.slug ? "var(--color-accent)" : "transparent",
-              color: activeCategory === cat.slug ? "var(--color-on-accent)" : "var(--color-muted-foreground)",
+              background: activeCategory === cat.slug ? "var(--accent-pink)" : "transparent",
+              color: activeCategory === cat.slug ? "var(--text-inverse)" : "var(--text-muted)",
               padding: "var(--space-2) var(--space-4)",
               borderRadius: "var(--radius-full)",
               cursor: "pointer",
@@ -231,19 +230,19 @@ function Section({ title, children, action, actionLabel }) {
           alignItems: "flex-end",
           marginBottom: "var(--space-10)",
           paddingBottom: "var(--space-5)",
-          borderBottom: "1px solid var(--color-border)"
+          borderBottom: "1px solid var(--border-default)"
         }}>
           <h2 id={title.toLowerCase().replace(/\s+/g, '-')} style={{
             margin: 0,
-            font: "800 var(--text-3xl)/var(--leading-tight) var(--font-heading)",
+            font: "700 var(--text-3xl)/var(--leading-tight) var(--font-heading)",
             letterSpacing: "var(--tracking-tighter)",
-            color: "var(--color-foreground)"
+            color: "var(--text-primary)"
           }}>
             {title}
           </h2>
           {action && (
             <a href={action} style={{
-              color: "var(--color-accent)",
+              color: "var(--accent-blue)",
               textDecoration: "underline",
               textUnderlineOffset: "3px",
               fontSize: "var(--text-sm)",
@@ -254,11 +253,11 @@ function Section({ title, children, action, actionLabel }) {
           )}
         </header>
         <div style={{
-          background: "var(--color-surface-elevated)",
-          border: "1px solid var(--color-border)",
-          borderRadius: "var(--radius-xl)",
+          background: "var(--bg-card)",
+          border: "1px solid var(--border-default)",
+          borderRadius: "var(--radius-lg)",
           padding: "var(--space-8)",
-          boxShadow: "0 4px 24px rgba(0, 0, 0, 0.06)"
+          boxShadow: "var(--shadow-soft)"
         }}>
           {children}
         </div>
@@ -309,20 +308,20 @@ function App() {
   }
 
   return (
-    <div className="app bl-media" style={{ minHeight: "100vh", display: "flex", flexDirection: "column", background: "var(--color-background)" }}>
+    <div className="app bl-media" style={{ minHeight: "100vh", display: "flex", flexDirection: "column", background: "var(--bg-base)" }}>
       <header className="site-header" role="banner" style={{
         height: "72px",
         padding: "0 var(--space-6)",
         display: "flex",
         alignItems: "center",
         justifyContent: "space-between",
-        borderBottom: "1px solid var(--color-border)",
-        background: "rgba(255, 255, 255, 0.95)",
+        borderBottom: "1px solid var(--border-default)",
+        background: "rgba(253, 251, 247, 0.95)",
         backdropFilter: "blur(20px)",
         position: "sticky",
         top: 0,
         zIndex: "var(--z-sticky)",
-        boxShadow: "0 4px 24px rgba(0, 0, 0, 0.04)"
+        boxShadow: "var(--shadow-soft)"
       }}>
         <div className="container" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: "100%" }}>
           <button className="brand" onClick={handleViewHome} aria-label="Blog Lab — domov" style={{
@@ -331,14 +330,14 @@ function App() {
             display: "flex",
             alignItems: "center",
             gap: "var(--space-3)",
-            fontFamily: "var(--font-heading)",
-            fontWeight: 800,
+            fontFamily: "var(--font-sans)",
+            fontWeight: 700,
             fontSize: "var(--text-xl)",
-            letterSpacing: "var(--tracking-tight)",
+            letterSpacing: "-0.03em",
             cursor: "pointer",
-            color: "var(--color-foreground)"
+            color: "var(--text-primary)"
           }}>
-            <span className="brand-word">blog <span style={{ color: "var(--color-accent)" }}>lab</span></span>
+            <span className="brand-word">blog <span style={{ color: "var(--accent-pink)" }}>lab</span></span>
           </button>
 
           <nav className="desktop-nav" style={{ display: "flex", gap: "var(--space-2)", alignItems: "center" }}>
@@ -349,8 +348,8 @@ function App() {
                 onClick={() => handleCategoryChange(cat.slug)}
                 style={{
                   border: 0,
-                  background: activeCategory === cat.slug ? "var(--color-accent)" : "transparent",
-                  color: activeCategory === cat.slug ? "var(--color-on-accent)" : "var(--color-muted-foreground)",
+                  background: activeCategory === cat.slug ? "var(--accent-pink)" : "transparent",
+                  color: activeCategory === cat.slug ? "var(--text-inverse)" : "var(--text-secondary)",
                   padding: "var(--space-2) var(--space-4)",
                   borderRadius: "var(--radius-full)",
                   cursor: "pointer",
@@ -372,14 +371,14 @@ function App() {
               style={{
                 padding: "var(--space-2) var(--space-4)",
                 borderRadius: "var(--radius-full)",
-                border: "1px solid var(--color-border)",
-                background: "var(--color-surface-elevated)",
-                color: "var(--color-foreground)",
+                border: "1px solid var(--border-default)",
+                background: "var(--bg-card)",
+                color: "var(--text-primary)",
                 fontSize: "var(--text-sm)",
                 fontWeight: 600,
                 cursor: "pointer",
                 appearance: "none",
-                backgroundImage: "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23c9a84c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E\")",
+                backgroundImage: "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23B496C3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E\")",
                 backgroundRepeat: "no-repeat",
                 backgroundPosition: "right var(--space-3) center",
                 paddingRight: "var(--space-10)"
@@ -434,11 +433,12 @@ function App() {
             <h1 className="page-title" style={{
               margin: "var(--space-4) 0 var(--space-2)",
               font: "700 var(--text-4xl)/var(--leading-tight) var(--font-heading)",
-              letterSpacing: "var(--tracking-tight)"
+              letterSpacing: "var(--tracking-tight)",
+              color: "var(--text-primary)"
             }}>
               Koledar dogodkov
             </h1>
-            <p style={{ color: "var(--color-muted-foreground)", marginBottom: "var(--space-6)" }}>
+            <p style={{ color: "var(--text-secondary)", marginBottom: "var(--space-6)" }}>
               Dogodki v Ljubljani in okolici. Za aktualne informacije preverite povezavo organizatorja.
             </p>
             <EventCalendar />
@@ -451,7 +451,7 @@ function App() {
               <button className="back" onClick={handleViewHome} style={{
                 border: "none",
                 background: "transparent",
-                color: "var(--color-accent)",
+                color: "var(--accent-pink)",
                 fontWeight: 700,
                 padding: "var(--space-2) 0",
                 cursor: "pointer",
@@ -466,7 +466,8 @@ function App() {
               <h1 className="page-title" style={{
                 margin: "var(--space-4) 0 var(--space-2)",
                 font: "700 var(--text-4xl)/var(--leading-tight) var(--font-heading)",
-                letterSpacing: "var(--tracking-tight)"
+                letterSpacing: "var(--tracking-tight)",
+                color: "var(--text-primary)"
               }}>
                 {CATEGORIES.find(c => c.slug === activeCategory)?.label || activeCategory}
               </h1>
@@ -481,18 +482,18 @@ function App() {
       <footer role="contentinfo" style={{
         minHeight: "110px",
         padding: "var(--space-8) var(--space-10)",
-        borderTop: "1px solid var(--color-border)",
+        borderTop: "1px solid var(--border-default)",
         display: "flex",
         alignItems: "center",
         justifyContent: "space-between",
         gap: "var(--space-5)",
-        color: "var(--color-muted-foreground)",
+        color: "var(--text-muted)",
         fontSize: "var(--text-sm)",
-        background: "rgba(248, 249, 245, 0.76)",
+        background: "var(--bg-muted)",
         backdropFilter: "blur(12px)",
         marginTop: "auto"
       }}>
-        <span className="bl-footer-brand" style={{ color: "var(--color-foreground)", font: "700 var(--text-lg) var(--font-heading)" }}>blog lab</span>
+        <span className="bl-footer-brand" style={{ color: "var(--text-primary)", font: "700 var(--text-lg) var(--font-heading)" }}>blog lab</span>
         <div style={{ display: "flex", gap: "var(--space-4)", flexWrap: "wrap" }}>
           <a href="/zasebnost" style={{ color: "inherit", textDecoration: "none", textUnderlineOffset: "3px", transition: "color var(--duration-fast)" }}>Zasebnost</a>
           <a href="/pravila" style={{ color: "inherit", textDecoration: "none", textUnderlineOffset: "3px", transition: "color var(--duration-fast)" }}>Uredniška pravila</a>
@@ -566,15 +567,15 @@ function ArticleDetail({ articleId, onClose }) {
       <div className="article-page" style={{
         textAlign: "center",
         padding: "var(--space-20) var(--space-5)",
-        background: "var(--color-background)"
+        background: "var(--bg-base)"
       }}>
         <div style={{ maxWidth: "600px", margin: "0 auto" }}>
-          <div style={{ height: "32px", background: "var(--color-muted)", borderRadius: "var(--radius-md)", width: "75%", margin: "0 auto var(--space-4)" }} />
-          <div style={{ aspectRatio: "16/9", background: "var(--color-muted)", borderRadius: "var(--radius-xl)", marginBottom: "var(--space-6)" }} />
+          <div style={{ height: "32px", background: "var(--border-default)", borderRadius: "var(--radius-md)", width: "75%", margin: "0 auto var(--space-4)" }} />
+          <div style={{ aspectRatio: "16/9", background: "var(--border-default)", borderRadius: "var(--radius-xl)", marginBottom: "var(--space-6)" }} />
           <div style={{ textAlign: "left", display: "flex", flexDirection: "column", gap: "var(--space-4)" }}>
-            <div style={{ height: "24px", background: "var(--color-muted)", borderRadius: "var(--radius-md)" }} />
-            <div style={{ height: "24px", background: "var(--color-muted)", borderRadius: "var(--radius-md)", width: "80%" }} />
-            <div style={{ height: "24px", background: "var(--color-muted)", borderRadius: "var(--radius-md)", width: "60%" }} />
+            <div style={{ height: "24px", background: "var(--border-default)", borderRadius: "var(--radius-md)" }} />
+            <div style={{ height: "24px", background: "var(--border-default)", borderRadius: "var(--radius-md)", width: "80%" }} />
+            <div style={{ height: "24px", background: "var(--border-default)", borderRadius: "var(--radius-md)", width: "60%" }} />
           </div>
         </div>
       </div>
@@ -586,13 +587,13 @@ function ArticleDetail({ articleId, onClose }) {
       <div className="article-page" style={{
         textAlign: "center",
         padding: "var(--space-20) var(--space-5)",
-        background: "var(--color-background)"
+        background: "var(--bg-base)"
       }}>
-        <h1 style={{ font: "700 var(--text-3xl)/var(--leading-tight) var(--font-heading)", marginBottom: "var(--space-4)" }}>Članek ni najden</h1>
-        <p style={{ color: "var(--color-muted-foreground)", marginBottom: "var(--space-6)" }}>{error || "Članek z ID " + articleId + " ne obstaja."}</p>
-        <button onClick={onClose} className="primary" style={{
-          background: "var(--color-accent)",
-          color: "var(--color-on-accent)",
+        <h1 style={{ font: "700 var(--text-3xl)/var(--leading-tight) var(--font-heading)", marginBottom: "var(--space-4)", color: "var(--text-primary)" }}>Članek ni najden</h1>
+        <p style={{ color: "var(--text-secondary)", marginBottom: "var(--space-6)" }}>{error || "Članek z ID " + articleId + " ne obstaja."}</p>
+        <button onClick={onClose} className="btn btn-primary" style={{
+          background: "var(--accent-pink)",
+          color: "var(--text-inverse)",
           border: "none",
           padding: "var(--space-3) var(--space-6)",
           borderRadius: "var(--radius-md)",
@@ -614,17 +615,14 @@ function ArticleDetail({ articleId, onClose }) {
       width: "min(var(--container-article), calc(100% - var(--space-8)))",
       margin: "0 auto",
       padding: "clamp(var(--space-12), 5vw, var(--space-20)) clamp(var(--space-6), 5vw, var(--space-14)) var(--space-20)",
-      background: "linear-gradient(180deg, color-mix(in srgb, var(--color-card) 98%, transparent), color-mix(in srgb, var(--color-background) 18%, var(--color-card)))",
-      borderLeft: "1px solid color-mix(in srgb, var(--color-border) 60%, transparent)",
-      borderRight: "1px solid color-mix(in srgb, var(--color-border) 60%, transparent)",
-      boxShadow: "0 30px 90px rgba(18, 31, 23, 0.06)",
+      background: "var(--bg-base)",
       fontFamily: "var(--font-body)"
     }}>
       <button onClick={onClose} className="back article-back" style={{
         border: "none",
         background: "transparent",
         cursor: "pointer",
-        color: "var(--color-accent)",
+        color: "var(--accent-pink)",
         fontWeight: 700,
         padding: "var(--space-2) 0",
         marginBottom: "clamp(var(--space-10), 5vw, var(--space-16))",
@@ -644,10 +642,10 @@ function ArticleDetail({ articleId, onClose }) {
         position: "relative",
         overflow: "hidden",
         padding: "clamp(var(--space-10), 6vw, var(--space-16))",
-        border: "1px solid color-mix(in srgb, var(--color-border) 72%, transparent)",
-        borderRadius: "var(--radius-2xl)",
-        background: "radial-gradient(circle at 88% 8%, color-mix(in srgb, var(--color-muted) 78%, transparent), transparent 34%), linear-gradient(145deg, color-mix(in srgb, var(--color-card) 98%, transparent), color-mix(in srgb, var(--color-background) 86%, var(--color-card)))",
-        boxShadow: "0 26px 70px rgba(20, 41, 61, 0.10)"
+        border: "1px solid var(--border-default)",
+        borderRadius: "var(--radius-xl)",
+        background: "var(--bg-card)",
+        boxShadow: "var(--shadow-soft)"
       }}>
         <div className="article-kicker-row" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "var(--space-3)" }}>
           <span className="article-category" style={{
@@ -660,8 +658,8 @@ function ArticleDetail({ articleId, onClose }) {
             textTransform: "uppercase",
             fontSize: "var(--text-xs)",
             fontWeight: 850,
-            color: "var(--color-accent)",
-            background: "color-mix(in srgb, var(--color-muted) 40%, transparent)"
+            color: "var(--accent-pink)",
+            background: "rgba(180, 150, 195, 0.12)"
           }}>
             {article.category}
           </span>
@@ -670,10 +668,10 @@ function ArticleDetail({ articleId, onClose }) {
             alignItems: "center",
             minHeight: "28px",
             padding: "0 var(--space-3)",
-            border: "1px solid color-mix(in srgb, var(--color-accent) 24%, transparent)",
+            border: "1px solid rgba(180, 150, 195, 0.24)",
             borderRadius: "var(--radius-full)",
-            color: "var(--color-accent)",
-            background: "rgba(255,255,255,0.62)",
+            color: "var(--accent-pink)",
+            background: "rgba(180, 150, 195, 0.08)",
             fontSize: "var(--text-xs)",
             fontWeight: 800,
             letterSpacing: "var(--tracking-wider)",
@@ -685,17 +683,18 @@ function ArticleDetail({ articleId, onClose }) {
         <h1 style={{
           maxWidth: "18ch",
           margin: "var(--space-5) 0 var(--space-5)",
-          font: "760 var(--text-5xl)/var(--leading-tight) var(--font-heading)",
+          font: "700 var(--text-5xl)/var(--leading-tight) var(--font-heading)",
           letterSpacing: "var(--tracking-tighter)",
-          textWrap: "balance"
+          textWrap: "balance",
+          color: "var(--text-primary)"
         }}>
           {article.title}
         </h1>
         <p style={{
           maxWidth: "66ch",
           margin: 0,
-          color: "color-mix(in srgb, var(--color-foreground) 74%, var(--color-muted-foreground))",
-          font: "400 var(--text-xl)/var(--leading-relaxed) var(--font-heading)"
+          color: "var(--text-secondary)",
+          font: "400 var(--text-xl)/1.65 var(--font-heading)"
         }}>
           {article.excerpt}
         </p>
@@ -706,11 +705,11 @@ function ArticleDetail({ articleId, onClose }) {
           alignItems: "center",
           marginTop: "var(--space-6)",
           paddingTop: "var(--space-5)",
-          borderTop: "1px solid color-mix(in srgb, var(--color-border) 74%, transparent)",
-          color: "var(--color-muted-foreground)",
+          borderTop: "1px solid var(--border-subtle)",
+          color: "var(--text-muted)",
           fontSize: "var(--text-sm)"
         }}>
-          <span><strong style={{ color: "var(--color-foreground)", fontWeight: 760 }}>{article.author}</strong></span>
+          <span><strong style={{ color: "var(--text-primary)", fontWeight: 760 }}>{article.author}</strong></span>
           <time dateTime={article.createdAt}>{formatDate(article.createdAt)}</time>
         </div>
         <div className="article-metrics" style={{
@@ -722,30 +721,30 @@ function ArticleDetail({ articleId, onClose }) {
         }}>
           <div style={{
             padding: "var(--space-4) var(--space-5)",
-            border: "1px solid color-mix(in srgb, var(--color-border) 76%, transparent)",
+            border: "1px solid var(--border-default)",
             borderRadius: "var(--radius-lg)",
-            background: "rgba(255,255,255,0.62)"
+            background: "var(--bg-card)"
           }}>
-            <strong style={{ display: "block", font: "800 var(--text-3xl)/1 var(--font-heading)", color: "var(--color-accent)" }}>5 min</strong>
-            <span style={{ display: "block", marginTop: "var(--space-2)", color: "var(--color-muted-foreground)", fontSize: "var(--text-xs)", fontWeight: 750, textTransform: "uppercase", letterSpacing: "var(--tracking-wider)" }}>Čas branja</span>
+            <strong style={{ display: "block", font: "800 var(--text-3xl)/1 var(--font-heading)", color: "var(--accent-pink)" }}>5 min</strong>
+            <span style={{ display: "block", marginTop: "var(--space-2)", color: "var(--text-muted)", fontSize: "var(--text-xs)", fontWeight: 750, textTransform: "uppercase", letterSpacing: "var(--tracking-wider)" }}>Čas branja</span>
           </div>
           <div style={{
             padding: "var(--space-4) var(--space-5)",
-            border: "1px solid color-mix(in srgb, var(--color-border) 76%, transparent)",
+            border: "1px solid var(--border-default)",
             borderRadius: "var(--radius-lg)",
-            background: "rgba(255,255,255,0.62)"
+            background: "var(--bg-card)"
           }}>
-            <strong style={{ display: "block", font: "800 var(--text-3xl)/1 var(--font-heading)", color: "var(--color-accent)" }}>1.2k</strong>
-            <span style={{ display: "block", marginTop: "var(--space-2)", color: "var(--color-muted-foreground)", fontSize: "var(--text-xs)", fontWeight: 750, textTransform: "uppercase", letterSpacing: "var(--tracking-wider)" }}>Ogledi</span>
+            <strong style={{ display: "block", font: "800 var(--text-3xl)/1 var(--font-heading)", color: "var(--accent-pink)" }}>1.2k</strong>
+            <span style={{ display: "block", marginTop: "var(--space-2)", color: "var(--text-muted)", fontSize: "var(--text-xs)", fontWeight: 750, textTransform: "uppercase", letterSpacing: "var(--tracking-wider)" }}>Ogledi</span>
           </div>
           <div style={{
             padding: "var(--space-4) var(--space-5)",
-            border: "1px solid color-mix(in srgb, var(--color-border) 76%, transparent)",
+            border: "1px solid var(--border-default)",
             borderRadius: "var(--radius-lg)",
-            background: "rgba(255,255,255,0.62)"
+            background: "var(--bg-card)"
           }}>
-            <strong style={{ display: "block", font: "800 var(--text-3xl)/1 var(--font-heading)", color: "var(--color-accent)" }}>12</strong>
-            <span style={{ display: "block", marginTop: "var(--space-2)", color: "var(--color-muted-foreground)", fontSize: "var(--text-xs)", fontWeight: 750, textTransform: "uppercase", letterSpacing: "var(--tracking-wider)" }}>Komentarji</span>
+            <strong style={{ display: "block", font: "800 var(--text-3xl)/1 var(--font-heading)", color: "var(--accent-pink)" }}>12</strong>
+            <span style={{ display: "block", marginTop: "var(--space-2)", color: "var(--text-muted)", fontSize: "var(--text-xs)", fontWeight: 750, textTransform: "uppercase", letterSpacing: "var(--tracking-wider)" }}>Komentarji</span>
           </div>
         </div>
       </header>
@@ -754,11 +753,11 @@ function ArticleDetail({ articleId, onClose }) {
         <figure className="article-hero" style={{
           maxWidth: "960px",
           margin: "var(--space-9) auto var(--space-12)",
-          borderRadius: "var(--radius-2xl)",
+          borderRadius: "var(--radius-xl)",
           overflow: "hidden",
-          background: "var(--color-muted)",
-          border: "1px solid var(--color-border)",
-          boxShadow: "0 26px 66px rgba(19, 34, 24, 0.12)"
+          background: "var(--bg-muted)",
+          border: "1px solid var(--border-default)",
+          boxShadow: "var(--shadow-soft)"
         }}>
           <img
             src={heroImage.url}
@@ -768,16 +767,16 @@ function ArticleDetail({ articleId, onClose }) {
           {(heroImage.caption || heroImage.sourceUrl) && (
             <figcaption style={{
               padding: "var(--space-3) var(--space-4)",
-              color: "var(--color-muted-foreground)",
+              color: "var(--text-muted)",
               fontSize: "var(--text-xs)",
               lineHeight: "var(--leading-normal)",
-              background: "rgba(255,255,255,0.96)"
+              background: "rgba(253, 251, 247, 0.96)"
             }}>
               {heroImage.caption}
               {heroImage.sourceUrl && (
                 <a href={heroImage.sourceUrl} target="_blank" rel="noopener noreferrer" style={{
                   marginLeft: "var(--space-2)",
-                  color: "var(--color-accent)",
+                  color: "var(--accent-blue)",
                   textDecoration: "underline",
                   fontSize: "var(--text-xs)"
                 }}>
@@ -799,27 +798,27 @@ function ArticleDetail({ articleId, onClose }) {
         <div className="article-main-copy" style={{
           minWidth: 0,
           padding: "clamp(var(--space-7), 4vw, var(--space-11))",
-          border: "1px solid color-mix(in srgb, var(--color-border) 78%, transparent)",
-          borderRadius: "var(--radius-2xl)",
-          background: "rgba(255,255,255,0.88)",
-          boxShadow: "0 18px 52px rgba(24, 48, 70, 0.07)"
+          border: "1px solid var(--border-default)",
+          borderRadius: "var(--radius-xl)",
+          background: "var(--bg-card)",
+          boxShadow: "var(--shadow-soft)"
         }}>
           <div className="article-summary-card" style={{
             marginBottom: "var(--space-9)",
             padding: "clamp(var(--space-5), 3vw, var(--space-7))",
-            borderLeft: "5px solid var(--color-accent)",
+            borderLeft: "5px solid var(--accent-pink)",
             borderRadius: "var(--radius-xl)",
-            background: "linear-gradient(135deg, color-mix(in srgb, var(--color-muted) 60%, white), rgba(255,255,255,0.76))"
+            background: "rgba(180, 150, 195, 0.08)"
           }}>
-            <p style={{ margin: "var(--space-3) 0 0", color: "var(--color-foreground)", fontSize: "clamp(var(--text-lg), 2vw, var(--text-xl))", lineHeight: "var(--leading-relaxed)", maxWidth: "72ch" }}>
+            <p style={{ margin: "var(--space-3) 0 0", color: "var(--text-primary)", fontSize: "clamp(var(--text-lg), 2vw, var(--text-xl))", lineHeight: "1.65", maxWidth: "72ch" }}>
               {article.excerpt}
             </p>
           </div>
           <div
             className="article-body prose"
             style={{
-              color: "color-mix(in srgb, var(--color-foreground) 93%, #000)",
-              font: "400 var(--text-base)/var(--leading-loose) var(--font-heading)",
+              color: "var(--text-primary)",
+              font: "400 var(--text-base)/1.65 var(--font-heading)",
               textRendering: "optimizeLegibility"
             }}
             dangerouslySetInnerHTML={{ __html: markdownToHtml(article.content) }}
@@ -835,13 +834,13 @@ function ArticleDetail({ articleId, onClose }) {
         }}>
           <div className="article-side-card" style={{
             padding: "var(--space-6)",
-            border: "1px solid color-mix(in srgb, var(--color-border) 78%, transparent)",
+            border: "1px solid var(--border-default)",
             borderRadius: "var(--radius-xl)",
-            background: "rgba(255,255,255,0.84)",
-            boxShadow: "0 14px 42px rgba(24, 48, 70, 0.055)"
+            background: "var(--bg-card)",
+            boxShadow: "var(--shadow-soft)"
           }}>
-            <h3 style={{ margin: "0 0 var(--space-4)", font: "700 var(--text-lg) var(--font-heading)" }}>V članku</h3>
-            <ol style={{ margin: "var(--space-4) 0 0", paddingLeft: "var(--space-5)", color: "var(--color-foreground)" }}>
+            <h3 style={{ margin: "0 0 var(--space-4)", font: "700 var(--text-lg) var(--font-heading)", color: "var(--text-primary)" }}>V članku</h3>
+            <ol style={{ margin: "var(--space-4) 0 0", paddingLeft: "var(--space-5)", color: "var(--text-primary)" }}>
               <li style={{ margin: "0 0 var(--space-3)", lineHeight: "var(--leading-normal)", fontSize: "var(--text-sm)" }}>Uvod in kontekst</li>
               <li style={{ margin: "0 0 var(--space-3)", lineHeight: "var(--leading-normal)", fontSize: "var(--text-sm)" }}>Glavni opis in podatki</li>
               <li style={{ margin: "0 0 var(--space-3)", lineHeight: "var(--leading-normal)", fontSize: "var(--text-sm)" }}>Praktične informacije</li>
@@ -850,19 +849,19 @@ function ArticleDetail({ articleId, onClose }) {
           </div>
           <div className="article-side-card muted-card" style={{
             padding: "var(--space-6)",
-            border: "1px solid color-mix(in srgb, var(--color-border) 78%, transparent)",
+            border: "1px solid var(--border-default)",
             borderRadius: "var(--radius-xl)",
-            background: "color-mix(in srgb, var(--color-background) 72%, white)",
-            boxShadow: "0 14px 42px rgba(24, 48, 70, 0.055)"
+            background: "var(--bg-muted)",
+            boxShadow: "var(--shadow-soft)"
           }}>
-            <p style={{ margin: "0 0 var(--space-3)", color: "var(--color-muted-foreground)", lineHeight: "var(--leading-relaxed)", fontSize: "var(--text-sm)" }}>
-              <strong style={{ color: "var(--color-foreground)" }}>Objavljeno:</strong> {formatDate(article.createdAt)}
+            <p style={{ margin: "0 0 var(--space-3)", color: "var(--text-muted)", lineHeight: "var(--leading-relaxed)", fontSize: "var(--text-sm)" }}>
+              <strong style={{ color: "var(--text-primary)" }}>Objavljeno:</strong> {formatDate(article.createdAt)}
             </p>
-            <p style={{ margin: "0", color: "var(--color-muted-foreground)", lineHeight: "var(--leading-relaxed)", fontSize: "var(--text-sm)" }}>
-              <strong style={{ color: "var(--color-foreground)" }}>Avtor:</strong> {article.author}
+            <p style={{ margin: "0", color: "var(--text-muted)", lineHeight: "var(--leading-relaxed)", fontSize: "var(--text-sm)" }}>
+              <strong style={{ color: "var(--text-primary)" }}>Avtor:</strong> {article.author}
             </p>
-            <p style={{ margin: "var(--space-3) 0 0", color: "var(--color-muted-foreground)", lineHeight: "var(--leading-relaxed)", fontSize: "var(--text-sm)" }}>
-              <strong style={{ color: "var(--color-foreground)" }}>Kategorija:</strong> {article.category}
+            <p style={{ margin: "var(--space-3) 0 0", color: "var(--text-muted)", lineHeight: "var(--leading-relaxed)", fontSize: "var(--text-sm)" }}>
+              <strong style={{ color: "var(--text-primary)" }}>Kategorija:</strong> {article.category}
             </p>
           </div>
         </aside>
@@ -874,10 +873,10 @@ function ArticleDetail({ articleId, onClose }) {
             position: "relative",
             overflow: "hidden",
             padding: "clamp(var(--space-6), 4vw, var(--space-10))",
-            border: "1px solid color-mix(in srgb, var(--color-border) 78%, transparent)",
-            borderRadius: "var(--radius-2xl)",
-            background: "radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--color-muted) 76%, transparent) 0, transparent 34%), linear-gradient(145deg, color-mix(in srgb, var(--color-card) 96%, transparent), color-mix(in srgb, var(--color-background) 88%, var(--color-card)))",
-            boxShadow: "0 22px 56px rgba(21, 38, 28, 0.075)"
+            border: "1px solid var(--border-default)",
+            borderRadius: "var(--radius-xl)",
+            background: "var(--bg-card)",
+            boxShadow: "var(--shadow-soft)"
           }}>
             <div className="sources-heading" style={{ marginBottom: "var(--space-5)" }}>
               <h2 style={{
@@ -885,9 +884,10 @@ function ArticleDetail({ articleId, onClose }) {
                 fontSize: "clamp(var(--text-2xl), 4vw, var(--text-4xl))",
                 letterSpacing: "var(--tracking-tight)",
                 fontWeight: 700,
-                fontFamily: "var(--font-heading)"
+                fontFamily: "var(--font-heading)",
+                color: "var(--text-primary)"
               }}>Viri</h2>
-              <p style={{ margin: 0, maxWidth: "55ch", color: "var(--color-muted-foreground)", fontSize: "var(--text-sm)", lineHeight: "var(--leading-normal)" }}>
+              <p style={{ margin: 0, maxWidth: "55ch", color: "var(--text-secondary)", fontSize: "var(--text-sm)", lineHeight: "var(--leading-normal)" }}>
                 Vsi viri, ki so služili za pripravo tega prispevka. Preverite jih za globlje poglabljanje.
               </p>
             </div>
@@ -900,13 +900,13 @@ function ArticleDetail({ articleId, onClose }) {
                   gap: "var(--space-3)",
                   minHeight: "70px",
                   padding: "var(--space-3) var(--space-4)",
-                  border: "1px solid color-mix(in srgb, var(--color-border) 76%, transparent)",
+                  border: "1px solid var(--border-default)",
                   borderRadius: "var(--radius-lg)",
-                  background: "color-mix(in srgb, var(--color-card) 90%, transparent)",
-                  color: "var(--color-foreground)",
+                  background: "var(--bg-card)",
+                  color: "var(--text-primary)",
                   textDecoration: "none",
-                  boxShadow: "0 8px 22px rgba(18, 35, 24, 0.035)",
-                  transition: "transform var(--duration-fast), border-color var(--duration-fast), box-shadow var(--duration-fast), background var(--duration-fast)"
+                  boxShadow: "var(--shadow-soft)",
+                  transition: "all var(--duration-fast)"
                 }}>
                   <span className="source-index" style={{
                     display: "grid",
@@ -914,17 +914,17 @@ function ArticleDetail({ articleId, onClose }) {
                     width: "34px",
                     height: "34px",
                     borderRadius: "11px",
-                    background: "color-mix(in srgb, var(--color-muted) 82%, var(--color-card))",
-                    color: "var(--color-accent)",
+                    background: "rgba(180, 150, 195, 0.16)",
+                    color: "var(--accent-pink)",
                     fontSize: "var(--text-xs)",
                     fontWeight: 850,
                     letterSpacing: "var(--tracking-wide)"
                   }}>{i + 1}</span>
                   <div className="source-copy" style={{ minWidth: 0, display: "grid", gap: "var(--space-1)" }}>
-                    <strong style={{ color: "var(--color-foreground)", fontSize: "var(--text-sm)", lineHeight: "var(--leading-snug)", fontWeight: 680, overflowWrap: "anywhere" }}>
+                    <strong style={{ color: "var(--text-primary)", fontSize: "var(--text-sm)", lineHeight: "var(--leading-snug)", fontWeight: 680, overflowWrap: "anywhere" }}>
                       {typeof source === 'string' ? source : source.label}
                     </strong>
-                    <small style={{ color: "var(--color-muted-foreground)", fontSize: "var(--text-xs)", letterSpacing: "var(--tracking-normal)" }}>
+                    <small style={{ color: "var(--text-muted)", fontSize: "var(--text-xs)", letterSpacing: "var(--tracking-normal)" }}>
                       {typeof source === 'string' ? new URL(source).hostname : (source.url ? new URL(source.url).hostname : "Vir")}
                     </small>
                   </div>
@@ -934,8 +934,8 @@ function ArticleDetail({ articleId, onClose }) {
                     width: "28px",
                     height: "28px",
                     borderRadius: "50%",
-                    color: "var(--color-accent)",
-                    background: "color-mix(in srgb, var(--color-muted) 55%, transparent)",
+                    color: "var(--accent-pink)",
+                    background: "rgba(180, 150, 195, 0.12)",
                     transition: "transform var(--duration-fast), background var(--duration-fast)"
                   }}>
                     <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
@@ -951,18 +951,18 @@ function ArticleDetail({ articleId, onClose }) {
         maxWidth: "900px",
         margin: "var(--space-14) auto 0",
         paddingTop: "var(--space-6)",
-        borderTop: "1px solid var(--color-border)",
+        borderTop: "1px solid var(--border-default)",
         display: "flex",
         justifyContent: "space-between",
         alignItems: "center",
-        color: "var(--color-muted-foreground)",
+        color: "var(--text-muted)",
         fontSize: "var(--text-sm)"
       }}>
         <span>Objavljeno: {formatDate(article.createdAt)}</span>
-        <button onClick={onClose} className="secondary small" style={{
-          background: "var(--color-card)",
-          border: "1px solid var(--color-border)",
-          color: "var(--color-foreground)",
+        <button onClick={onClose} className="btn btn-secondary" style={{
+          background: "var(--bg-card)",
+          border: "1px solid var(--border-default)",
+          color: "var(--text-primary)",
           padding: "var(--space-2) var(--space-4)",
           borderRadius: "var(--radius-md)",
           fontWeight: 700,
@@ -971,6 +971,33 @@ function ArticleDetail({ articleId, onClose }) {
       </footer>
     </article>
   );
+}
+
+function markdownToHtml(markdown) {
+  if (!markdown) return '';
+
+  return markdown
+    .replace(/^### (.*$)/gim, '<h3>$1</h3>')
+    .replace(/^## (.*$)/gim, '<h2>$1</h2>')
+    .replace(/^# (.*$)/gim, '<h1>$1</h1>')
+    .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(.*?)\*/g, '<em>$1</em>')
+    .replace(/`(.*?)`/g, '<code>$1</code>')
+    .replace(/!\[(.*?)\]\((.*?)\)/g, '<figure class="article-image"><img src="$2" alt="$1" /><figcaption>$1</figcaption></figure>')
+    .replace(/\[(.*?)\]\((.*?)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer" style="color: var(--accent-blue); text-decoration: underline; text-underline-offset: 3px;">$1</a>')
+    .replace(/\n\n/g, '</p><p>')
+    .replace(/\n/g, '<br>')
+    .replace(/^/, '<p>')
+    .replace(/$/, '</p>')
+    .replace(/<p><\/p>/g, '')
+    .replace(/<p>(<h[1-3]>)/g, '$1')
+    .replace(/(<\/h[1-3]>)<\/p>/g, '$1')
+    .replace(/<p>(<figure)/g, '$1')
+    .replace(/(<\/figure>)<\/p>/g, '$1')
+    .replace(/<p>(<ul>)/g, '$1')
+    .replace(/(<\/ul>)<\/p>/g, '$1')
+    .replace(/<p>(<ol>)/g, '$1')
+    .replace(/(<\/ol>)<\/p>/g, '$1');
 }
 
 // Cookie Banner Component (GDPR)
@@ -1093,33 +1120,6 @@ function ContactEditorWidget() {
       </div>
     </div>
   );
-}
-
-function markdownToHtml(markdown) {
-  if (!markdown) return '';
-
-  return markdown
-    .replace(/^### (.*$)/gim, '<h3>$1</h3>')
-    .replace(/^## (.*$)/gim, '<h2>$1</h2>')
-    .replace(/^# (.*$)/gim, '<h1>$1</h1>')
-    .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
-    .replace(/\*(.*?)\*/g, '<em>$1</em>')
-    .replace(/`(.*?)`/g, '<code>$1</code>')
-    .replace(/!\[(.*?)\]\((.*?)\)/g, '<figure class="article-image"><img src="$2" alt="$1" /><figcaption>$1</figcaption></figure>')
-    .replace(/\[(.*?)\]\((.*?)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer" style="color: var(--color-accent); text-decoration: underline; text-underline-offset: 3px;">$1</a>')
-    .replace(/\n\n/g, '</p><p>')
-    .replace(/\n/g, '<br>')
-    .replace(/^/, '<p>')
-    .replace(/$/, '</p>')
-    .replace(/<p><\/p>/g, '')
-    .replace(/<p>(<h[1-3]>)/g, '$1')
-    .replace(/(<\/h[1-3]>)<\/p>/g, '$1')
-    .replace(/<p>(<figure)/g, '$1')
-    .replace(/(<\/figure>)<\/p>/g, '$1')
-    .replace(/<p>(<ul>)/g, '$1')
-    .replace(/(<\/ul>)<\/p>/g, '$1')
-    .replace(/<p>(<ol>)/g, '$1')
-    .replace(/(<\/ol>)<\/p>/g, '$1');
 }
 
 export default App;

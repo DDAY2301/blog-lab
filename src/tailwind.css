@@ -17,29 +17,49 @@
   --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
   --font-editorial: 'Merriweather', 'Iowan Old Style', 'Baskerville', 'Palatino Linotype', Georgia, serif;
 
-  /* === Semantic Color System (WCAG 2.1 AA Compliant) === */
-  --bg-dark: #0a1628;
-  --bg-light: #fafafa;
-  --surface: #ffffff;
-  --surface-elevated: #f8f9fa;
-  --surface-hover: #f1f3f5;
-  --text-primary: #1a1d21;
-  --text-secondary: #495057;
-  --text-muted: #868e96;
-  --text-inverse: #ffffff;
-  --border-light: #dee2e6;
-  --border-medium: #ced4da;
-  --focus-ring: rgba(52, 95, 74, 0.4);
+  /* === Swedish Modern Color System (Pastels + Nature) === */
+  --bg-base: #FDFBF7;           /* Soft warm white */
+  --bg-card: #FFFFFF;           /* Pure white for cards */
+  --bg-muted: #F5F2ED;          /* Subtle warm gray */
+
+  --text-primary: #2D3446;      /* Deep charcoal (not pure black) */
+  --text-secondary: #4A5568;    /* Medium gray */
+  --text-muted: #8A94A3;        /* Light gray for captions */
+  --text-inverse: #FFFFFF;
+
+  --accent-pink: #B496C3;       /* Ljubljana pink/gray - buttons, highlights */
+  --accent-pink-hover: #A080B0; /* Darker pink for hover */
+  --accent-pink-light: #E8DFED; /* Light pink for backgrounds */
+
+  --accent-blue: #8FA0B5;       /* Slovenian blue - links, cards */
+  --accent-blue-hover: #7A8BA3; /* Darker blue for hover */
+  --accent-blue-light: #E8EDF2; /* Light blue for backgrounds */
+
+  --border-subtle: #E8E4DD;     /* Warm subtle border */
+  --border-default: #DCD8D0;    /* Default border */
+
+  --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.06);
+  --shadow-elevated: 0 16px 32px rgba(0, 0, 0, 0.08);
+
+  --focus-ring: rgba(180, 150, 195, 0.4);  /* Pink focus ring */
   --focus-ring-offset: 2px;
 
-  /* === New Palettes === */
-  --palette-midnight: #0a1628;
-  --palette-midnight-light: #152a4a;
-  --palette-midnight-lighter: #1e3a5f;
-  --palette-sage-green: #345F4A;
-  --palette-sage-green-light: #4a7c5e;
-  --palette-sage-green-lighter: #6ab083;
-  --palette-sage-green-pale: #e8f5ed;
+  /* === Legacy mappings for backward compatibility === */
+  --bg-dark: #FDFBF7;
+  --bg-light: #FDFBF7;
+  --bg-light: #FDFBF7;
+  --surface: #FFFFFF;
+  --surface-elevated: #FAFAF8;
+  --surface-hover: #F5F2ED;
+  --text-primary: #2D3446;
+  --text-secondary: #4A5568;
+  --text-muted: #8A94A3;
+  --text-inverse: #FFFFFF;
+  --border-light: #E8E4DD;
+  --border-medium: #DCD8D0;
+  --focus-ring: rgba(180, 150, 195, 0.4);
+  --focus-ring-offset: 2px;
 
   /* === Core Editorial Palette === */
   --color-ink: #1a2640;
@@ -125,26 +145,26 @@
   --color-ring-accent: rgba(214,60,116,.12);
   --color-ring-blue: rgba(66,76,218,.12);
 
-  /* === Enhanced Semantic Variables (PRO) === */
-  --color-bg-primary: var(--bg-light);
-  --color-bg-secondary: var(--surface-elevated);
-  --color-bg-tertiary: var(--surface-hover);
-  --color-bg-dark: var(--bg-dark);
+  /* === Enhanced Semantic Variables (Swedish Modern) === */
+  --color-bg-primary: var(--bg-base);
+  --color-bg-secondary: var(--bg-card);
+  --color-bg-tertiary: var(--bg-muted);
+  --color-bg-dark: var(--bg-base);
   --color-text-primary: var(--text-primary);
   --color-text-secondary: var(--text-secondary);
   --color-text-muted: var(--text-muted);
   --color-text-inverse: var(--text-inverse);
-  --color-border-subtle: var(--border-light);
-  --color-border-default: var(--border-medium);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-default: var(--border-default);
   --color-focus-ring: var(--focus-ring);
   --color-focus-offset: var(--focus-ring-offset);
-  --color-accent-primary: var(--color-brand-green-editorial);
-  --color-accent-primary-hover: var(--color-brand-green-editorial-dark);
-  --color-accent-secondary: var(--palette-sage-green);
-  --color-accent-secondary-hover: var(--palette-sage-green-light);
-  --color-surface-default: var(--surface);
-  --color-surface-raised: var(--surface-elevated);
-  --color-surface-interactive: var(--surface-hover);
+  --color-accent-primary: var(--accent-pink);
+  --color-accent-primary-hover: var(--accent-pink-hover);
+  --color-accent-secondary: var(--accent-blue);
+  --color-accent-secondary-hover: var(--accent-blue-hover);
+  --color-surface-default: var(--bg-card);
+  --color-surface-raised: var(--bg-card);
+  --color-surface-interactive: var(--bg-muted);
 
   /* === Midnight Palette === */
   --color-midnight: var(--palette-midnight);
@@ -157,13 +177,13 @@
   --color-sage-lighter: var(--palette-sage-green-lighter);
   --color-sage-pale: var(--palette-sage-green-pale);
 
-  --shadow-editorial: 0 18px 52px rgba(36, 50, 71, .10);
-  --shadow-card: 0 6px 26px rgba(44, 34, 65, .045);
-  --shadow-card-hover: 0 18px 34px rgba(34, 35, 70, .10);
-  --shadow-strong: 0 28px 82px rgba(3, 18, 12, .22);
+  --shadow-editorial: 0 4px 12px rgba(0, 0, 0, 0.04);
+  --shadow-card: 0 4px 12px rgba(0, 0, 0, 0.04);
+  --shadow-card-hover: 0 8px 24px rgba(0, 0, 0, 0.06);
+  --shadow-strong: 0 16px 32px rgba(0, 0, 0, 0.08);
   --shadow-inner-light: inset 0 1px 0 rgba(255,255,255,.035);
-  --shadow-tourism: 0 14px 34px rgba(4, 20, 13, .11), inset 0 1px 0 rgba(255,255,255,.70);
-  --shadow-tourism-hover: 0 20px 46px rgba(3, 18, 12, .16);
+  --shadow-tourism: 0 4px 12px rgba(0, 0, 0, 0.04), inset 0 1px 0 rgba(255,255,255,.70);
+  --shadow-tourism-hover: 0 8px 24px rgba(0, 0, 0, 0.06);
 
   /* === Category-Specific Colors === */
   --color-category-newsroom-accent: #35536f;
