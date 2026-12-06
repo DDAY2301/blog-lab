@@ -10,14 +10,14 @@ const safeUrl = value => {
   } catch { return ""; }
 };
 
-// Palette mapping for article templates
-const PALETTE_CLASSES = {
-  editorial: 'palette-editorial',
-  vibrant: 'palette-vibrant',
-  tourism: 'palette-tourism',
-  article: 'palette-article',
-  weekend: 'palette-weekend',
-  default: 'palette-article',
+// Category color mapping (NordPass style)
+const CATEGORY_COLORS = {
+  aktualno: 'bg-nordpass-blue',
+  kultura: 'bg-purple-500',
+  zabava: 'bg-pink-500',
+  sport: 'bg-green-500',
+  weekend: 'bg-amber-500',
+  dogodki: 'bg-indigo-500',
 };
 
 export default function ArticleCard({ article, featured = false }) {
@@ -33,81 +33,68 @@ export default function ArticleCard({ article, featured = false }) {
   const showImage = imageUrl && credit && source && !failed && !knownMismatch;
   const href = `${import.meta.env.BASE_URL || "/"}?article=${encodeURIComponent(article.id)}`;
 
-  // Template class for themed articles
-  const templateClass = article.template ? `article-template--${article.template}` : "";
-  const cardTemplateClass = article.template ? `article-card--${article.template}` : "";
-
-  // Palette class based on article template/category
-  const paletteKey = article.template ||
-    (article.category === 'kultura' ? 'vibrant' :
-     article.category === 'dogodki' ? 'tourism' :
-     article.category === 'weekend' ? 'weekend' :
-     'article');
-  const paletteClass = PALETTE_CLASSES[paletteKey] || PALETTE_CLASSES.default;
+  const categoryColor = CATEGORY_COLORS[article.category?.toLowerCase()] || 'bg-nordpass-blue';
 
   return (
-    <article
-      className={`bl-story ${featured ? "bl-story-featured" : ""} ${showImage ? "" : "bl-story-text"} ${templateClass} ${cardTemplateClass} ${paletteClass}`}
-    >
+    <article className={`bl-story nordpass-article-card ${featured ? "nordpass-article-card-featured" : ""}`}>
       {showImage && (
         <figure className="bl-story-media">
-          <a href={href} tabIndex={-1} aria-hidden="true">
+          <a href={href} className="nordpass-article-image-wrapper" aria-label={`Preberi članek: ${article.title}`}>
             <img
               src={imageUrl}
-              alt={stripTags(image.alt) || "Ilustrativna fotografija"}
+              alt={credit || article.title}
+              className="nordpass-article-image"
               loading={featured ? "eager" : "lazy"}
               decoding="async"
               fetchPriority={featured ? "high" : "auto"}
               onError={() => setFailed(true)}
             />
           </a>
-          <figcaption>
-            <a href={source} target="_blank" rel="noopener noreferrer">
-              {credit}
-            </a>
-          </figcaption>
+          {(credit || source) && (
+            <figcaption className="nordpass-article-image-credit">
+              {credit && (
+                <a
+                  href={source || "#"}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="nordpass-article-credit-link"
+                >
+                  {credit}
+                </a>
+              )}
+            </figcaption>
+          )}
         </figure>
       )}
-      <div className="bl-story-copy">
-        <div className="bl-story-meta">
-          <span>{article.category}</span>
-          <time dateTime={article.createdAt}>
-            {formatArticleDate(article.createdAt)}
-          </time>
+
+      <div className="bl-story-copy nordpass-article-content">
+        <div className="bl-story-meta nordpass-article-meta">
+          <span className={`nordpass-article-category ${categoryColor}`}>
+            {article.category}
+          </span>
         </div>
-        <h3>
-          <a href={href}>
+
+        <h3 className="nordpass-article-title">
+          <a href={href} className="nordpass-article-title-link">
             {article.title}
           </a>
         </h3>
-        <p>
-          {article.excerpt}
-        </p>
 
-        {/* CTA Buttons */}
-        <div className="bl-story-cta">
-          <a
-            href={href}
-            className="btn btn-primary"
-            aria-label={`Preberi članek: ${article.title}`}
-          >
-            Preberi članek
-          </a>
-          <a
-            href={`mailto:urednistvo@bloglab.eu?subject=Predlog: ${encodeURIComponent(article.title)}`}
-            className="btn btn-secondary"
-            aria-label={`Predlagaj spremembo: ${article.title}`}
-          >
-            Predlagaj
-          </a>
-        </div>
+        {article.excerpt && (
+          <p className="nordpass-article-excerpt">
+            {article.excerpt}
+          </p>
+        )}
 
         <a
-          className="bl-story-link"
           href={href}
+          className="nordpass-article-readmore"
+          aria-label={`Preberi članek: ${article.title}`}
         >
-          Podrobneje
-          <span aria-hidden="true">→</span>
+          Preberi več
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ marginLeft: "0.5rem" }}>
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
         </a>
       </div>
     </article>

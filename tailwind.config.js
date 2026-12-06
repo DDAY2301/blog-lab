@@ -28,6 +28,15 @@ export default {
           charcoalLight: '#4A4A4A',
           charcoalDark: '#1A1A1A',
         },
+        // NordPass-inspired colors
+        nordpass: {
+          blue: '#00B4D8',
+          blueLight: '#48CAE4',
+          blueDark: '#0096C7',
+          charcoal: '#1A2432',
+          charcoalLight: '#2D3748',
+          charcoalDark: '#0F172A',
+        },
         // Semantic aliases
         primary: {
           DEFAULT: '#B496C3',
