@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-06T13:25:49+01:00",
-  "loop_count": 11662,
+  "updated_at": "2026-12-06T13:26:41+01:00",
+  "loop_count": 11663,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-06T13:25:26+01:00",
+      "last_learning_run": "2026-12-06T13:26:17+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 174440,
-          "last_seen": "2026-12-06T13:25:26+01:00",
+          "seen": 174447,
+          "last_seen": "2026-12-06T13:26:17+01:00",
           "last_title": "Danes praznuje slovenski šport: Zakaj je prav 23. september postal njegov dan? - telegraf.si",
           "last_provider": "google-news-si",
-          "published": 721082,
+          "published": 721146,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-06T13:25:38+01:00",
+      "last_learning_run": "2026-12-06T13:26:30+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 233115,
-          "last_seen": "2026-12-06T13:25:38+01:00",
-          "last_title": "[Video] Lojze Peterle: Nikoli nismo mislili na plan B (Slo 35 let, 5. 7. 2026) - Domovina.je",
+          "seen": 233131,
+          "last_seen": "2026-12-06T13:26:30+01:00",
+          "last_title": "Po Janši, ki noče feministične zunanje politike, se je s kritiko na njegov račun oglasila predsednica Pirc Musar - Info360",
           "last_provider": "google-news-si",
-          "published": 788564,
+          "published": 788634,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -450,14 +450,14 @@
       "current_source_count": 16,
       "example_titles": {
         "news.google.com": [
-          "Danes več kot 3000 volišč, Slovenija odloča o razvojnem zakonu - Dolenjskainfo.com",
+          "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
           "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
           "Nataša Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Slovenske novice"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-06T13:25:49+01:00",
+      "last_learning_run": "2026-12-06T13:26:41+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -581,11 +581,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 261036,
-          "last_seen": "2026-12-06T13:25:49+01:00",
+          "seen": 261057,
+          "last_seen": "2026-12-06T13:26:41+01:00",
           "last_title": "Policija razkrila dramatične podrobnosti nesreče v predoru Pletovarje: Tovornjak odbil vozilo še v druga dva - Žurnal24",
           "last_provider": "google-news-si",
-          "published": 421871,
+          "published": 421896,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -662,15 +662,6 @@
   "recent_articles": [],
   "recent_failures": [
     {
-      "file": "fallback-failed-20261206-130141.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
-    },
-    {
       "file": "fallback-failed-20261206-130416.json",
       "category": "kolesarstvo",
       "errors": [
@@ -744,6 +735,15 @@
     },
     {
       "file": "fallback-failed-20261206-132335.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
+    },
+    {
+      "file": "fallback-failed-20261206-132545.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
