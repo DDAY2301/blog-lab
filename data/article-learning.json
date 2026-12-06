@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-06T11:10:43+01:00",
-  "loop_count": 11585,
+  "updated_at": "2026-12-06T11:11:42+01:00",
+  "loop_count": 11586,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-06T11:10:21+01:00",
+      "last_learning_run": "2026-12-06T11:11:20+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -134,12 +134,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.498,
-          "seen": 173887,
-          "last_seen": "2026-12-06T11:10:21+01:00",
-          "last_title": "(VIDEO) Domen Prevc je olimpijski prvak! \"Kot otrok o tem nisem niti sanjal\" - Dnevnik",
+          "score": 2.502,
+          "seen": 173895,
+          "last_seen": "2026-12-06T11:11:20+01:00",
+          "last_title": "Danes praznuje slovenski šport: Zakaj je prav 23. september postal njegov dan? - telegraf.si",
           "last_provider": "google-news-si",
-          "published": 716154,
+          "published": 716218,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,7 +227,7 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 7,
+      "current_source_count": 8,
       "example_titles": {
         "news.google.com": [
           "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-06T11:10:33+01:00",
+      "last_learning_run": "2026-12-06T11:11:31+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 231878,
-          "last_seen": "2026-12-06T11:10:33+01:00",
+          "seen": 231894,
+          "last_seen": "2026-12-06T11:11:31+01:00",
           "last_title": "Po Janši, ki noče feministične zunanje politike, se je s kritiko na njegov račun oglasila predsednica Pirc Musar - Info360",
           "last_provider": "google-news-si",
-          "published": 783174,
+          "published": 783244,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-06T11:10:43+01:00",
+      "last_learning_run": "2026-12-06T11:11:42+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -581,11 +581,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 259486,
-          "last_seen": "2026-12-06T11:10:43+01:00",
+          "seen": 259505,
+          "last_seen": "2026-12-06T11:11:42+01:00",
           "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 419946,
+          "published": 419971,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -662,15 +662,6 @@
   "recent_articles": [],
   "recent_failures": [
     {
-      "file": "fallback-failed-20261206-090832.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
-    },
-    {
       "file": "fallback-failed-20261206-092336.json",
       "category": "kolesarstvo",
       "errors": [
@@ -744,6 +735,15 @@
     },
     {
       "file": "fallback-failed-20261206-105641.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
+    },
+    {
+      "file": "fallback-failed-20261206-111038.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
