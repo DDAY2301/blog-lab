@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..900&family=Inter:opsz,wght@14..32,100..900&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom properties for theming */
+:root {
+  --color-bg: #FAFAF8;
+  --color-text: #1A1A2E;
+  --color-muted: #6B6B7B;
+  --color-accent: #C9A86C;
+  --color-border: #E8E6E0;
+  --font-sans: 'Inter Variable', Inter, system-ui, sans-serif;
+  --font-serif: Merriweather, Georgia, serif;
+  --font-display: Fraunces, Merriweather, serif;
+}
+
+.dark {
+  --color-bg: #0F0F1A;
+  --color-text: #FEFEFE;
+  --color-muted: #9A9AB0;
+  --color-accent: #E8D5A8;
+  --color-border: #3A3A4A;
+}
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  @apply bg-brand-paperWarm text-brand-charcoal font-sans antialiased;
+  min-height: 100vh;
+}
+
+.dark body {
+  @apply bg-brand-ink text-brand-paper;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  @apply font-display text-brand-charcoal tracking-tight;
+}
+
+.dark h1, .dark h2, .dark h3, .dark h4, .dark h5, .dark h6 {
+  @apply text-brand-paper;
+}
+
+p {
+  @apply text-brand-muted leading-relaxed;
+}
+
+.dark p {
+  @apply text-brand-mutedLight;
+}
+
+a {
+  @apply text-brand-charcoal underline underline-offset-2 decoration-brand-border hover:decoration-brand-accent transition-all duration-fast;
+}
+
+.dark a {
+  @apply text-brand-paper decoration-brand-borderDark hover:decoration-brand-accentLight;
+}
+
+/* Focus styles */
+:focus-visible {
+  @apply outline-none ring-2 ring-brand-accent ring-offset-2 ring-offset-brand-paperWarm;
+}
+
+.dark :focus-visible {
+  @apply ring-offset-brand-ink;
+}
+
+/* Selection */
+::selection {
+  @apply bg-brand-accent/30 text-brand-charcoal;
+}
+
+.dark ::selection {
+  @apply bg-brand-accentLight/30 text-brand-paper;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-brand-border rounded-full;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  @apply bg-brand-borderDark;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-brand-muted;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  @apply bg-brand-mutedLight;
+}
+
+/* Article Grid */
+.article-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .article-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .article-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Utility classes */
+.container {
+  @apply max-w-container mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.container-wide {
+  @apply max-w-container-wide mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.prose {
+  @apply max-w-none;
+}
+
+.prose h1 { @apply text-display font-display font-bold; }
+.prose h2 { @apply text-h1 font-display font-semibold mt-10 mb-4; }
+.prose h3 { @apply text-h2 font-display font-semibold mt-8 mb-3; }
+.prose h4 { @apply text-h3 font-display font-medium mt-6 mb-2; }
+.prose p { @apply text-body text-brand-muted leading-relaxed mb-6; }
+.prose a { @apply text-brand-accent underline underline-offset-2 hover:decoration-brand-accentDark; }
+.prose strong { @apply font-semibold text-brand-charcoal; }
+.prose em { @apply italic; }
+.prose code { @apply bg-brand-muted px-1.5 py-0.5 rounded text-sm font-mono text-brand-accent; }
+.prose pre { @apply bg-brand-charcoal p-6 rounded-lg overflow-x-auto my-8; }
+.prose pre code { @apply bg-transparent p-0 text-brand-paper text-sm; }
+.prose blockquote { @apply border-l-4 border-brand-accent pl-6 my-8 italic text-brand-muted; }
+.prose ul, .prose ol { @apply my-6 pl-6; }
+.prose li { @apply mb-2 text-body text-brand-muted; }
+.prose img { @apply rounded-xl my-8 max-w-full h-auto; }
+.prose hr { @apply my-12 border-brand-border; }
+
+.dark .prose h1, .dark .prose h2, .dark .prose h3, .dark .prose h4 { @apply text-brand-paper; }
+.dark .prose p { @apply text-brand-mutedLight; }
+.dark .prose a { @apply text-brand-accentLight hover:decoration-brand-accent; }
+.dark .prose strong { @apply text-brand-paper; }
+.dark .prose code { @apply bg-brand-mutedDark text-brand-accentLight; }
+.dark .prose pre { @apply bg-brand-charcoalLight; }
+.dark .prose blockquote { @apply border-brand-accentLight text-brand-mutedLight; }
+.dark .prose hr { @apply border-brand-borderDark; }
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.animate-fade-in { animation: fadeIn 0.4s ease-out forwards; }
+.animate-slide-up { animation: slideUp 0.5s ease-out forwards; }
+.animate-slide-down { animation: slideDown 0.4s ease-out forwards; }
+.animate-scale-in { animation: scaleIn 0.3s ease-out forwards; }
+
+/* Staggered animations */
+.stagger-1 { animation-delay: 0.05s; }
+.stagger-2 { animation-delay: 0.1s; }
+.stagger-3 { animation-delay: 0.15s; }
+.stagger-4 { animation-delay: 0.2s; }
+.stagger-5 { animation-delay: 0.25s; }
+.stagger-6 { animation-delay: 0.3s; }
+
+/* Image loading */
+img {
+  @apply max-w-full h-auto;
+}
+
+img[loading="lazy"] {
+  @apply opacity-0 transition-opacity duration-500;
+}
+
+img[loading="lazy"].loaded {
+  @apply opacity-100;
+}
+
+/* Print styles */
+@media print {
+  .no-print { display: none !important; }
+  body { @apply bg-white text-black; }
+  a { @apply text-black underline; }
+  .prose { @apply max-w-none; }
+}
+
+/* High contrast mode */
+@media (prefers-contrast: high) {
+  :root {
+    --color-border: #000;
+    --color-text: #000;
+    --color-muted: #333;
+  }
+  .dark {
+    --color-border: #fff;
+    --color-text: #fff;
+    --color-muted: #ccc;
+  }
+}
