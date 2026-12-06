@@ -10,6 +10,16 @@ const safeUrl = value => {
   } catch { return ""; }
 };
 
+// Palette mapping for article templates
+const PALETTE_CLASSES = {
+  editorial: 'palette-editorial',
+  vibrant: 'palette-vibrant',
+  tourism: 'palette-tourism',
+  article: 'palette-article',
+  weekend: 'palette-weekend',
+  default: 'palette-article',
+};
+
 export default function ArticleCard({ article, featured = false }) {
   const [failed, setFailed] = useState(false);
   const image = article.displayHeroImage;
@@ -27,9 +37,17 @@ export default function ArticleCard({ article, featured = false }) {
   const templateClass = article.template ? `article-template--${article.template}` : "";
   const cardTemplateClass = article.template ? `article-card--${article.template}` : "";
 
+  // Palette class based on article template/category
+  const paletteKey = article.template ||
+    (article.category === 'kultura' ? 'vibrant' :
+     article.category === 'dogodki' ? 'tourism' :
+     article.category === 'weekend' ? 'weekend' :
+     'article');
+  const paletteClass = PALETTE_CLASSES[paletteKey] || PALETTE_CLASSES.default;
+
   return (
     <article
-      className={`bl-story ${featured ? "bl-story-featured" : ""} ${showImage ? "" : "bl-story-text"} ${templateClass} ${cardTemplateClass}`}
+      className={`bl-story ${featured ? "bl-story-featured" : ""} ${showImage ? "" : "bl-story-text"} ${templateClass} ${cardTemplateClass} ${paletteClass}`}
     >
       {showImage && (
         <figure className="bl-story-media">

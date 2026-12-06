@@ -85,6 +85,34 @@ export default {
             focus: 'rgba(180, 150, 195, 0.20)',
           },
         },
+        // Palette system for ArticleCard (5 palettes)
+        editorial: {
+          ink: '#1a2640',
+          paper: '#fffaf6',
+          accent: '#da426c',
+        },
+        vibrant: {
+          pink: '#e63c74',
+          blue: '#424cda',
+          lilac: '#eee7ff',
+          lime: '#e9f8ac',
+        },
+        tourism: {
+          bg: '#0b1710',
+          card: '#F7F2E8',
+          accent: '#f0a84d',
+        },
+        article: {
+          bg: '#1A2432',
+          paper: '#FDFBF7',
+          pink: '#B496C3',
+        },
+        weekend: {
+          bg: '#1a1a2e',
+          card: '#16213e',
+          accent: '#e94560',
+          gold: '#f5e6a0',
+        },
       },
       fontFamily: {
         sans: ['Inter', 'ui-sans-serif', 'system-ui', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'],
