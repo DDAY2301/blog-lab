@@ -23,95 +23,149 @@ const PUBLIC_WRITE_LOCK_NOTICE = "Javno pisanje in lokalno objavljanje sta zakle
 function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-title" style={{
-      minHeight: "540px",
-      padding: "var(--space-28) var(--space-10) var(--space-20)",
+      minHeight: "100vh",
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "center",
       position: "relative",
       overflow: "hidden",
-      borderBottom: "1px solid var(--color-border)",
-      background: "var(--color-background)"
+      background: "linear-gradient(180deg, var(--color-bg-dark) 0%, var(--color-ink) 50%, var(--color-ink-soft) 100%)"
     }}>
+      {/* Subtle atmospheric background */}
       <div style={{
         position: "absolute",
-        inset: "8% auto auto 58%",
-        width: "34rem",
-        height: "34rem",
-        borderRadius: "50%",
-        background: "radial-gradient(circle, color-mix(in srgb, var(--color-accent) 14%), transparent 68%)",
-        zIndex: 0,
+        inset: 0,
+        background:
+          "radial-gradient(ellipse 80% 60% at 50% 20%, rgba(201, 168, 76, 0.06) 0%, transparent 60%)," +
+          "radial-gradient(ellipse 60% 40% at 80% 80%, rgba(184, 124, 76, 0.05) 0%, transparent 50%)," +
+          "radial-gradient(ellipse 40% 30% at 10% 90%, rgba(201, 168, 76, 0.04) 0%, transparent 50%)",
         pointerEvents: "none"
       }} />
-      <div className="container" style={{ position: "relative", zIndex: 1, maxWidth: "800px" }}>
+
+      {/* Subtle grid pattern */}
+      <div style={{
+        position: "absolute",
+        inset: 0,
+        backgroundImage:
+          "linear-gradient(rgba(201, 168, 76, 0.02) 1px, transparent 1px)," +
+          "linear-gradient(90deg, rgba(201, 168, 76, 0.02) 1px, transparent 1px)",
+        backgroundSize: "80px 80px",
+        maskImage: "radial-gradient(ellipse 120% 100% at 50% 50%, black 30%, transparent 80%)",
+        pointerEvents: "none",
+        opacity: 0.5
+      }} />
+
+      <div className="container" style={{ position: "relative", zIndex: 1, maxWidth: "800px", paddingTop: "var(--space-24)", paddingBottom: "var(--space-24)" }}>
         <div className="eyebrow" style={{
-          display: "flex",
+          display: "inline-flex",
           alignItems: "center",
           gap: "var(--space-2)",
-          color: "var(--color-accent)",
-          fontSize: "var(--text-xs)",
-          fontWeight: 800,
-          letterSpacing: "var(--tracking-widest)",
-          textTransform: "uppercase"
+          padding: "var(--space-2) var(--space-4)",
+          background: "rgba(201, 168, 76, 0.1)",
+          border: "1px solid rgba(201, 168, 76, 0.2)",
+          borderRadius: "var(--radius-full)",
+          width: "fit-content",
+          marginBottom: "var(--space-6)"
         }}>
-          <span style={{ width: "24px", height: "2px", background: "var(--color-orange)" }} />
-          ZGODBE, DOGODKI IN VSE VMES
+          <span style={{ width: "6px", height: "6px", background: "var(--color-accent)", borderRadius: "50%", boxShadow: "0 0 12px rgba(201, 168, 76, 0.5)" }} />
+          <span style={{
+            fontSize: "var(--text-xs)",
+            fontWeight: 700,
+            letterSpacing: "var(--tracking-widest)",
+            textTransform: "uppercase",
+            color: "var(--color-accent)"
+          }}>
+            Blog Lab — Urejeni vsebini
+          </span>
         </div>
+
         <h1 id="hero-title" style={{
           maxWidth: "780px",
-          margin: "var(--space-5) 0",
-          font: "700 var(--text-5xl)/var(--leading-tight) var(--font-heading)",
+          margin: "var(--space-6) 0 var(--space-8)",
+          font: "800 var(--text-5xl)/var(--leading-tight) var(--font-heading)",
           letterSpacing: "var(--tracking-tighter)",
-          textWrap: "balance"
+          textWrap: "balance",
+          color: "var(--color-paper)"
         }}>
           Tvoj dan. <em style={{ color: "var(--color-accent)", fontWeight: 400 }}>Tvoje zgodbe.</em>
         </h1>
+
         <p style={{
           maxWidth: "560px",
-          margin: "0 0 var(--space-7)",
+          margin: "0 0 var(--space-10)",
           fontSize: "var(--text-xl)",
           lineHeight: "var(--leading-relaxed)",
-          color: "var(--color-muted-foreground)"
+          color: "var(--color-muted-foreground)",
+          fontWeight: 400
         }}>
           Od svežih novic do koncertov in izletov. Manj šuma, več zanimivih zgodb — na enem mestu.
         </p>
-        <div style={{ display: "flex", gap: "var(--space-3)", flexWrap: "wrap", marginTop: "var(--space-2)" }}>
-          <a href="/?view=aktualno" className="primary" style={{
-            minHeight: "48px",
-            padding: "0 var(--space-5)",
-            borderRadius: "var(--radius-md)",
+
+        <div style={{ display: "flex", gap: "var(--space-4)", flexWrap: "wrap", marginTop: "var(--space-4)" }}>
+          <a href="/?view=aktualno" className="btn btn-primary btn-lg" style={{
+            minHeight: "52px",
+            padding: "0 var(--space-8)",
+            borderRadius: "var(--radius-full)",
             display: "inline-flex",
             alignItems: "center",
             justifyContent: "center",
-            gap: "var(--space-2)",
+            gap: "var(--space-3)",
             cursor: "pointer",
             fontWeight: 700,
-            background: "var(--color-accent)",
+            background: "linear-gradient(135deg, var(--color-accent) 0%, var(--color-accent-hover) 100%)",
             color: "var(--color-on-accent)",
-            boxShadow: "0 7px 16px rgba(236, 72, 153, 0.18)",
+            boxShadow: "0 8px 32px rgba(236, 72, 153, 0.25)",
             textDecoration: "none",
-            transition: "transform var(--duration-fast), background var(--duration-fast)"
+            transition: "transform var(--duration-normal), box-shadow var(--duration-normal)"
           }}>
             Preberi najnovejše
-            <svg className="icon" viewBox="0 0 24 24" style={{ width: "18px", height: "18px", fill: "none", stroke: "currentColor", strokeWidth: 1.8, strokeLinecap: "round", strokeLinejoin: "round" }}><path d="M12 5v14M19 12H5"/></svg>
+            <svg className="icon" viewBox="0 0 24 24" style={{ width: "20px", height: "20px", fill: "none", stroke: "currentColor", strokeWidth: 2, strokeLinecap: "round", strokeLinejoin: "round" }}><path d="M5 12h14M12 5l7 7-7 7"/></svg>
           </a>
-          <a href="/?view=dogodki" className="secondary" style={{
-            minHeight: "48px",
-            padding: "0 var(--space-5)",
-            borderRadius: "var(--radius-md)",
+          <a href="/?view=dogodki" className="btn btn-secondary btn-lg" style={{
+            minHeight: "52px",
+            padding: "0 var(--space-8)",
+            borderRadius: "var(--radius-full)",
             display: "inline-flex",
             alignItems: "center",
             justifyContent: "center",
-            gap: "var(--space-2)",
+            gap: "var(--space-3)",
             cursor: "pointer",
             fontWeight: 700,
-            background: "var(--color-card)",
-            border: "1px solid var(--color-border)",
+            background: "rgba(255, 255, 255, 0.06)",
+            border: "1px solid rgba(255, 255, 255, 0.12)",
             color: "var(--color-foreground)",
             textDecoration: "none",
-            transition: "border-color var(--duration-fast), color var(--duration-fast)"
+            transition: "all var(--duration-normal)"
           }}>
             Kaj se dogaja?
-            <svg className="icon" viewBox="0 0 24 24" style={{ width: "18px", height: "18px", fill: "none", stroke: "currentColor", strokeWidth: 1.8, strokeLinecap: "round", strokeLinejoin: "round" }}><path d="M8 7v10M12 7v10M16 7v10"/></svg>
+            <svg className="icon" viewBox="0 0 24 24" style={{ width: "20px", height: "20px", fill: "none", stroke: "currentColor", strokeWidth: 2, strokeLinecap: "round", strokeLinejoin: "round" }}><path d="M8 7v10M12 7v10M16 7v10"/></svg>
           </a>
         </div>
+      </div>
+
+      {/* Scroll indicator */}
+      <div style={{
+        position: "absolute",
+        bottom: "var(--space-10)",
+        left: "50%",
+        transform: "translateX(-50%)",
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        gap: "var(--space-3)",
+        color: "var(--color-muted)",
+        fontSize: "var(--text-xs)",
+        letterSpacing: "var(--tracking-widest)",
+        textTransform: "uppercase",
+        opacity: 0.6
+      }}>
+        <span>Scroll to Explore</span>
+        <div style={{
+          width: "1px",
+          height: "48px",
+          background: "linear-gradient(180deg, transparent, var(--color-accent), transparent)",
+          animation: "scroll-line 2s ease-in-out infinite"
+        }} />
       </div>
     </section>
   );
@@ -169,25 +223,26 @@ function CategoryNav({ activeCategory, onCategoryChange }) {
 
 function Section({ title, children, action, actionLabel }) {
   return (
-    <section className="feed" aria-labelledby={title.toLowerCase().replace(/\s+/g, '-')} style={{ padding: "var(--space-20) 0 var(--space-24)" }}>
-      <div className="container">
+    <section className="feed" aria-labelledby={title.toLowerCase().replace(/\s+/g, '-')} style={{ padding: "var(--space-16) 0" }}>
+      <div className="container-prose">
         <header className="section-heading" style={{
           display: "flex",
           justifyContent: "space-between",
           alignItems: "flex-end",
-          marginBottom: "var(--space-8)",
-          paddingBottom: "var(--space-4)",
+          marginBottom: "var(--space-10)",
+          paddingBottom: "var(--space-5)",
           borderBottom: "1px solid var(--color-border)"
         }}>
           <h2 id={title.toLowerCase().replace(/\s+/g, '-')} style={{
-            margin: "var(--space-2) 0 0",
-            font: "700 var(--text-3xl)/var(--leading-tight) var(--font-heading)",
-            letterSpacing: "var(--tracking-tight)"
+            margin: 0,
+            font: "800 var(--text-3xl)/var(--leading-tight) var(--font-heading)",
+            letterSpacing: "var(--tracking-tighter)",
+            color: "var(--color-foreground)"
           }}>
             {title}
           </h2>
           {action && (
-            <a href={action} className="secondary small" style={{
+            <a href={action} style={{
               color: "var(--color-accent)",
               textDecoration: "underline",
               textUnderlineOffset: "3px",
@@ -198,7 +253,15 @@ function Section({ title, children, action, actionLabel }) {
             </a>
           )}
         </header>
-        {children}
+        <div style={{
+          background: "var(--color-surface-elevated)",
+          border: "1px solid var(--color-border)",
+          borderRadius: "var(--radius-xl)",
+          padding: "var(--space-8)",
+          boxShadow: "0 4px 24px rgba(0, 0, 0, 0.06)"
+        }}>
+          {children}
+        </div>
       </div>
     </section>
   );
@@ -277,7 +340,8 @@ function App() {
           }}>
             <span className="brand-word">blog <span style={{ color: "var(--color-accent)" }}>lab</span></span>
           </button>
-          <nav className="desktop-nav" style={{ display: "flex", gap: "var(--space-1)" }}>
+
+          <nav className="desktop-nav" style={{ display: "flex", gap: "var(--space-2)", alignItems: "center" }}>
             {CATEGORIES.map((cat) => (
               <button
                 key={cat.slug}
@@ -299,6 +363,34 @@ function App() {
               </button>
             ))}
           </nav>
+
+          {/* Mobile category dropdown */}
+          <div style={{ display: "none" }} className="mobile-nav">
+            <select
+              value={activeCategory}
+              onChange={(e) => handleCategoryChange(e.target.value)}
+              style={{
+                padding: "var(--space-2) var(--space-4)",
+                borderRadius: "var(--radius-full)",
+                border: "1px solid var(--color-border)",
+                background: "var(--color-surface-elevated)",
+                color: "var(--color-foreground)",
+                fontSize: "var(--text-sm)",
+                fontWeight: 600,
+                cursor: "pointer",
+                appearance: "none",
+                backgroundImage: "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23c9a84c' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E\")",
+                backgroundRepeat: "no-repeat",
+                backgroundPosition: "right var(--space-3) center",
+                paddingRight: "var(--space-10)"
+              }}
+            >
+              <option value="all">Vse kategorije</option>
+              {CATEGORIES.map((cat) => (
+                <option key={cat.slug} value={cat.slug}>{cat.label}</option>
+              ))}
+            </select>
+          </div>
 
         </div>
       </header>
@@ -724,7 +816,7 @@ function ArticleDetail({ articleId, onClose }) {
             </p>
           </div>
           <div
-            className="article-body"
+            className="article-body prose"
             style={{
               color: "color-mix(in srgb, var(--color-foreground) 93%, #000)",
               font: "400 var(--text-base)/var(--leading-loose) var(--font-heading)",

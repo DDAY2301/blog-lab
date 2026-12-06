@@ -1274,6 +1274,25 @@ footer a {
   }
 }
 
+/* Mobile nav dropdown */
+@media (max-width: 768px) {
+  .desktop-nav {
+    display: none;
+  }
+  .mobile-nav {
+    display: block !important;
+  }
+  .mobile-nav select {
+    width: 200px;
+  }
+}
+
+/* Scroll line animation */
+@keyframes scroll-line {
+  0%, 100% { transform: scaleY(0.3); opacity: 0.4; }
+  50% { transform: scaleY(1); opacity: 1; }
+}
+
 /* Contact Editor Widget */
 .contact-editor-widget {
   position: fixed;
