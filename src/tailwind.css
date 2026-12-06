@@ -20,44 +20,52 @@
   /* === Swedish Modern Color System (Pastels + Nature) === */
   --bg-base: #FDFBF7;           /* Soft warm white */
   --bg-card: #FFFFFF;           /* Pure white for cards */
-  --bg-muted: #F5F2ED;          /* Subtle warm gray */
+  --bg-muted: #F5F3EF;          /* Subtle warm gray */
 
-  --text-primary: #2D3446;      /* Deep charcoal (not pure black) */
-  --text-secondary: #4A5568;    /* Medium gray */
-  --text-muted: #8A94A3;        /* Light gray for captions */
+  --text-primary: #2D2D2D;      /* Deep charcoal */
+  --text-secondary: #4A4A4A;    /* Medium gray */
+  --text-muted: #9A9A9A;        /* Light gray for captions */
   --text-inverse: #FFFFFF;
 
   --accent-pink: #B496C3;       /* Ljubljana pink/gray - buttons, highlights */
   --accent-pink-hover: #A080B0; /* Darker pink for hover */
-  --accent-pink-light: #E8DFED; /* Light pink for backgrounds */
+  --accent-pink-light: #E8D5F0; /* Light pink for backgrounds */
 
   --accent-blue: #8FA0B5;       /* Slovenian blue - links, cards */
   --accent-blue-hover: #7A8BA3; /* Darker blue for hover */
-  --accent-blue-light: #E8EDF2; /* Light blue for backgrounds */
+  --accent-blue-light: #D0D8E8; /* Light blue for backgrounds */
+
+  --accent-sage: #A8B8A0;       /* Sage green */
+  --accent-sage-light: #E8EDE6;
+  --accent-sage-dark: #7A8A72;
+
+  --accent-terracotta: #D4A574; /* Terracotta */
+  --accent-terracotta-light: #F0E5DB;
+  --accent-terracotta-dark: #B88A5A;
 
   --border-subtle: #E8E4DD;     /* Warm subtle border */
-  --border-default: #DCD8D0;    /* Default border */
+  --border-default: #D8D2C8;    /* Default border */
 
   --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.04);
-  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.06);
-  --shadow-elevated: 0 16px 32px rgba(0, 0, 0, 0.08);
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.03);
+  --shadow-card-hover: 0 12px 28px rgba(0, 0, 0, 0.06);
+  --shadow-elevated: 0 20px 40px rgba(0, 0, 0, 0.08);
 
-  --focus-ring: rgba(180, 150, 195, 0.4);  /* Pink focus ring */
+  --focus-ring: rgba(180, 150, 195, 0.4);
   --focus-ring-offset: 2px;
 
   /* === Legacy mappings for backward compatibility === */
   --bg-dark: #FDFBF7;
   --bg-light: #FDFBF7;
-  --bg-light: #FDFBF7;
   --surface: #FFFFFF;
   --surface-elevated: #FAFAF8;
-  --surface-hover: #F5F2ED;
-  --text-primary: #2D3446;
-  --text-secondary: #4A5568;
-  --text-muted: #8A94A3;
+  --surface-hover: #F5F3EF;
+  --text-primary: #2D2D2D;
+  --text-secondary: #4A4A4A;
+  --text-muted: #9A9A9A;
   --text-inverse: #FFFFFF;
   --border-light: #E8E4DD;
-  --border-medium: #DCD8D0;
+  --border-medium: #D8D2C8;
   --focus-ring: rgba(180, 150, 195, 0.4);
   --focus-ring-offset: 2px;
 
@@ -200,15 +208,15 @@
 
   --color-category-studio-accent: #3479d8;
   --color-category-studio-soft: #e8f2ff;
-  --color-category-studio-strong: #174d8c;
+  --color-category-studio-strong: #174d8c.
 
   --color-category-fieldnote-accent: #8a7449;
   --color-category-fieldnote-soft: #f4eddf;
-  --color-category-fieldnote-strong: #5a4727;
+  --color-category-fieldnote-strong: #5a4727.
 
   --color-category-magazine-accent: #c45f83;
   --color-category-magazine-soft: #faeaf0;
-  --color-category-magazine-strong: #813853;
+  --color-category-magazine-strong: #813853.
 
   /* === Tourism Dark Theme === */
   --color-tourism-bg: #0b1710;
@@ -220,50 +228,50 @@
   --color-tourism-accent: #f0a84d;
   --color-tourism-accent-hover: #f6bb70;
   --color-tourism-brand-mark: #f0b15f;
-  --color-tourism-brand-mark-text: #153323;
+  --color-tourism-brand-mark-text: #153323.
   --color-tourism-header-bg: rgba(10,28,18,.72);
-  --color-tourism-header-border: rgba(255,255,255,.12);
+  --color-tourism-header-border: rgba(255,255,255,.12).
 
   /* === Event/Calendar Colors === */
-  --color-event-concert: #8b5cf6;
-  --color-event-exhibition: #3b82f6;
-  --color-event-festival: #ec4899;
-  --color-event-club: #6366f1;
-  --color-event-other: #6b7280;
+  --color-event-concert: #8b5cf6.
+  --color-event-exhibition: #3b82f6.
+  --color-event-festival: #ec4899.
+  --color-event-club: #6366f1.
+  --color-event-other: #6b7280.
 
   /* === Font Families === */
   --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-serif: Georgia, "Times New Roman", serif;
   --font-display: ui-sans-serif, system-ui, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
-  --font-editorial: "Iowan Old Style", "Baskerville", "Palatino Linotype", Georgia, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace.
+  --font-editorial: "Iowan Old Style", "Baskerville", "Palatino Linotype", Georgia, serif.
 
   /* === Fluid Typography === */
   --text-hero: clamp(43px, 6.6vw, 86px);
   --text-hero-sm: clamp(38px, 11vw, 57px);
-  --text-heading-xl: clamp(42px, 7vw, 68px);
-  --text-heading-lg: clamp(35px, 4vw, 52px);
-  --text-heading-md: clamp(24px, 3vw, 34px);
-  --text-heading-sm: clamp(20px, 2vw, 26px);
-  --text-body-lg: 18px;
-  --text-body-md: 17px;
-  --text-body-sm: 15px;
-  --text-caption: 12px;
-  --text-meta: 11px;
-  --text-kicker: 11px;
+  --text-heading-xl: clamp(42px, 7vw, 68px).
+  --text-heading-lg: clamp(35px, 4vw, 52px).
+  --text-heading-md: clamp(24px, 3vw, 34px).
+  --text-heading-sm: clamp(20px, 2vw, 26px).
+  --text-body-lg: 18px.
+  --text-body-md: 17px.
+  --text-body-sm: 15px.
+  --text-caption: 12px.
+  --text-meta: 11px.
+  --text-kicker: 11px.
 
-  --leading-hero: 1.02;
-  --leading-heading: 1.12;
-  --leading-body: 1.78;
-  --leading-body-tight: 1.6;
-  --leading-meta: 1.35;
-  --leading-kicker: 1.5;
+  --leading-hero: 1.02.
+  --leading-heading: 1.12.
+  --leading-body: 1.78.
+  --leading-body-tight: 1.6.
+  --leading-meta: 1.35.
+  --leading-kicker: 1.5.
 
-  --tracking-hero: -0.067em;
-  --tracking-heading: -0.055em;
-  --tracking-body: 0;
-  --tracking-meta: 0.04em;
-  --tracking-kicker: 0.16em;
+  --tracking-hero: -0.067em.
+  --tracking-heading: -0.055em.
+  --tracking-body: 0.
+  --tracking-meta: 0.04em.
+  --tracking-kicker: 0.16em.
 
   /* === Spacing Scale === */
   --space-18: 4.5rem;  /* 72px */
@@ -278,53 +286,93 @@
   --container-article: min(768px, calc(100% - 48px));
 
   /* === Border Radius === */
-  --radius-card: 20px;
-  --radius-card-sm: 16px;
-  --radius-card-lg: 24px;
-  --radius-pill: 9999px;
-  --radius-editorial: 30px;
-  --radius-editorial-sm: 22px;
+  --radius-card: 12px.
+  --radius-card-sm: 8px.
+  --radius-card-lg: 16px.
+  --radius-pill: 9999px.
+  --radius-editorial: 20px.
+  --radius-editorial-sm: 14px.
 
   /* === Background Images === */
   --bg-hero-gradient: radial-gradient(ellipse at 92% 10%,#ffd1e1 0%,transparent 33%), radial-gradient(ellipse at 73% 80%,#e0dcff 0%,transparent 35%), linear-gradient(120deg,#fff8eb 0%,#fff5f9 52%,#fff7ec 100%);
   --bg-hero-tourism: linear-gradient(90deg,rgba(7,24,14,.88) 0%,rgba(7,24,14,.63) 52%,rgba(7,24,14,.25) 100%);
   --bg-card-gradient: linear-gradient(115deg,#fff 60%,#fff5ed);
-  --bg-card-text: linear-gradient(130deg,#fff,#f8f2ff);
-  --bg-events-preview: linear-gradient(128deg,#f3efff,#fff3f6 75%,#fff8e6);
-  --bg-tourism-shell: radial-gradient(circle at 72% 8%, rgba(169, 184, 154, .10), transparent 34%), linear-gradient(145deg, rgba(32, 68, 52, .94), rgba(21, 53, 40, .96));
-  --bg-article-premium: radial-gradient(circle at 88% 8%, color-mix(in srgb, var(--mint) 78%, transparent), transparent 34%), linear-gradient(145deg, color-mix(in srgb, var(--white) 98%, transparent), color-mix(in srgb, var(--paper) 86%, var(--white)));
-  --bg-editorial-page: linear-gradient(180deg, color-mix(in srgb, var(--white) 98%, transparent), color-mix(in srgb, var(--paper) 18%, var(--white)));
+  --bg-card-text: linear-gradient(130deg,#fff,#f8f2ff).
+  --bg-events-preview: linear-gradient(128deg,#f3efff,#fff3f6 75%,#fff8e6).
+  --bg-tourism-shell: radial-gradient(circle at 72% 8%, rgba(169, 184, 154, .10), transparent 34%), linear-gradient(145deg, rgba(32, 68, 52, .94), rgba(21, 53, 40, .96)).
+  --bg-article-premium: radial-gradient(circle at 88% 8%, color-mix(in srgb, var(--mint) 78%, transparent), transparent 34%), linear-gradient(145deg, color-mix(in srgb, var(--white) 98%, transparent), color-mix(in srgb, var(--paper) 86%, var(--white))).
+  --bg-editorial-page: linear-gradient(180deg, color-mix(in srgb, var(--white) 98%, transparent), color-mix(in srgb, var(--paper) 18%, var(--white))).
 
   /* === Animations === */
   --animate-skeleton: skeleton-loading 1.5s infinite;
-  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
-  --animate-travel-scene: travelScene 30s infinite ease-in-out;
-  --animate-fade-in: fadeIn 0.3s var(--ease-out);
-  --animate-slide-up: slideUp 0.4s var(--ease-out);
-  --animate-slide-down: slideDown 0.3s var(--ease-out);
+  --animate-pulse-slow: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite.
+  --animate-travel-scene: travelScene 30s infinite ease-in-out.
+  --animate-fade-in: fadeIn 0.3s var(--ease-out).
+  --animate-slide-up: slideUp 0.4s var(--ease-out).
+  --animate-slide-down: slideDown 0.3s var(--ease-out).
 
   /* === Transitions === */
-  --transition-fast: 150ms;
-  --transition-normal: 180ms;
-  --transition-slow: 220ms;
-  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
-  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
-  --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  --transition-fast: 150ms.
+  --transition-normal: 180ms.
+  --transition-slow: 220ms.
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1).
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1).
+  --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55).
 
   /* === Duration Tokens === */
-  --duration-instant: 0ms;
-  --duration-fast: 150ms;
-  --duration-normal: 250ms;
-  --duration-slow: 350ms;
+  --duration-instant: 0ms.
+  --duration-fast: 150ms.
+  --duration-normal: 250ms.
+  --duration-slow: 350ms.
 
   /* === Z-Index Scale === */
-  --z-header: 25;
-  --z-category-nav: 15;
-  --z-modal-backdrop: 50;
-  --z-modal: 51;
-  --z-toast: 100;
-  --z-language-tools: 80;
-  --z-terminal: 1000;
+  --z-header: 50.
+  --z-category-nav: 40.
+  --z-banner: 30.
+  --z-sidebar: 20.
+  --z-modal-backdrop: 50.
+  --z-modal: 51.
+  --z-toast: 100.
+  --z-language-tools: 80.
+  --z-terminal: 1000.
+}
+
+/* === Dark Mode (Fuwari-inspired) === */
+.dark {
+  --bg-base: #1A1A1A;
+  --bg-card: #242424;
+  --bg-muted: #2A2A2A;
+
+  --text-primary: #F5F3EF;
+  --text-secondary: #B8B4AD;
+  --text-muted: #8A8680;
+  --text-inverse: #1A1A1A;
+
+  --accent-pink: #C8A8D8;
+  --accent-pink-hover: #B496C3;
+  --accent-pink-light: rgba(180, 150, 195, 0.16);
+
+  --accent-blue: #A8B8D0;
+  --accent-blue-hover: #8FA0B5;
+  --accent-blue-light: rgba(143, 160, 181, 0.16);
+
+  --accent-sage: #B8C8B0;
+  --accent-sage-light: rgba(168, 184, 160, 0.16);
+  --accent-sage-dark: #9AA892;
+
+  --accent-terracotta: #E0B890;
+  --accent-terracotta-light: rgba(212, 165, 116, 0.16);
+  --accent-terracotta-dark: #C8A078;
+
+  --border-subtle: #3A3836;
+  --border-default: #4A4744;
+
+  --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.16);
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.12);
+  --shadow-card-hover: 0 12px 28px rgba(0, 0, 0, 0.2);
+  --shadow-elevated: 0 20px 40px rgba(0, 0, 0, 0.24);
+
+  --focus-ring: rgba(200, 168, 216, 0.4);
 }
 
 @keyframes skeleton-loading {
@@ -1971,13 +2019,35 @@ footer a {
 
 /* === Template-Inspired UI Components (StartBootstrap Clean Blog + Freelancer) === */
 
-/* Clean Blog-style Header */
-.navbar-clean {
-  position: fixed;
+/* Banner Wrapper - Fuwari-inspired overlap layout */
+.banner-wrapper {
+  position: absolute;
   top: 0;
   left: 0;
   right: 0;
-  z-index: var(--z-sticky);
+  height: 45vh;
+  min-height: 280px;
+  max-height: 400px;
+  z-index: var(--z-banner);
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.banner-image {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.3s ease-out;
+}
+
+/* Clean Blog-style Header */
+.navbar-clean {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-header);
   background: rgba(253, 251, 247, 0.95);
   backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--border-subtle);
@@ -2036,13 +2106,14 @@ footer a {
 
 /* Hero Section - Freelancer/Modern Style */
 .hero-modern {
-  min-height: 80vh;
+  min-height: 60vh;
   display: flex;
   align-items: center;
   justify-content: center;
   position: relative;
   overflow: hidden;
-  background: linear-gradient(180deg, var(--bg-base) 0%, var(--bg-muted) 100%);
+  background: linear-gradient(180deg, transparent 0%, var(--bg-base) 60%, var(--bg-muted) 100%);
+  padding-top: 0;
 }
 
 .hero-modern::before {
@@ -2053,6 +2124,14 @@ footer a {
     radial-gradient(ellipse 60% 40% at 50% 10%, rgba(180, 150, 195, 0.08) 0%, transparent 50%),
     radial-gradient(ellipse 40% 30% at 80% 90%, rgba(143, 160, 181, 0.06) 0%, transparent 40%);
   pointer-events: none;
+}
+
+/* Main content container to position after banner */
+.main-content-wrapper {
+  position: relative;
+  z-index: 1;
+  background: var(--bg-base);
+  min-height: 100vh;
 }
 
 .hero-modern .grid-pattern {

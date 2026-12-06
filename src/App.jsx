@@ -20,66 +20,151 @@ const CATEGORIES = [
 const TERMINAL_URL = "https://blog-lab.dan-grmusa.workers.dev/";
 const PUBLIC_WRITE_LOCK_NOTICE = "Javno pisanje in lokalno objavljanje sta zaklenjena. Objave se dodajajo samo prek zasebnega terminala, publisher agenta in odobrenega workflowa.";
 
+// Theme Toggle Component (Fuwari-inspired)
+function ThemeToggle() {
+  const [theme, setTheme] = useState(() => {
+    if (typeof window !== 'undefined') {
+      return localStorage.getItem('theme') || 'auto';
+    }
+    return 'auto';
+  });
+
+  useEffect(() => {
+    const root = document.documentElement;
+    const applyTheme = (t) => {
+      if (t === 'dark') {
+        root.classList.add('dark');
+      } else if (t === 'light') {
+        root.classList.remove('dark');
+      } else {
+        if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          root.classList.add('dark');
+        } else {
+          root.classList.remove('dark');
+        }
+      }
+    };
+    applyTheme(theme);
+    localStorage.setItem('theme', theme);
+
+    const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
+    const handleChange = () => {
+      if (theme === 'auto') applyTheme('auto');
+    };
+    mediaQuery.addEventListener('change', handleChange);
+    return () => mediaQuery.removeEventListener('change', handleChange);
+  }, [theme]);
+
+  const themes = [
+    { value: 'light', label: 'Svetlo', icon: '☀️' },
+    { value: 'dark', label: 'Temno', icon: '🌙' },
+    { value: 'auto', label: 'Sistem', icon: '💻' },
+  ];
+
+  return (
+    <div className="theme-toggle" role="group" aria-label="Theme selection">
+      {themes.map((t) => (
+        <button
+          key={t.value}
+          className={`theme-toggle-btn ${theme === t.value ? 'active' : ''}`}
+          onClick={() => setTheme(t.value)}
+          aria-pressed={theme === t.value}
+          aria-label={t.label}
+          style={{
+            border: 0,
+            background: theme === t.value ? 'var(--accent-pink)' : 'transparent',
+            color: theme === t.value ? 'var(--text-inverse)' : 'var(--text-secondary)',
+            padding: 'var(--space-2) var(--space-3)',
+            borderRadius: 'var(--radius-full)',
+            cursor: 'pointer',
+            fontWeight: 600,
+            fontSize: 'var(--text-xs)',
+            whiteSpace: 'nowrap',
+            transition: 'all var(--duration-fast)',
+            display: 'flex',
+            alignItems: 'center',
+            gap: 'var(--space-1)',
+          }}
+        >
+          <span>{t.icon}</span>
+          <span>{t.label}</span>
+        </button>
+      ))}
+    </div>
+  );
+}
+
 function Hero() {
   return (
-    <section className="hero-modern" aria-labelledby="hero-title">
-      <div className="grid-pattern" aria-hidden="true" />
-
-      <div className="hero-content">
-        <div className="eyebrow-badge">
-          <span className="eyebrow-dot" />
-          <span className="eyebrow-text">Blog Lab — Urejeni vsebini</span>
-        </div>
-
-        <h1 id="hero-title" className="hero-title">
-          Tvoj dan. <em>Tvoje zgodbe.</em>
-        </h1>
-
-        <p className="hero-subtitle">
-          Od svežih novic do koncertov in izletov. Manj šuma, več zanimivih zgodb — na enem mestu.
-        </p>
-
-        <div className="hero-actions">
-          <a href="/?view=aktualno" className="btn-clean btn-clean-primary">
-            Preberi najnovejše
-            <svg className="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-          <a href="/?view=dogodki" className="btn-clean btn-clean-secondary">
-            Kaj se dogaja?
-            <svg className="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M8 7v10M12 7v10M16 7v10"/></svg>
-          </a>
-        </div>
+    <>
+      {/* Banner image - Fuwari-inspired overlap */}
+      <div className="banner-wrapper" aria-hidden="true" style={{
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        right: 0,
+        height: '45vh',
+        minHeight: '280px',
+        maxHeight: '400px',
+        zIndex: 0,
+        pointerEvents: 'none',
+      }}>
+        <div className="banner-image" style={{
+          width: '100%',
+          height: '100%',
+          backgroundImage: 'linear-gradient(135deg, rgba(180, 150, 195, 0.15) 0%, rgba(143, 160, 181, 0.12) 50%, rgba(168, 184, 160, 0.10) 100%)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+        }} />
       </div>
 
-      {/* Scroll indicator */}
-      <div className="scroll-indicator" aria-hidden="true">
-        <span>Scroll to Explore</span>
-        <div className="scroll-line" />
-      </div>
-    </section>
+      <section className="hero-modern" aria-labelledby="hero-title" style={{ position: 'relative', zIndex: 1 }}>
+        <div className="grid-pattern" aria-hidden="true" />
+
+        <div className="hero-content">
+          <div className="eyebrow-badge">
+            <span className="eyebrow-dot" />
+            <span className="eyebrow-text">Blog Lab — Urejeni vsebini</span>
+          </div>
+
+          <h1 id="hero-title" className="hero-title">
+            Tvoj dan. <em>Tvoje zgodbe.</em>
+          </h1>
+
+          <p className="hero-subtitle">
+            Od svežih novic do koncertov in izletov. Manj šuma, več zanimivih zgodb — na enem mestu.
+          </p>
+
+          <div className="hero-actions">
+            <a href="/?view=aktualno" className="btn-clean btn-clean-primary">
+              Preberi najnovejše
+              <svg className="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="/?view=dogodki" className="btn-clean btn-clean-secondary">
+              Kaj se dogaja?
+              <svg className="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M8 7v10M12 7v10M16 7v10"/></svg>
+            </a>
+          </div>
+        </div>
+
+        {/* Scroll indicator */}
+        <div className="scroll-indicator" aria-hidden="true">
+          <span>Scroll to Explore</span>
+          <div className="scroll-line" />
+        </div>
+      </section>
+    </>
   );
 }
 
 function CategoryNav({ activeCategory, onCategoryChange }) {
   return (
-    <nav className="category-nav" aria-label="Kategorije" style={{ borderBottom: "1px solid var(--border-default)", background: "var(--bg-base)" }}>
-      <div className="container" style={{ display: "flex", gap: "var(--space-2)", overflowX: "auto", padding: "var(--space-3) var(--space-10)", flexWrap: "wrap" }}>
+    <nav className="category-nav" aria-label="Kategorije">
+      <div className="container" style={{ display: "flex", gap: "var(--space-2)", overflowX: "auto", padding: "var(--space-3) var(--space-6)", flexWrap: "wrap" }}>
         <button
           className={`category-btn ${activeCategory === "all" ? "active" : ""}`}
           onClick={() => onCategoryChange("all")}
           aria-pressed={activeCategory === "all"}
-          style={{
-            border: 0,
-            background: activeCategory === "all" ? "var(--accent-pink)" : "transparent",
-            color: activeCategory === "all" ? "var(--text-inverse)" : "var(--text-muted)",
-            padding: "var(--space-2) var(--space-4)",
-            borderRadius: "var(--radius-full)",
-            cursor: "pointer",
-            fontWeight: 600,
-            fontSize: "var(--text-sm)",
-            whiteSpace: "nowrap",
-            transition: "all var(--duration-fast)"
-          }}
         >
           Vse
         </button>
@@ -89,22 +174,11 @@ function CategoryNav({ activeCategory, onCategoryChange }) {
             className={`category-btn ${activeCategory === cat.slug ? "active" : ""}`}
             onClick={() => onCategoryChange(cat.slug)}
             aria-pressed={activeCategory === cat.slug}
-            style={{
-              border: 0,
-              background: activeCategory === cat.slug ? "var(--accent-pink)" : "transparent",
-              color: activeCategory === cat.slug ? "var(--text-inverse)" : "var(--text-muted)",
-              padding: "var(--space-2) var(--space-4)",
-              borderRadius: "var(--radius-full)",
-              cursor: "pointer",
-              fontWeight: 600,
-              fontSize: "var(--text-sm)",
-              whiteSpace: "nowrap",
-              transition: "all var(--duration-fast)"
-            }}
           >
             {cat.label}
           </button>
         ))}
+        <ThemeToggle />
       </div>
     </nav>
   );
@@ -174,14 +248,14 @@ function App() {
   }
 
   return (
-    <div className="app bl-media" style={{ minHeight: "100vh", display: "flex", flexDirection: "column", background: "var(--bg-base)" }}>
+    <div className="app bl-media" style={{ minHeight: "100vh", display: "flex", flexDirection: "column", background: "var(--bg-base)", position: "relative" }}>
       <header className="navbar-clean" role="banner">
-        <div className="container">
-          <button className="navbar-brand" onClick={handleViewHome} aria-label="Blog Lab — domov">
-            blog <span>lab</span>
+        <div className="container" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: "72px" }}>
+          <button className="navbar-brand" onClick={handleViewHome} aria-label="Blog Lab — domov" style={{ fontFamily: "var(--font-sans)", fontWeight: 700, fontSize: "var(--text-xl)", letterSpacing: "-0.03em", color: "var(--text-primary)", textDecoration: "none", display: "flex", alignItems: "center", gap: "var(--space-2)" }}>
+            blog <span style={{ color: "var(--accent-pink)" }}>lab</span>
           </button>
 
-          <nav className="navbar-nav desktop-nav" style={{ display: "flex", gap: "var(--space-1)", alignItems: "center" }}>
+          <nav className="navbar-nav desktop-nav" style={{ display: "flex", alignItems: "center", gap: "var(--space-2)" }}>
             {CATEGORIES.map((cat) => (
               <button
                 key={cat.slug}
@@ -200,14 +274,12 @@ function App() {
                   color: activeCategory === cat.slug ? "var(--accent-pink)" : "var(--text-secondary)",
                   borderColor: activeCategory === cat.slug ? "rgba(180, 150, 195, 0.2)" : "transparent",
                   cursor: "pointer",
-                  fontWeight: 600,
-                  fontSize: "var(--text-sm)",
-                  transition: "all var(--duration-fast)"
                 }}
               >
                 {cat.label}
               </button>
             ))}
+            <ThemeToggle />
           </nav>
 
           {/* Mobile category dropdown */}
@@ -242,10 +314,11 @@ function App() {
       </header>
 
       <main id="main-content" role="main" style={{ flex: 1 }}>
-        {view === "home" && (
-          <>
-            <Hero />
-            <CategoryNav activeCategory={activeCategory} onCategoryChange={handleCategoryChange} />
+        <div className="main-content-wrapper">
+          {view === "home" && (
+            <>
+              <Hero />
+              <CategoryNav activeCategory={activeCategory} onCategoryChange={handleCategoryChange} />
             <Section title="V ospredju" action="/?view=aktualno" actionLabel="Vse zgodbe">
               <ArticleList featured={true} limit={5} />
             </Section>
@@ -314,6 +387,7 @@ function App() {
             </Section>
           </>
         )}
+      </div>
       </main>
 
       <footer role="contentinfo" style={{

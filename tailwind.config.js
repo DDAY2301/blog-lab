@@ -5,175 +5,85 @@ export default {
     "./src/**/*.{js,jsx,ts,tsx}",
     "./public/**/*.html"
   ],
+  darkMode: 'class',
   theme: {
     extend: {
       colors: {
-        // Primary editorial palette (from styles.css, bloglab-vibrant-2026.css, editorial-theme.css)
-        ink: {
-          DEFAULT: '#1a2640',
-          dark: '#243447',
-          forest: '#173A2A',
-          navy: '#24344A',
-          warm: '#243247',
-          cool: '#172b42',
-          atelier: '#23332f',
-          pigment: '#252f2b',
-          art: '#2f342d',
+        // Swedish Modern palette - primary
+        swedish: {
+          cream: '#FDFBF7',
+          pink: '#B496C3',
+          pinkLight: '#E8D5F0',
+          pinkDark: '#8A6FA8',
+          blue: '#8FA0B5',
+          blueLight: '#D0D8E8',
+          blueDark: '#6B7A96',
+          sage: '#A8B8A0',
+          sageLight: '#E8EDE6',
+          sageDark: '#7A8A72',
+          terracotta: '#D4A574',
+          terracottaLight: '#F0E5DB',
+          terracottaDark: '#B88A5A',
+          charcoal: '#2D2D2D',
+          charcoalLight: '#4A4A4A',
+          charcoalDark: '#1A1A1A',
         },
-        paper: {
-          DEFAULT: '#fffaf6',
-          warm: '#f7f5ef',
-          cool: '#f6f4ef',
-          cream: '#F4F0E7',
-          atelier: '#f6ebd7',
-          light: '#fbf4e6',
-          pigment: '#f6eddb',
-          art: '#f3e9d5',
-          cream: '#fbf3e4',
+        // Semantic aliases
+        primary: {
+          DEFAULT: '#B496C3',
+          light: '#E8D5F0',
+          dark: '#8A6FA8',
         },
-        white: {
-          DEFAULT: '#ffffff',
-          warm: '#fffefd',
-          cool: '#fbfdff',
-          atelier: '#faf9f6',
+        secondary: {
+          DEFAULT: '#8FA0B5',
+          light: '#D0D8E8',
+          dark: '#6B7A96',
         },
-        line: {
-          DEFAULT: '#e9e2e4',
-          warm: '#dedfd9',
-          cool: '#d9dfe4',
-          editorial: '#D7D9D0',
-          atelier: '#e9e2e4',
+        accent: {
+          DEFAULT: '#D4A574',
+          light: '#F0E5DB',
+          dark: '#B88A5A',
         },
-        muted: {
-          DEFAULT: '#596477',
-          warm: '#66716a',
-          cool: '#526579',
-          editorial: '#667267',
-          atelier: '#596477',
+        background: {
+          DEFAULT: '#FDFBF7',
+          card: '#FFFFFF',
+          muted: '#F5F3EF',
         },
-        // Brand colors (primary accent)
-        brand: {
-          green: {
-            DEFAULT: '#176b45',
-            dark: '#0e4d31',
-            forest: '#173A2A',
-            darkForest: '#102A1E',
-            editorial: '#da426c', // pink accent from vibrant theme
-            editorialDark: '#b72350',
-            warm: '#245541',
-            darkWarm: '#1e4533',
-            cool: '#b34d36',
-            darkCool: '#913b2a',
-            studio: '#3479d8',
-            darkStudio: '#174d8c',
-          },
-          mint: {
-            DEFAULT: '#ddefd8',
-            editorial: '#CCD5B6',
-            soft: '#dbeaf7',
-          },
-          orange: {
-            DEFAULT: '#e96f3b',
-            editorial: '#C7B184',
-            warm: '#ef9c2a',
-            afterdark: '#b78cff',
-          },
-          blue: {
-            DEFAULT: '#424cda',
-            dark: '#252db0',
-            editorial: '#7fa9d1',
-            darkEditorial: '#527fa8',
-            studio: '#3479d8',
-          },
-          lilac: {
-            DEFAULT: '#eee7ff',
-          },
-          tangerine: {
-            DEFAULT: '#ffb66b',
-          },
-          sand: {
-            DEFAULT: '#C7B184',
-          },
-          sage: {
-            DEFAULT: '#A9B89A',
-            soft: '#CCD5B6',
-          },
+        foreground: {
+          DEFAULT: '#2D2D2D',
+          muted: '#6B6B6B',
+          subtle: '#9A9A9A',
         },
-        // Semantic UI colors
-        surface: {
-          soft: 'rgba(255,255,255,.74)',
-          strong: 'rgba(255,255,255,.94)',
-          card: 'rgba(250, 249, 246, .96)',
-          dark: 'rgba(255,255,255,.045)',
-          darkStrong: 'rgba(255,255,255,.018)',
+        border: {
+          DEFAULT: '#E8E4DD',
+          light: '#F0ECE4',
+          dark: '#D8D2C8',
         },
         ring: {
-          DEFAULT: 'rgba(23,107,69,.14)',
-          accent: 'rgba(214,60,116,.12)',
-          blue: 'rgba(66,76,218,.12)',
+          DEFAULT: 'rgba(180, 150, 195, 0.16)',
+          focus: 'rgba(180, 150, 195, 0.24)',
         },
-        shadow: {
-          DEFAULT: '0 16px 48px rgba(23, 33, 27, .09)',
-          editorial: '0 18px 52px rgba(36, 50, 71, .10)',
-          card: '0 6px 26px rgba(44, 34, 65, .045)',
-          cardHover: '0 18px 34px rgba(34, 35, 70, .10)',
-          strong: '0 28px 82px rgba(3, 18, 12, .22)',
-        },
-        // Category-specific colors (from article templates)
-        category: {
-          newsroom: {
-            accent: '#35536f',
-            soft: '#e9eff4',
-            strong: '#1b3145',
+        // Dark mode overrides (applied via .dark class)
+        dark: {
+          background: {
+            DEFAULT: '#1A1A1A',
+            card: '#242424',
+            muted: '#2A2A2A',
           },
-          pulse: {
-            accent: '#e45c38',
-            soft: '#fff0e8',
-            strong: '#9e331b',
+          foreground: {
+            DEFAULT: '#F5F3EF',
+            muted: '#B8B4AD',
+            subtle: '#8A8680',
           },
-          afterdark: {
-            accent: '#b78cff',
-            soft: '#262032',
-            strong: '#efe5ff',
+          border: {
+            DEFAULT: '#3A3836',
+            light: '#4A4744',
+            dark: '#2A2826',
           },
-          studio: {
-            accent: '#3479d8',
-            soft: '#e8f2ff',
-            strong: '#174d8c',
+          ring: {
+            DEFAULT: 'rgba(180, 150, 195, 0.12)',
+            focus: 'rgba(180, 150, 195, 0.20)',
           },
-          fieldnote: {
-            accent: '#8a7449',
-            soft: '#f4eddf',
-            strong: '#5a4727',
-          },
-          magazine: {
-            accent: '#c45f83',
-            soft: '#faeaf0',
-            strong: '#813853',
-          },
-        },
-        // Tourism dark theme
-        tourism: {
-          bg: '#0b1710',
-          bgDeep: '#102119',
-          card: '#F7F2E8',
-          cardBorder: 'rgba(224,216,197,.66)',
-          text: '#EFF0E7',
-          textMuted: 'rgba(229,235,220,.64)',
-          accent: '#f0a84d',
-          accentHover: '#f6bb70',
-          brandMark: '#f0b15f',
-          brandMarkText: '#153323',
-          headerBg: 'rgba(10,28,18,.72)',
-          headerBorder: 'rgba(255,255,255,.12)',
-        },
-        // Calendar/Event colors
-        event: {
-          concert: '#8b5cf6',
-          exhibition: '#3b82f6',
-          festival: '#ec4899',
-          club: '#6366f1',
-          other: '#6b7280',
         },
       },
       fontFamily: {
@@ -207,59 +117,73 @@ export default {
         'container-narrow': 'min(1160px, calc(100% - 48px))',
       },
       borderRadius: {
-        'card': '20px',
-        'card-sm': '16px',
-        'card-lg': '24px',
+        'card': '12px',
+        'card-sm': '8px',
+        'card-lg': '16px',
         'pill': '9999px',
-        'editorial': '30px',
-        'editorial-sm': '22px',
+        'editorial': '20px',
+        'editorial-sm': '14px',
       },
       boxShadow: {
-        'editorial': '0 18px 52px rgba(36, 50, 71, .10)',
-        'card': '0 6px 26px rgba(44, 34, 65, .045)',
-        'card-hover': '0 18px 34px rgba(34, 35, 70, .10)',
-        'strong': '0 28px 82px rgba(3, 18, 12, .22)',
+        'soft': '0 4px 12px rgba(0, 0, 0, 0.04)',
+        'soft-lg': '0 8px 24px rgba(0, 0, 0, 0.06)',
+        'card': '0 2px 8px rgba(0, 0, 0, 0.03)',
+        'card-hover': '0 12px 28px rgba(0, 0, 0, 0.06)',
+        'elevated': '0 20px 40px rgba(0, 0, 0, 0.08)',
         'inner-light': 'inset 0 1px 0 rgba(255,255,255,.035)',
-        'tourism': '0 14px 34px rgba(4, 20, 13, .11), inset 0 1px 0 rgba(255,255,255,.70)',
-        'tourism-hover': '0 20px 46px rgba(3, 18, 12, .16)',
       },
       backgroundImage: {
-        'hero-gradient': 'radial-gradient(ellipse at 92% 10%,#ffd1e1 0%,transparent 33%), radial-gradient(ellipse at 73% 80%,#e0dcff 0%,transparent 35%), linear-gradient(120deg,#fff8eb 0%,#fff5f9 52%,#fff7ec 100%)',
-        'hero-tourism': 'linear-gradient(90deg,rgba(7,24,14,.88) 0%,rgba(7,24,14,.63) 52%,rgba(7,24,14,.25) 100%)',
-        'card-gradient': 'linear-gradient(115deg,#fff 60%,#fff5ed)',
-        'card-text': 'linear-gradient(130deg,#fff,#f8f2ff)',
-        'events-preview': 'linear-gradient(128deg,#f3efff,#fff3f6 75%,#fff8e6)',
-        'tourism-shell': 'radial-gradient(circle at 72% 8%, rgba(169, 184, 154, .10), transparent 34%), linear-gradient(145deg, rgba(32, 68, 52, .94), rgba(21, 53, 40, .96))',
-        'article-premium': 'radial-gradient(circle at 88% 8%, color-mix(in srgb, var(--mint) 78%, transparent), transparent 34%), linear-gradient(145deg, color-mix(in srgb, var(--white) 98%, transparent), color-mix(in srgb, var(--paper) 86%, var(--white)))',
-        'editorial-page': 'linear-gradient(180deg, color-mix(in srgb, var(--white) 98%, transparent), color-mix(in srgb, var(--paper) 18%, var(--white)))',
+        'hero-gradient': 'radial-gradient(ellipse at 92% 10%, rgba(180, 150, 195, 0.12) 0%, transparent 33%), radial-gradient(ellipse at 73% 80%, rgba(143, 160, 181, 0.10) 0%, transparent 35%), linear-gradient(120deg, #FDFBF7 0%, #F5F3EF 52%, #EDEAE3 100%)',
+        'card-gradient': 'linear-gradient(115deg, #FFFFFF 60%, #FDFBF7)',
+        'events-preview': 'linear-gradient(128deg, #F3EFFF, #FFF3F6 75%, #FFF8E6)',
+        'article-premium': 'radial-gradient(circle at 88% 8%, rgba(180, 150, 195, 0.08) 0%, transparent 34%), linear-gradient(145deg, rgba(255,255,255,0.98), rgba(253, 251, 247, 0.92))',
+        'editorial-page': 'linear-gradient(180deg, rgba(255,255,255,0.98), rgba(253, 251, 247, 0.88))',
       },
       animation: {
         'skeleton': 'skeleton-loading 1.5s infinite',
         'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-        'travel-scene': 'travelScene 30s infinite ease-in-out',
+        'fade-in': 'fadeIn 0.3s ease-out',
+        'slide-up': 'slideUp 0.4s ease-out',
+        'slide-down': 'slideDown 0.3s ease-out',
+        'scale-in': 'scaleIn 0.2s ease-out',
       },
       keyframes: {
         'skeleton-loading': {
           '0%': { backgroundPosition: '200% 0' },
           '100%': { backgroundPosition: '-200% 0' },
         },
-        'travelScene': {
-          '0%, 28%': { opacity: '0', transform: 'scale(1.04) translate3d(0,0,0)' },
-          '5%, 23%': { opacity: '1' },
-          '33%, 100%': { opacity: '0', transform: 'scale(1.12) translate3d(-1.2%,.8%,0)' },
+        'fadeIn': {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        'slideUp': {
+          '0%': { opacity: '0', transform: 'translateY(10px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        'slideDown': {
+          '0%': { opacity: '0', transform: 'translateY(-10px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        'scaleIn': {
+          '0%': { opacity: '0', transform: 'scale(0.95)' },
+          '100%': { opacity: '1', transform: 'scale(1)' },
         },
       },
       transitionDuration: {
         'fast': '150ms',
         'normal': '180ms',
         'slow': '220ms',
+        '300': '300ms',
       },
       transitionTimingFunction: {
         'ease-out': 'cubic-bezier(0.2, 0.7, 0.2, 1)',
+        'ease-spring': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
       },
       zIndex: {
-        'header': '25',
-        'category-nav': '15',
+        'header': '50',
+        'category-nav': '40',
+        'banner': '30',
+        'sidebar': '20',
         'modal-backdrop': '50',
         'modal': '51',
         'toast': '100',
@@ -278,6 +202,6 @@ export default {
   },
   plugins: [],
   corePlugins: {
-    preflight: false, // We have our own CSS reset in styles.css
+    preflight: false,
   },
 }
