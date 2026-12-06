@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-06T13:36:11+01:00",
-  "loop_count": 11668,
+  "updated_at": "2026-12-06T13:37:00+01:00",
+  "loop_count": 11669,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-06T13:35:43+01:00",
+      "last_learning_run": "2026-12-06T13:36:39+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 174477,
-          "last_seen": "2026-12-06T13:29:59+01:00",
-          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "seen": 174484,
+          "last_seen": "2026-12-06T13:36:39+01:00",
+          "last_title": "Pozor, vozniki: Danes bodo zaradi kolesarske dirke veljale obsežne zapore cest - Delo.si",
           "last_provider": "google-news-si",
-          "published": 721466,
+          "published": 721530,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,18 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 2,
+      "current_source_count": 7,
       "example_titles": {
-        "gymna.nl": [
-          "Behandeltafel Gymna.ONE"
-        ],
-        "ecommerce.gymna.com": [
-          "Nieuws | Gymna E-Commerce"
+        "news.google.com": [
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
+          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
+          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-06T13:35:57+01:00",
+      "last_learning_run": "2026-12-06T13:36:49+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -293,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 233195,
-          "last_seen": "2026-12-06T13:30:09+01:00",
+          "seen": 233211,
+          "last_seen": "2026-12-06T13:36:49+01:00",
           "last_title": "Po Janši, ki noče feministične zunanje politike, se je s kritiko na njegov račun oglasila predsednica Pirc Musar - Info360",
           "last_provider": "google-news-si",
-          "published": 788984,
+          "published": 789054,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -448,11 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 0,
-      "example_titles": {}
+      "current_source_count": 16,
+      "example_titles": {
+        "news.google.com": [
+          "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
+          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
+          "Nataša Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Slovenske novice"
+        ]
+      }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-06T13:36:11+01:00",
+      "last_learning_run": "2026-12-06T13:37:00+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -575,12 +580,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.502,
-          "seen": 261141,
-          "last_seen": "2026-12-06T13:30:19+01:00",
-          "last_title": "Policija razkrila dramatične podrobnosti nesreče v predoru Pletovarje: Tovornjak odbil vozilo še v druga dva - Žurnal24",
-          "last_provider": "google-news-si",
-          "published": 422021,
+          "score": 2.505,
+          "seen": 261152,
+          "last_seen": "2026-12-06T13:37:00+01:00",
+          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
+          "last_provider": "google-news-global",
+          "published": 422046,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -644,26 +649,21 @@
           "last_output_id": "kachelmannwetter-wetter-hd-radar-vorhersage-uvm-bf4d6762"
         }
       },
-      "current_source_count": 2,
+      "current_source_count": 12,
       "example_titles": {
-        "ecommerce.gymna.com": [
-          "Nieuws | Gymna E-Commerce",
-          "Informations | Gymna E-Commerce"
+        "news.google.com": [
+          "SLOVENIJA DANES ODLOČA O INTERVENTNEM ZAKONU: Volišča odprta do 19. ure, prvi izidi uro pozneje - Regional Obala",
+          "Janša, Stevanovič in Pirc Musarjeva s sporočilom ob oddaji referendumskega glasu - Siol.net",
+          "REFERENDUM V ŽIVO: Slovenija odloča, spremljajte udeležbo in rezultate - NaDlani.si"
+        ],
+        "my.clevelandclinic.org": [
+          "Is COVID Still Here?"
         ]
       }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261206-130819.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
-    },
     {
       "file": "fallback-failed-20261206-131023.json",
       "category": "kolesarstvo",
@@ -738,6 +738,15 @@
     },
     {
       "file": "fallback-failed-20261206-132924.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Na področju gorsko kolesarskega turizma v Vipavski dolini se je vendarle začelo premikati - Lokalne Ajdovščina"
+    },
+    {
+      "file": "fallback-failed-20261206-133550.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
