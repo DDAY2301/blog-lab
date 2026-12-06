@@ -6,6 +6,10 @@ import ArticleList from "./components/ArticleList";
 import { loadArticles } from "./article-data";
 import EventCalendar from "./components/EventCalendar";
 import PrivateTerminalAccess from "./PrivateTerminalAccess.jsx";
+import HeaderNav from "./components/HeaderNav";
+import HeroSection from "./components/HeroSection";
+import HeroCard from "./components/HeroCard";
+import FooterSection from "./components/FooterSection";
 import "./tailwind.css";
 
 const CATEGORIES = [
@@ -19,192 +23,6 @@ const CATEGORIES = [
 
 const TERMINAL_URL = "https://blog-lab.dan-grmusa.workers.dev/";
 const PUBLIC_WRITE_LOCK_NOTICE = "Javno pisanje in lokalno objavljanje sta zaklenjena. Objave se dodajajo samo prek zasebnega terminala, publisher agenta in odobrenega workflowa.";
-
-// Theme Toggle Component (Fuwari-inspired)
-function ThemeToggle() {
-  const [theme, setTheme] = useState(() => {
-    if (typeof window !== 'undefined') {
-      return localStorage.getItem('theme') || 'auto';
-    }
-    return 'auto';
-  });
-
-  useEffect(() => {
-    const root = document.documentElement;
-    const applyTheme = (t) => {
-      if (t === 'dark') {
-        root.classList.add('dark');
-      } else if (t === 'light') {
-        root.classList.remove('dark');
-      } else {
-        if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-          root.classList.add('dark');
-        } else {
-          root.classList.remove('dark');
-        }
-      }
-    };
-    applyTheme(theme);
-    localStorage.setItem('theme', theme);
-
-    const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
-    const handleChange = () => {
-      if (theme === 'auto') applyTheme('auto');
-    };
-    mediaQuery.addEventListener('change', handleChange);
-    return () => mediaQuery.removeEventListener('change', handleChange);
-  }, [theme]);
-
-  const themes = [
-    { value: 'light', label: 'Svetlo', icon: '☀️' },
-    { value: 'dark', label: 'Temno', icon: '🌙' },
-    { value: 'auto', label: 'Sistem', icon: '💻' },
-  ];
-
-  return (
-    <div className="theme-toggle" role="group" aria-label="Theme selection">
-      {themes.map((t) => (
-        <button
-          key={t.value}
-          className={`theme-toggle-btn ${theme === t.value ? 'active' : ''}`}
-          onClick={() => setTheme(t.value)}
-          aria-pressed={theme === t.value}
-          aria-label={t.label}
-          style={{
-            border: 0,
-            background: theme === t.value ? 'var(--accent-pink)' : 'transparent',
-            color: theme === t.value ? 'var(--text-inverse)' : 'var(--text-secondary)',
-            padding: 'var(--space-2) var(--space-3)',
-            borderRadius: 'var(--radius-full)',
-            cursor: 'pointer',
-            fontWeight: 600,
-            fontSize: 'var(--text-xs)',
-            whiteSpace: 'nowrap',
-            transition: 'all var(--duration-fast)',
-            display: 'flex',
-            alignItems: 'center',
-            gap: 'var(--space-1)',
-          }}
-        >
-          <span>{t.icon}</span>
-          <span>{t.label}</span>
-        </button>
-      ))}
-    </div>
-  );
-}
-
-function Hero() {
-  return (
-    <>
-      {/* Banner image - Fuwari-inspired overlap */}
-      <div className="banner-wrapper" aria-hidden="true" style={{
-        position: 'absolute',
-        top: 0,
-        left: 0,
-        right: 0,
-        height: '45vh',
-        minHeight: '280px',
-        maxHeight: '400px',
-        zIndex: 0,
-        pointerEvents: 'none',
-      }}>
-        <div className="banner-image" style={{
-          width: '100%',
-          height: '100%',
-          backgroundImage: 'linear-gradient(135deg, rgba(180, 150, 195, 0.15) 0%, rgba(143, 160, 181, 0.12) 50%, rgba(168, 184, 160, 0.10) 100%)',
-          backgroundSize: 'cover',
-          backgroundPosition: 'center',
-        }} />
-      </div>
-
-      <section className="hero-modern" aria-labelledby="hero-title" style={{ position: 'relative', zIndex: 1 }}>
-        <div className="grid-pattern" aria-hidden="true" />
-
-        <div className="hero-content">
-          <div className="eyebrow-badge">
-            <span className="eyebrow-dot" />
-            <span className="eyebrow-text">Blog Lab — Urejeni vsebini</span>
-          </div>
-
-          <h1 id="hero-title" className="hero-title">
-            Tvoj dan. <em>Tvoje zgodbe.</em>
-          </h1>
-
-          <p className="hero-subtitle">
-            Od svežih novic do koncertov in izletov. Manj šuma, več zanimivih zgodb — na enem mestu.
-          </p>
-
-          <div className="hero-actions">
-            <a href="/?view=aktualno" className="btn-clean btn-clean-primary">
-              Preberi najnovejše
-              <svg className="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-            </a>
-            <a href="/?view=dogodki" className="btn-clean btn-clean-secondary">
-              Kaj se dogaja?
-              <svg className="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M8 7v10M12 7v10M16 7v10"/></svg>
-            </a>
-          </div>
-        </div>
-
-        {/* Scroll indicator */}
-        <div className="scroll-indicator" aria-hidden="true">
-          <span>Scroll to Explore</span>
-          <div className="scroll-line" />
-        </div>
-      </section>
-    </>
-  );
-}
-
-function CategoryNav({ activeCategory, onCategoryChange }) {
-  return (
-    <nav className="category-nav" aria-label="Kategorije">
-      <div className="container" style={{ display: "flex", gap: "var(--space-2)", overflowX: "auto", padding: "var(--space-3) var(--space-6)", flexWrap: "wrap" }}>
-        <button
-          className={`category-btn ${activeCategory === "all" ? "active" : ""}`}
-          onClick={() => onCategoryChange("all")}
-          aria-pressed={activeCategory === "all"}
-        >
-          Vse
-        </button>
-        {CATEGORIES.map((cat) => (
-          <button
-            key={cat.slug}
-            className={`category-btn ${activeCategory === cat.slug ? "active" : ""}`}
-            onClick={() => onCategoryChange(cat.slug)}
-            aria-pressed={activeCategory === cat.slug}
-          >
-            {cat.label}
-          </button>
-        ))}
-        <ThemeToggle />
-      </div>
-    </nav>
-  );
-}
-
-function Section({ title, children, action, actionLabel }) {
-  return (
-    <section className="section-modern" aria-labelledby={title.toLowerCase().replace(/\s+/g, '-')}>
-      <div className="container-prose">
-        <header className="section-header-modern">
-          <h2 id={title.toLowerCase().replace(/\s+/g, '-')} className="section-title-modern">
-            {title}
-          </h2>
-          {action && (
-            <a href={action} className="section-link-modern">
-              {actionLabel || "Poglej vse"}
-            </a>
-          )}
-        </header>
-        <div className="card-clean">
-          {children}
-        </div>
-      </div>
-    </section>
-  );
-}
 
 function App() {
   const readRoute = () => {
@@ -249,104 +67,42 @@ function App() {
 
   return (
     <div className="app bl-media" style={{ minHeight: "100vh", display: "flex", flexDirection: "column", background: "var(--bg-base)", position: "relative" }}>
-      <header className="navbar-clean" role="banner">
-        <div className="container" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: "72px" }}>
-          <button className="navbar-brand" onClick={handleViewHome} aria-label="Blog Lab — domov" style={{ fontFamily: "var(--font-sans)", fontWeight: 700, fontSize: "var(--text-xl)", letterSpacing: "-0.03em", color: "var(--text-primary)", textDecoration: "none", display: "flex", alignItems: "center", gap: "var(--space-2)" }}>
-            blog <span style={{ color: "var(--accent-pink)" }}>lab</span>
-          </button>
-
-          <nav className="navbar-nav desktop-nav" style={{ display: "flex", alignItems: "center", gap: "var(--space-2)" }}>
-            {CATEGORIES.map((cat) => (
-              <button
-                key={cat.slug}
-                className={`nav-link ${activeCategory === cat.slug ? "active" : ""}`}
-                onClick={() => handleCategoryChange(cat.slug)}
-                style={{
-                  padding: "var(--space-2) var(--space-4)",
-                  borderRadius: "var(--radius-full)",
-                  fontWeight: 600,
-                  fontSize: "var(--text-sm)",
-                  color: "var(--text-secondary)",
-                  textDecoration: "none",
-                  transition: "all var(--duration-fast)",
-                  border: "1px solid transparent",
-                  background: activeCategory === cat.slug ? "var(--accent-pink-light)" : "transparent",
-                  color: activeCategory === cat.slug ? "var(--accent-pink)" : "var(--text-secondary)",
-                  borderColor: activeCategory === cat.slug ? "rgba(180, 150, 195, 0.2)" : "transparent",
-                  cursor: "pointer",
-                }}
-              >
-                {cat.label}
-              </button>
-            ))}
-            <ThemeToggle />
-          </nav>
-
-          {/* Mobile category dropdown */}
-          <div style={{ display: "none" }} className="mobile-nav">
-            <select
-              value={activeCategory}
-              onChange={(e) => handleCategoryChange(e.target.value)}
-              style={{
-                padding: "var(--space-2) var(--space-4)",
-                borderRadius: "var(--radius-full)",
-                border: "1px solid var(--border-default)",
-                background: "var(--bg-card)",
-                color: "var(--text-primary)",
-                fontSize: "var(--text-sm)",
-                fontWeight: 600,
-                cursor: "pointer",
-                appearance: "none",
-                backgroundImage: "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23B496C3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E\")",
-                backgroundRepeat: "no-repeat",
-                backgroundPosition: "right var(--space-3) center",
-                paddingRight: "var(--space-10)"
-              }}
-            >
-              <option value="all">Vse kategorije</option>
-              {CATEGORIES.map((cat) => (
-                <option key={cat.slug} value={cat.slug}>{cat.label}</option>
-              ))}
-            </select>
-          </div>
-
-        </div>
-      </header>
+      <HeaderNav
+        activeCategory={activeCategory}
+        onCategoryChange={handleCategoryChange}
+        onHomeClick={handleViewHome}
+        onLoginClick={() => window.location.href = TERMINAL_URL}
+      />
 
       <main id="main-content" role="main" style={{ flex: 1 }}>
         <div className="main-content-wrapper">
           {view === "home" && (
             <>
-              <Hero />
-              <CategoryNav activeCategory={activeCategory} onCategoryChange={handleCategoryChange} />
-            <Section title="V ospredju" action="/?view=aktualno" actionLabel="Vse zgodbe">
-              <ArticleList featured={true} limit={5} />
-            </Section>
-
-            <LivePulse />
-
-            <Section title="Aktualno" action="/?view=aktualno" actionLabel="Več novic" style={{ marginTop: "var(--space-16)" }}>
-              <ArticleList category="aktualno" limit={3} excludeFeatured />
-            </Section>
-
-            <Section title="Kultura" action="/?view=kultura" actionLabel="Več kulture" style={{ marginTop: "var(--space-16)" }}>
-              <ArticleList category="kultura" limit={3} excludeFeatured />
-            </Section>
-
-            <Section title="Zabava" action="/?view=zabava" actionLabel="Več zabave" style={{ marginTop: "var(--space-16)" }}>
-              <ArticleList category="zabava" limit={3} excludeFeatured />
-            </Section>
-
-            <Section title="Šport" action="/?view=sport" actionLabel="Več športa" style={{ marginTop: "var(--space-16)" }}>
-              <ArticleList category="sport" limit={3} excludeFeatured />
-            </Section>
-
-            <Section title="Weekend priporočila" action="/?view=weekend" actionLabel="Vsa priporočila" style={{ marginTop: "var(--space-16)" }}>
-              <ArticleList category="weekend" limit={3} excludeFeatured />
-            </Section>
-
-          </>
-        )}
+              <HeroSection />
+              <div className="featured-grid">
+                <Section title="V ospredju" action="/?view=aktualno" actionLabel="Vse zgodbe">
+                  <ArticleList featured={true} limit={1} />
+                </Section>
+              </div>
+              <div className="article-grid">
+                <Section title="Aktualno" action="/?view=aktualno" actionLabel="Več novic">
+                  <ArticleList category="aktualno" limit={3} excludeFeatured />
+                </Section>
+                <Section title="Kultura" action="/?view=kultura" actionLabel="Več kulture">
+                  <ArticleList category="kultura" limit={3} excludeFeatured />
+                </Section>
+                <Section title="Zabava" action="/?view=zabava" actionLabel="Več zabave">
+                  <ArticleList category="zabava" limit={3} excludeFeatured />
+                </Section>
+                <Section title="Šport" action="/?view=sport" actionLabel="Več športa">
+                  <ArticleList category="sport" limit={3} excludeFeatured />
+                </Section>
+                <Section title="Weekend priporočila" action="/?view=weekend" actionLabel="Vsa priporočila">
+                  <ArticleList category="weekend" limit={3} excludeFeatured />
+                </Section>
+              </div>
+            </>
+          )}
 
         {view === "dogodki" && (
           <div className="container-prose" style={{ padding: "var(--space-6) var(--space-10) var(--space-20)" }}>
@@ -390,40 +146,15 @@ function App() {
       </div>
       </main>
 
-      <footer role="contentinfo" style={{
-        minHeight: "110px",
-        padding: "var(--space-8) var(--space-10)",
-        borderTop: "1px solid var(--border-default)",
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "space-between",
-        gap: "var(--space-5)",
-        color: "var(--text-muted)",
-        fontSize: "var(--text-sm)",
-        background: "var(--bg-muted)",
-        backdropFilter: "blur(12px)",
-        marginTop: "auto"
-      }}>
-        <span className="bl-footer-brand" style={{ color: "var(--text-primary)", font: "700 var(--text-lg) var(--font-heading)" }}>blog lab</span>
-        <div style={{ display: "flex", gap: "var(--space-4)", flexWrap: "wrap" }}>
-          <a href="/zasebnost" style={{ color: "inherit", textDecoration: "none", textUnderlineOffset: "3px", transition: "color var(--duration-fast)" }}>Zasebnost</a>
-          <a href="/pravila" style={{ color: "inherit", textDecoration: "none", textUnderlineOffset: "3px", transition: "color var(--duration-fast)" }}>Uredniška pravila</a>
-          <a href="/kontakt" style={{ color: "inherit", textDecoration: "none", textUnderlineOffset: "3px", transition: "color var(--duration-fast)" }}>Kontakt</a>
-          <a href="/impressum" style={{ color: "inherit", textDecoration: "none", textUnderlineOffset: "3px", transition: "color var(--duration-fast)" }}>Impressum</a>
-        </div>
-        <span>© 2026 BlogLab.eu — Vse pravice pridržane</span>
-      </footer>
-
-      {/* Cookie Banner (GDPR) */}
-      <CookieBanner />
+      <FooterSection />
 
       {/* Sticky CTA Bar on Article Pages */}
       {view === "article" && articleId && (
         <div className="cta-bar" role="complementary" aria-label="Article actions">
-          <a href="/?view=dogodki" className="btn-clean btn-clean-secondary btn-clean" style={{ minHeight: "52px", padding: "0 var(--space-8)", fontSize: "var(--text-sm)" }}>
+          <a href="/?view=dogodki" className="btn btn-secondary" style={{ minHeight: "52px", padding: "0 var(--space-8)", fontSize: "var(--text-sm)" }}>
             📅 Prijavi se na dogodek
           </a>
-          <a href="mailto:urednistvo@bloglab.eu?subject=Predlog članka - {encodeURIComponent(article?.title || '')}" className="btn-clean btn-clean-primary btn-clean" style={{ minHeight: "52px", padding: "0 var(--space-8)", fontSize: "var(--text-sm)" }}>
+          <a href="mailto:urednistvo@bloglab.eu?subject=Predlog članka - {encodeURIComponent(article?.title || '')}" className="btn btn-primary" style={{ minHeight: "52px", padding: "0 var(--space-8)", fontSize: "var(--text-sm)" }}>
             ✍️ Prijavi delo
           </a>
         </div>
