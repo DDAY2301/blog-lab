@@ -55,6 +55,8 @@ def lock_public_app() -> None:
     app_path.write_text(app, encoding="utf-8")
 
     css_path = Path("src/styles.css")
+    if "locked-publish-note" not in app:
+        return
     css = css_path.read_text(encoding="utf-8")
     if "/* locked public publishing guard */" not in css:
         css += '''

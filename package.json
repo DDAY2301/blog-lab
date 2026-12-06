@@ -7,7 +7,10 @@
     "build": "npm run content:check && npm run art:check && vite build",
     "preview": "vite preview",
     "content:check": "node scripts/test-content-quality.mjs",
-    "art:check": "node tools/verify-atelier-v5.mjs"
+    "art:check": "node tools/verify-atelier-v5.mjs",
+    "guardian:check": "python agents/production-guardian/guardian.py check --report logs/guardian-report.json",
+    "guardian:repair": "python agents/production-guardian/guardian.py repair",
+    "test:guardian": "python -m pytest -q agents/production-guardian/tests"
   },
   "dependencies": {
     "react": "^19.0.0",

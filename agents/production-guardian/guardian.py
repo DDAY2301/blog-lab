@@ -189,7 +189,7 @@ def check_terminal_config(findings: list[Finding]) -> None:
             evidence=terminal_url,
             repair="Zaženi guardian repair ali nastavi terminalUrl na produkcijski Worker URL.",
         )
-    elif TERMINAL_URL not in app:
+    elif TERMINAL_URL not in app and not ((BASE / "src/components/Header.jsx").exists() and TERMINAL_URL in read_text("src/components/Header.jsx")):
         add_finding(
             findings,
             id="terminal-config",

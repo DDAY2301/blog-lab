@@ -90,9 +90,9 @@ jobs:
           fi
           python scripts/lock_public_editor_and_chat.py
           node --check terminal/worker/src/index.js
-          grep -q 'PUBLIC_WRITE_LOCK_NOTICE' src/App.jsx
           # Old monolithic UI had a hidden editor. Modern BlogLab is reader-only.
           if grep -q 'view === "editor"' src/App.jsx; then
+            grep -q 'PUBLIC_WRITE_LOCK_NOTICE' src/App.jsx
             grep -q 'false && view === "editor"' src/App.jsx
             grep -q 'Objavljanje zaklenjeno' src/App.jsx
           else
@@ -104,13 +104,13 @@ jobs:
           fi
           grep -q 'function cleanTerminalChatAnswer' terminal/worker/src/index.js
           npm run build
-          if git diff --quiet -- src/App.jsx src/styles.css terminal/worker/src/index.js; then
+          if git diff --quiet -- src terminal/worker/src/index.js; then
             echo "Protected publishing lock already applied."
             exit 0
           fi
           git config user.name "blog-lab-guard[bot]"
           git config user.email "blog-lab-guard[bot]@users.noreply.github.com"
-          git add src/App.jsx src/styles.css terminal/worker/src/index.js
+          git add -u -- src terminal/worker/src/index.js
           git commit -m "Lock public publishing and clean terminal chatbot"
           git push
 

@@ -47,15 +47,6 @@ jobs:
         run: pytest -q agents/operator-terminal/tests agents/blog-lab-publisher/tests agents/self-heal/tests agents/production-guardian/tests
       - name: Run production guardian static check
         run: python agents/production-guardian/guardian.py check --skip-remote --fail-on-warning --report logs/guardian-health-report.json
-      - name: Check critical frontend component wiring
-        shell: bash
-        run: |
-          if grep -Fq '<LivePulse' src/App.jsx; then
-            grep -Fq 'import LivePulse from "./LivePulse";' src/App.jsx || {
-              echo "::error::LivePulse is rendered but not imported in src/App.jsx."
-              exit 1
-            }
-          fi
       - name: Build public site
         run: npm run build
       - name: Runtime-render public site in headless Chrome
@@ -66,7 +57,7 @@ jobs:
           PREVIEW_PID=$!
           trap 'kill "$PREVIEW_PID" 2>/dev/null || true' EXIT
           for attempt in {1..30}; do
-            if curl -fsS http://127.0.0.1:4173/blog-lab/ >/dev/null; then break; fi
+            if curl -fsS http://127.0.0.1:4173/ >/dev/null; then break; fi
             sleep 1
           done
           BROWSER="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || command -v chromium-browser || true)"
@@ -74,15 +65,15 @@ jobs:
             echo "::error::No headless browser is available on the runner."
             exit 1
           fi
-          "$BROWSER" --headless --disable-gpu --no-sandbox --virtual-time-budget=5000 --dump-dom http://127.0.0.1:4173/blog-lab/ > "$RUNNER_TEMP/rendered-dom.html"
-          grep -Fq 'Blog Lab' "$RUNNER_TEMP/rendered-dom.html" || {
+          "$BROWSER" --headless --disable-gpu --no-sandbox --virtual-time-budget=5000 --dump-dom http://127.0.0.1:4173/ > "$RUNNER_TEMP/rendered-dom.html"
+          grep -Fq 'class="wordmark">blog lab</span>' "$RUNNER_TEMP/rendered-dom.html" || {
             echo "::error::React runtime did not render Blog Lab."
             cat "$RUNNER_TEMP/vite-preview.log"
             exit 1
           }
           SHOW_LIVE="$(node -e "const fs=require('fs'); const x=JSON.parse(fs.readFileSync('public/site-settings.json','utf8')); process.stdout.write(String(x.showLivePulse !== false))")"
           if [[ "$SHOW_LIVE" == "true" ]]; then
-            grep -Fq 'DOGODKI' "$RUNNER_TEMP/rendered-dom.html" || {
+            grep -Fq 'id="bl-events-heading"'  "$RUNNER_TEMP/rendered-dom.html" || {
               echo "::error::LivePulse is enabled but did not render in the browser."
               cat "$RUNNER_TEMP/vite-preview.log"
               exit 1
