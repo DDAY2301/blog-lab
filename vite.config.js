@@ -11,8 +11,13 @@ export default defineConfig({
   },
   build: {
     outDir: 'dist',
-    sourcemap: true,
-    minify: 'esbuild'
+    emptyOutDir: true,
+    sourcemap: false,
+    minify: 'terser',
+    cssCodeSplit: false,
+    commonjsOptions: {
+      transformMixedEsModules: true,
+    },
   },
   server: {
     port: 3000,
