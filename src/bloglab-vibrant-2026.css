@@ -17,7 +17,7 @@ body { background:#fffaf6; }
   --paper:#fffaf6; --white:#fff; --ink:#1a2640;
   --green:#dd326b; --green-dark:#af1f4e; --muted:#596477;
   color:var(--bl-ink); background:var(--paper);
-  font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-family:ui-sans-serif,-apple-system,"Segoe UI",sans-serif;
 }
 .bl-media * { min-width:0; }
 .bl-media .container { width:min(1220px,calc(100% - 48px)); }
@@ -89,19 +89,27 @@ body { background:#fffaf6; }
 }
 .bl-media .hero::after {
   content:""; display:block; pointer-events:none; position:absolute;
-  right:max(3vw,12px); top:17%; width:clamp(110px,17vw,235px); height:clamp(110px,17vw,235px);
+  right:0; top:17%; width:clamp(110px,17vw,235px); height:clamp(110px,17vw,235px);
   border:28px solid rgba(255,155,100,.32); border-radius:45% 55% 60% 40%; transform:rotate(22deg);
 }
 .bl-media .hero::before { display:none; }
 .bl-media .hero .container { position:relative; z-index:2; }
-.bl-media .eyebrow { font-size:11px; font-weight:900; letter-spacing:.18em; color:var(--bl-accent-dark); }
-.bl-media .eyebrow span { background:var(--bl-blue); width:24px; height:3px; border-radius:3px; }
+.bl-media .eyebrow { font-size:11px; font-weight:900; letter-spacing:.16em; color:var(--bl-accent-dark); margin-bottom: 16px; padding-top: 4px; }
+.bl-media .eyebrow span { background:var(--bl-blue); width:24px; height:3px; border-radius:3px; flex-shrink: 0; }
 .bl-media .hero h1 {
   max-width:860px; margin:15px 0 16px; letter-spacing:-.067em;
   font:900 clamp(43px,6.6vw,86px)/1.02 ui-sans-serif,system-ui,sans-serif;
   text-wrap:balance; color:var(--bl-ink);
 }
 .bl-media .hero h1 em { font-style:normal; font-weight:900; color:var(--bl-accent); }
+.bl-media .category-nav{border-top:1px solid var(--bl-line);background:var(--paper);position:sticky;top:72px;z-index:15}
+.bl-media .category-nav .container{display:flex;gap:8px;overflow-x:auto;padding:12px 4vw;flex-wrap:wrap;scrollbar-width:thin;scrollbar-color:var(--bl-line) transparent}
+.bl-media .category-nav .container::-webkit-scrollbar{height:6px}
+.bl-media .category-nav .container::-webkit-scrollbar-track{background:transparent}
+.bl-media .category-nav .container::-webkit-scrollbar-thumb{background:var(--bl-line);border-radius:3px}
+.bl-media .category-btn{border:0;background:transparent;padding:8px 16px;border-radius:999px;font-weight:700;font-size:13px;color:var(--muted);cursor:pointer;white-space:nowrap;transition:background .18s ease,color .18s ease}
+.bl-media .category-btn:hover,.bl-media .category-btn.active{color:var(--bl-ink);background:rgba(214,60,116,.12)}
+.bl-media .category-btn:focus-visible{outline:3px solid var(--bl-accent);outline-offset:2px}
 .bl-media .hero p { margin:0 0 22px; max-width:560px; color:#505973; font:500 clamp(15px,1.55vw,18px)/1.6 system-ui,sans-serif; }
 .bl-media .primary {
   background:var(--bl-accent); color:#fff; border:1px solid var(--bl-accent);
@@ -277,6 +285,26 @@ body { background:#fffaf6; }
 @media (prefers-reduced-motion:reduce) {
   .bl-media .bl-story,.bl-media .bl-story-media img,.bl-media .primary { transition:none!important; transform:none!important; }
 }
+
+/* Loading Skeletons */
+.bl-media .bl-feed-status.skeleton,
+.bl-media .bl-story.skeleton { pointer-events: none; }
+.bl-media .bl-story.skeleton .bl-story-media,
+.bl-media .bl-story.skeleton .bl-story-meta span,
+.bl-media .bl-story.skeleton h3,
+.bl-media .bl-story.skeleton p,
+.bl-media .bl-story.skeleton .bl-story-link { background: linear-gradient(90deg, var(--bl-line) 25%, var(--paper) 50%, var(--bl-line) 75%); background-size: 200% 100%; animation: skeleton-loading 1.5s infinite; border-radius: 4px; }
+.bl-media .bl-story.skeleton .bl-story-media { aspect-ratio: 16/10; border-radius: 18px; }
+.bl-media .bl-story.skeleton .bl-story-meta span { height: 16px; width: 80px; }
+.bl-media .bl-story.skeleton h3 { height: 1.5em; width: 70%; }
+.bl-media .bl-story.skeleton p { height: 1em; margin: 0.5em 0; }
+.bl-media .bl-story.skeleton .bl-story-link { height: 24px; width: 120px; margin-top: auto; }
+@keyframes skeleton-loading { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+
+/* Empty State */
+.bl-media .bl-feed-status.empty { text-align: center; padding: 60px 20px; color: var(--muted); }
+.bl-media .bl-feed-status.empty::before { content: "📭"; display: block; font-size: 48px; margin-bottom: 16px; opacity: 0.5; }
+
 /* Long exhibitions are grouped once, leaving the dated calendar readable. */
 .bl-media .bl-ongoing-programmes { padding:18px 20px; margin:4px 0 22px; border:1px solid #e6dcef; border-radius:17px; background:linear-gradient(115deg,#f3efff,#fff4f8); }
 .bl-media .bl-ongoing-head { display:flex; flex-wrap:wrap; align-items:baseline; gap:9px 18px; margin:0 0 12px; }

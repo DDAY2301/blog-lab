@@ -316,6 +316,7 @@ function App() {
         {view === "home" && (
           <>
             <Hero />
+            <CategoryNav activeCategory={activeCategory} onCategoryChange={handleCategoryChange} />
             <Section title="V ospredju" action="/?view=aktualno" actionLabel="Vse zgodbe">
               <ArticleList featured={true} limit={5} />
             </Section>

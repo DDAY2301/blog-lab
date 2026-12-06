@@ -1,0 +1,185 @@
+{
+  "version": "1.0.0",
+  "description": "BlogLab consolidated design palette - 5 core palettes",
+  "palettes": {
+    "editorial": {
+      "name": "Editorial (Default)",
+      "description": "Primary light theme for articles and homepage",
+      "colors": {
+        "ink": "#1a2640",
+        "ink-muted": "#596477",
+        "paper": "#fffaf6",
+        "paper-warm": "#f7f5ef",
+        "line": "#e9e2e4",
+        "brand": "#da426c",
+        "brand-dark": "#b72350",
+        "brand-soft": "#ffe5ef",
+        "mint": "#ddefd8",
+        "mint-editorial": "#CCD5B6",
+        "surface": "rgba(250, 249, 246, .96)",
+        "surface-soft": "rgba(255,255,255,.74)",
+        "ring": "rgba(214,60,116,.12)",
+        "shadow": "0 18px 52px rgba(36, 50, 71, .10)",
+        "shadow-card": "0 6px 26px rgba(44, 34, 65, .045)"
+      },
+      "typography": {
+        "font-sans": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+        "font-serif": "Georgia, 'Times New Roman', serif",
+        "hero": "clamp(43px, 6.6vw, 86px) / 1.02",
+        "heading": "clamp(35px, 4vw, 52px) / 1.04",
+        "body": "18px / 1.78",
+        "meta": "11px / 1.35"
+      },
+      "spacing": {
+        "container": "min(1220px, calc(100% - 48px))",
+        "section": "4.5rem",
+        "card-gap": "1.25rem"
+      },
+      "radius": {
+        "card": "20px",
+        "pill": "9999px",
+        "editorial": "30px"
+      }
+    },
+    "vibrant": {
+      "name": "Vibrant",
+      "description": "High-energy accent theme (pink/blue/lilac/lime)",
+      "colors": {
+        "ink": "#1a2640",
+        "ink-muted": "#596477",
+        "paper": "#fffaf6",
+        "line": "#e9e2e4",
+        "pink": "#e63c74",
+        "pink-dark": "#b72151",
+        "pink-soft": "#ffe0eb",
+        "blue": "#424cda",
+        "blue-dark": "#252db0",
+        "lilac": "#eee7ff",
+        "lime": "#e9f8ac",
+        "tangerine": "#ffb66b",
+        "surface": "rgba(255, 250, 246, .97)",
+        "ring": "rgba(66,76,218,.12)",
+        "shadow": "0 5px 24px rgba(32, 35, 70, .045)"
+      },
+      "typography": {
+        "font-sans": "ui-sans-serif, system-ui, sans-serif",
+        "font-display": "ui-sans-serif, system-ui, sans-serif",
+        "hero": "clamp(43px, 6.6vw, 86px) / 1.02",
+        "heading": "clamp(24px, 3vw, 34px) / 1.14",
+        "body": "15px / 1.6",
+        "meta": "11px / 1.35"
+      },
+      "spacing": {
+        "container": "min(1220px, calc(100% - 48px))",
+        "section": "2.125rem",
+        "card-gap": "1.25rem"
+      },
+      "radius": {
+        "card": "20px",
+        "pill": "9999px"
+      }
+    },
+    "tourism": {
+      "name": "Tourism Dark",
+      "description": "Dark theme for Slovenia tourism section",
+      "colors": {
+        "bg": "#0b1710",
+        "bg-deep": "#102119",
+        "card": "#F7F2E8",
+        "card-border": "rgba(224,216,197,.66)",
+        "text": "#EFF0E7",
+        "text-muted": "rgba(229,235,220,.64)",
+        "accent": "#f0a84d",
+        "accent-hover": "#f6bb70",
+        "brand-mark": "#f0b15f",
+        "brand-mark-text": "#153323",
+        "header-bg": "rgba(10,28,18,.72)",
+        "header-border": "rgba(255,255,255,.12)",
+        "surface": "rgba(255,255,255,.045)",
+        "surface-strong": "rgba(255,255,255,.018)",
+        "shadow": "0 14px 34px rgba(4, 20, 13, .11), inset 0 1px 0 rgba(255,255,255,.70)"
+      },
+      "typography": {
+        "font-sans": "ui-sans-serif, system-ui, sans-serif",
+        "font-editorial": "'Iowan Old Style', 'Baskerville', 'Palatino Linotype', Georgia, serif",
+        "hero": "clamp(38px, 11vw, 57px) / 1.05",
+        "heading": "clamp(30px, 9vw, 38px) / 1.12",
+        "body": "17px / 1.6",
+        "meta": "10px / 1.35"
+      },
+      "spacing": {
+        "container": "min(1160px, calc(100% - 48px))",
+        "section": "2.125rem",
+        "card-gap": "1rem"
+      },
+      "radius": {
+        "card": "16px",
+        "editorial": "30px"
+      }
+    },
+    "article": {
+      "name": "Article Templates",
+      "description": "6 category-specific article templates (CSS variables only)",
+      "templates": {
+        "newsroom": { "accent": "#35536f", "soft": "#e9eff4", "strong": "#1b3145", "radius": "20px" },
+        "pulse": { "accent": "#e45c38", "soft": "#fff0e8", "strong": "#9e331b", "radius": "24px" },
+        "afterdark": { "accent": "#b78cff", "soft": "#262032", "strong": "#efe5ff", "radius": "28px" },
+        "studio": { "accent": "#3479d8", "soft": "#e8f2ff", "strong": "#174d8c", "radius": "22px" },
+        "fieldnote": { "accent": "#8a7449", "soft": "#f4eddf", "strong": "#5a4727", "radius": "34px" },
+        "magazine": { "accent": "#c45f83", "soft": "#faeaf0", "strong": "#813853", "radius": "32px" }
+      },
+      "typography": {
+        "font-serif": "Georgia, 'Times New Roman', serif",
+        "heading": "clamp(42px, 7vw, 68px) / 1.02",
+        "body": "18px / 1.84",
+        "meta": "12px / 1.45"
+      }
+    },
+    "events": {
+      "name": "Events/Calendar",
+      "description": "Calendar and event UI colors",
+      "colors": {
+        "concert": "#8b5cf6",
+        "exhibition": "#3b82f6",
+        "festival": "#ec4899",
+        "club": "#6366f1",
+        "other": "#6b7280",
+        "bg": "#ffffff",
+        "border": "#d9dfe4",
+        "header-bg": "#172b42",
+        "today-ring": "#b34d36"
+      },
+      "typography": {
+        "font-sans": "ui-sans-serif, system-ui, sans-serif",
+        "heading": "clamp(25px, 3vw, 34px) / 1.15",
+        "body": "13px / 1.5",
+        "meta": "11px / 1.35"
+      }
+    }
+  },
+  "shared": {
+    "breakpoints": {
+      "mobile": "360px",
+      "mobile-lg": "390px",
+      "tablet": "768px",
+      "laptop": "1024px",
+      "desktop": "1440px",
+      "wide": "1600px"
+    },
+    "transitions": {
+      "fast": "150ms",
+      "normal": "180ms",
+      "slow": "220ms",
+      "ease-out": "cubic-bezier(0.2, 0.7, 0.2, 1)"
+    },
+    "z-index": {
+      "header": 25,
+      "category-nav": 15,
+      "modal-backdrop": 50,
+      "modal": 51,
+      "toast": 100,
+      "language-tools": 80,
+      "terminal": 1000
+    }
+  }
+}

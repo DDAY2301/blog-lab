@@ -70,6 +70,11 @@ nav button.active {
 
 .hero::after {
   border-color: rgba(23, 58, 42, .10);
+  right: 0;
+  bottom: -80px;
+  width: 280px;
+  height: 360px;
+  border-width: 60px;
 }
 
 .eyebrow,
@@ -77,13 +82,89 @@ nav button.active {
   color: var(--forest);
 }
 
+.eyebrow {
+  margin-bottom: 16px;
+  padding-top: 4px;
+}
+
 .eyebrow span {
   background: var(--sand);
+  flex-shrink: 0;
+}
+
+.hero h1 {
+  color: var(--ink);
 }
 
 .hero h1 em {
   color: var(--forest);
 }
+
+.category-nav {
+  border-top: 1px solid var(--line);
+  background: var(--paper);
+  position: sticky;
+  top: 76px;
+  z-index: 15;
+}
+
+.category-nav .container {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 12px 4vw;
+  flex-wrap: wrap;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+.category-nav .container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.category-nav .container::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.category-nav .container::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 3px;
+}
+
+.category-btn {
+  border: 0;
+  background: transparent;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background .18s ease, color .18s ease;
+}
+
+.category-btn:hover,
+.category-btn.active {
+  color: var(--ink);
+  background: rgba(23, 58, 42, .08);
+}
+
+.category-btn:focus-visible {
+  outline: 3px solid var(--forest);
+  outline-offset: 2px;
+}
+
+/* Loading Skeletons for ArticleList/ArticleCard */
+.feed .skeleton-card { pointer-events: none; }
+.skeleton-card .skeleton-image { background: linear-gradient(90deg, var(--line) 25%, var(--paper) 50%, var(--line) 75%); background-size: 200% 100%; animation: skeleton-loading 1.5s infinite; }
+.skeleton-card .skeleton-title { background: linear-gradient(90deg, var(--line) 25%, var(--paper) 50%, var(--line) 75%); background-size: 200% 100%; animation: skeleton-loading 1.5s infinite; height: 1.5em; width: 70%; margin: 0.5em 0; border-radius: 4px; }
+.skeleton-card .skeleton-text { background: linear-gradient(90deg, var(--line) 25%, var(--paper) 50%, var(--line) 75%); background-size: 200% 100%; animation: skeleton-loading 1.5s infinite; height: 1em; margin: 0.5em 0; border-radius: 4px; }
+.skeleton-card .skeleton-meta { background: linear-gradient(90deg, var(--line) 25%, var(--paper) 50%, var(--line) 75%); background-size: 200% 100%; animation: skeleton-loading 1.5s infinite; height: 16px; width: 80px; border-radius: 4px; }
+
+/* Empty state for feeds */
+.bl-feed-status.empty { text-align: center; padding: 60px 20px; color: var(--muted); }
+.bl-feed-status.empty::before { content: "📭"; display: block; font-size: 48px; margin-bottom: 16px; opacity: 0.5; }
 
 .post-card,
 .stats,
