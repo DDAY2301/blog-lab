@@ -248,18 +248,18 @@ function App() {
   return (
     <div className="app bl-media" style={{ minHeight: "100vh", display: "flex", flexDirection: "column", background: "var(--color-background)" }}>
       <header className="site-header" role="banner" style={{
-        height: "76px",
-        padding: "0 var(--space-10)",
+        height: "72px",
+        padding: "0 var(--space-6)",
         display: "flex",
         alignItems: "center",
         justifyContent: "space-between",
-        borderBottom: "1px solid color-mix(in srgb, var(--color-border) 70%, transparent)",
-        background: "rgba(250, 251, 247, 0.86)",
-        backdropFilter: "blur(18px)",
+        borderBottom: "1px solid var(--color-border)",
+        background: "rgba(255, 255, 255, 0.95)",
+        backdropFilter: "blur(20px)",
         position: "sticky",
         top: 0,
         zIndex: "var(--z-sticky)",
-        boxShadow: "0 8px 30px rgba(19, 31, 23, 0.045)"
+        boxShadow: "0 4px 24px rgba(0, 0, 0, 0.04)"
       }}>
         <div className="container" style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: "100%" }}>
           <button className="brand" onClick={handleViewHome} aria-label="Blog Lab — domov" style={{
@@ -269,7 +269,7 @@ function App() {
             alignItems: "center",
             gap: "var(--space-3)",
             fontFamily: "var(--font-heading)",
-            fontWeight: 700,
+            fontWeight: 800,
             fontSize: "var(--text-xl)",
             letterSpacing: "var(--tracking-tight)",
             cursor: "pointer",
@@ -285,15 +285,12 @@ function App() {
                 onClick={() => handleCategoryChange(cat.slug)}
                 style={{
                   border: 0,
-                  background: activeCategory === cat.slug ? "color-mix(in srgb, var(--color-accent) 12%, transparent)" : "transparent",
-                  color: activeCategory === cat.slug ? "var(--color-accent)" : "var(--color-muted-foreground)",
-                  padding: "var(--space-2) var(--space-3)",
-                  display: "flex",
-                  alignItems: "center",
-                  gap: "var(--space-2)",
-                  borderRadius: "var(--radius-md)",
+                  background: activeCategory === cat.slug ? "var(--color-accent)" : "transparent",
+                  color: activeCategory === cat.slug ? "var(--color-on-accent)" : "var(--color-muted-foreground)",
+                  padding: "var(--space-2) var(--space-4)",
+                  borderRadius: "var(--radius-full)",
                   cursor: "pointer",
-                  fontWeight: 500,
+                  fontWeight: 600,
                   fontSize: "var(--text-sm)",
                   transition: "all var(--duration-fast)"
                 }}
@@ -317,23 +314,23 @@ function App() {
 
             <LivePulse />
 
-            <Section title="Aktualno" action="/?view=aktualno" actionLabel="Več novic">
+            <Section title="Aktualno" action="/?view=aktualno" actionLabel="Več novic" style={{ marginTop: "var(--space-16)" }}>
               <ArticleList category="aktualno" limit={3} excludeFeatured />
             </Section>
 
-            <Section title="Kultura" action="/?view=kultura" actionLabel="Več kulture">
+            <Section title="Kultura" action="/?view=kultura" actionLabel="Več kulture" style={{ marginTop: "var(--space-16)" }}>
               <ArticleList category="kultura" limit={3} excludeFeatured />
             </Section>
 
-            <Section title="Zabava" action="/?view=zabava" actionLabel="Več zabave">
+            <Section title="Zabava" action="/?view=zabava" actionLabel="Več zabave" style={{ marginTop: "var(--space-16)" }}>
               <ArticleList category="zabava" limit={3} excludeFeatured />
             </Section>
 
-            <Section title="Šport" action="/?view=sport" actionLabel="Več športa">
+            <Section title="Šport" action="/?view=sport" actionLabel="Več športa" style={{ marginTop: "var(--space-16)" }}>
               <ArticleList category="sport" limit={3} excludeFeatured />
             </Section>
 
-            <Section title="Weekend priporočila" action="/?view=weekend" actionLabel="Vsa priporočila">
+            <Section title="Weekend priporočila" action="/?view=weekend" actionLabel="Vsa priporočila" style={{ marginTop: "var(--space-16)" }}>
               <ArticleList category="weekend" limit={3} excludeFeatured />
             </Section>
 
@@ -522,7 +519,7 @@ function ArticleDetail({ articleId, onClose }) {
 
   return (
     <article className={`article-page ${templateClass}`} style={{
-      width: "min(var(--container-narrow), calc(100% - var(--space-12)))",
+      width: "min(var(--container-article), calc(100% - var(--space-8)))",
       margin: "0 auto",
       padding: "clamp(var(--space-12), 5vw, var(--space-20)) clamp(var(--space-6), 5vw, var(--space-14)) var(--space-20)",
       background: "linear-gradient(180deg, color-mix(in srgb, var(--color-card) 98%, transparent), color-mix(in srgb, var(--color-background) 18%, var(--color-card)))",
@@ -705,7 +702,7 @@ function ArticleDetail({ articleId, onClose }) {
         gridTemplateColumns: "minmax(0, 1fr) 300px",
         gap: "clamp(var(--space-6), 4vw, var(--space-11))",
         alignItems: "start",
-        marginTop: "var(--space-9)"
+        marginTop: "var(--space-16)"
       }}>
         <div className="article-main-copy" style={{
           minWidth: 0,
