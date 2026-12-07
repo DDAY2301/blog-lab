@@ -2,12 +2,15 @@
 
 import { useEffect, useState } from "react";
 import Markdown from "react-markdown";
+import { articleEdition } from "@/i18n/articles";
 import { Link } from "react-router-dom";
 import { loadArticles } from "@/utils/article-data";
 import { formatArticleDate } from "@/utils/date";
+import { useLocale } from "@/i18n/Locale";
 
 export default function ArticleDetail({ articleId, onClose }) {
-  const [article, setArticle] = useState(null);
+  const { language, locale, tr, href, category } = useLocale();
+  const [originalArticle, setArticle] = useState(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
@@ -46,34 +49,35 @@ export default function ArticleDetail({ articleId, onClose }) {
     );
   }
 
-  if (error || !article) {
+  if (error || !originalArticle) {
     return (
       <article className="article-page prose max-w-3xl mx-auto py-12 px-4 text-center animate-fade-in">
-        <h1 className="text-h1 font-display font-semibold text-brand-charcoal dark:text-brand-paper mb-4">Article not found</h1>
+        <h1 className="text-h1 font-display font-semibold text-brand-charcoal dark:text-brand-paper mb-4">{tr("Članek ni na voljo", "Article not found")}</h1>
         <p className="text-brand-muted mb-6">{error || `Article with ID ${articleId} does not exist.`}</p>
-        <button onClick={onClose} className="btn btn-primary">Na naslovnico</button>
+        <button onClick={onClose} className="btn btn-primary">{tr("Na naslovnico", "Back to home")}</button>
       </article>
     );
   }
 
+  const article = articleEdition(originalArticle, language);
   const heroImage = article.displayHeroImage;
   const hasImage = heroImage?.url;
 
   return (
     <article className="article-page max-w-4xl mx-auto py-12 px-4 animate-fade-in">
       <Link
-        to="/"
+        to={href("/")}
         onClick={(e) => { e.preventDefault(); onClose(); }}
         className="btn btn-ghost mb-8 inline-flex items-center gap-2 text-sm font-medium"
       >
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-        Na naslovnico
+        {tr("Na naslovnico", "Back to home")}
       </Link>
 
       <header className="article-header mb-10">
         <div className="article-meta flex items-center gap-3 mb-4 flex-wrap">
           <span className="article-category bg-brand-accent/10 text-brand-accent text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
-            {article.category}
+            {category(article.category, article.category)}
           </span>
           {article.template && (
             <span className="article-template-badge border border-brand-border dark:border-brand-borderDark text-brand-muted text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
@@ -82,19 +86,20 @@ export default function ArticleDetail({ articleId, onClose }) {
           )}
         </div>
         <h1 className="text-display font-display font-bold text-brand-charcoal dark:text-brand-paper mb-5 leading-tight tracking-tight">
-          {article.title}
+          <span lang={article.textLanguage}>{article.title}</span>
         </h1>
         {article.excerpt && (
           <p className="text-lead text-brand-muted dark:text-brand-mutedLight max-w-2xl leading-relaxed">
-            {article.excerpt}
+            <span lang={article.textLanguage}>{article.excerpt}</span>
           </p>
         )}
         <div className="article-byline flex items-center gap-3 flex-wrap mt-8 pt-6 border-t border-brand-border dark:border-brand-borderDark">
           <span className="font-semibold text-brand-charcoal dark:text-brand-paper">{article.author}</span>
-          <time dateTime={article.createdAt} className="text-brand-muted text-sm">{formatArticleDate(article.createdAt)}</time>
+          <time dateTime={article.createdAt} className="text-brand-muted text-sm">{formatArticleDate(article.createdAt, language)}</time>
         </div>
       </header>
 
+      {article.originalOnly && <p className="edition-original" role="note">{tr("Prikazujemo jezik izvirnika. Prevod še ni na voljo.", "This article is shown in its original language. A translation is not yet available.")}</p>}
       {hasImage && (
         <figure className="article-hero mb-12 relative rounded-xl overflow-hidden">
           <img
@@ -107,7 +112,7 @@ export default function ArticleDetail({ articleId, onClose }) {
               {heroImage.caption}
               {heroImage.sourceUrl && (
                 <a href={heroImage.sourceUrl} target="_blank" rel="noopener noreferrer" className="ml-2 underline hover:opacity-80 text-xs">
-                  Image source
+                  {tr("Vir fotografije", "Image source")}
                 </a>
               )}
             </figcaption>
@@ -117,14 +122,14 @@ export default function ArticleDetail({ articleId, onClose }) {
 
       <div className="article-layout grid lg:grid-cols-[1fr_300px] gap-8 lg:gap-12">
         <div className="article-main prose prose-lg dark:prose-invert max-w-none">
-          <div className="article-body"><Markdown>{article.content || article.excerpt}</Markdown></div>
+          <div className="article-body" lang={article.textLanguage}><Markdown components={{ a: ({ node, href: url, ...props }) => <a {...props} href={url?.startsWith("?") ? href("/" + url) : url} /> }}>{article.content || article.excerpt}</Markdown></div>
         </div>
 
         <aside className="article-sidebar space-y-5 lg:sticky lg:top-24">
           <div className="bg-brand-muted/50 dark:bg-brand-mutedDark/50 rounded-xl p-5 border border-brand-border dark:border-brand-borderDark">
-            <p className="text-sm text-brand-muted mb-2"><strong className="text-brand-charcoal dark:text-brand-paper">Published:</strong> {formatArticleDate(article.createdAt)}</p>
-            <p className="text-sm text-brand-muted mb-2"><strong className="text-brand-charcoal dark:text-brand-paper">Author:</strong> {article.author}</p>
-            <p className="text-sm text-brand-muted"><strong className="text-brand-charcoal dark:text-brand-paper">Category:</strong> {article.category}</p>
+            <p className="text-sm text-brand-muted mb-2"><strong className="text-brand-charcoal dark:text-brand-paper">{tr("Objavljeno:", "Published:")}</strong> {formatArticleDate(article.createdAt, language)}</p>
+            <p className="text-sm text-brand-muted mb-2"><strong className="text-brand-charcoal dark:text-brand-paper">{tr("Avtor:", "Author:")}</strong> {article.author}</p>
+            <p className="text-sm text-brand-muted"><strong className="text-brand-charcoal dark:text-brand-paper">{tr("Rubrika:", "Category:")}</strong> {category(article.category, article.category)}</p>
           </div>
         </aside>
       </div>
@@ -133,8 +138,8 @@ export default function ArticleDetail({ articleId, onClose }) {
         <section className="article-sources mt-16">
           <div className="bg-brand-paperWarm dark:bg-brand-charcoalLight rounded-xl p-6 lg:p-8 border border-brand-border dark:border-brand-borderDark">
             <div className="mb-6">
-              <h2 className="text-h2 font-display font-semibold text-brand-charcoal dark:text-brand-paper mb-2">Sources</h2>
-              <p className="text-brand-muted text-sm max-w-xl">All sources used for this article. Check them for deeper reading.</p>
+              <h2 className="text-h2 font-display font-semibold text-brand-charcoal dark:text-brand-paper mb-2">{tr("Viri", "Sources")}</h2>
+              <p className="text-brand-muted text-sm max-w-xl">{tr("Povezave do virov za nadaljnje branje.", "Sources for further reading.")}</p>
             </div>
             <div className="space-y-3">
               {article.sources.map((source, i) => (
@@ -155,8 +160,8 @@ export default function ArticleDetail({ articleId, onClose }) {
       )}
 
       <footer className="article-footer mt-12 pt-6 border-t border-brand-border dark:border-brand-borderDark flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-brand-muted">
-        <span>Published: {formatArticleDate(article.createdAt)}</span>
-        <button onClick={onClose} className="btn btn-secondary">Na naslovnico</button>
+        <span>{tr("Objavljeno:", "Published:")} {formatArticleDate(article.createdAt, language)}</span>
+        <button onClick={onClose} className="btn btn-secondary">{tr("Na naslovnico", "Back to home")}</button>
       </footer>
     </article>
   );

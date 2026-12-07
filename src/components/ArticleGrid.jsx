@@ -3,8 +3,10 @@
 import { useEffect, useState, useMemo } from "react";
 import ArticleCard from "./ArticleCard";
 import { filterByCategory, loadArticles } from "@/utils/article-data";
+import { useLocale } from "@/i18n/Locale";
 
 export default function ArticleGrid({ limit = 9, category = null, excludeFeatured = false }) {
+  const { language, locale, tr } = useLocale();
   const [articles, setArticles] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
@@ -36,18 +38,18 @@ export default function ArticleGrid({ limit = 9, category = null, excludeFeature
   }, [articles, category, limit, excludeFeatured]);
 
   if (loading) return (
-    <p role="status">Nalaganje člankov …</p>
+    <p role="status">{tr("Nalaganje člankov …", "Loading articles…")}</p>
   );
 
   if (error) return (
     <div className="text-center py-12">
-      <p className="text-brand-muted mb-4">Članki trenutno niso dosegljivi.</p>
-      <button className="btn btn-secondary" onClick={() => window.location.reload()}>Poskusi znova</button>
+      <p className="text-brand-muted mb-4">{tr("Članki trenutno niso dosegljivi.", "Articles are temporarily unavailable.")}</p>
+      <button className="btn btn-secondary" onClick={() => window.location.reload()}>{tr("Poskusi znova", "Try again")}</button>
     </div>
   );
 
   if (!filtered.length) return (
-    <p className="text-center text-brand-muted py-12">Ta rubrika še nima objav.</p>
+    <p className="text-center text-brand-muted py-12">{tr("Ta rubrika še nima objav.", "No articles in this section yet.")}</p>
   );
 
   return (
