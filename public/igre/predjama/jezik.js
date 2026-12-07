@@ -1,14 +1,26 @@
-// Jezik igre: slovenščina (privzeto) ali angleščina. Izbira je shranjena v brskalniku ('p2lang').
+// Jezik igre: URL ima prednost, ker v vdelanem okvirju localStorage morda ni dostopen.
 // Tr('besedilo') in Trt`besedilo ${x}` vrneta prevod iz jezik_en.js, če je izbrana angleščina in prevod obstaja;
 // sicer vrneta izvirno slovensko besedilo. Ključ predloge ima namesto vstavljenih vrednosti {0}, {1} …
 import {EN} from './jezik_en.js';
-let lang='sl';try{const l=localStorage.getItem('p2lang');if(l==='en')lang='en';}catch(e){}
+const requestedLang = new URL(location.href).searchParams.get('lang');
+let lang = 'sl';
+if (requestedLang === 'sl' || requestedLang === 'en') {
+  lang = requestedLang;
+} else {
+  try { if (localStorage.getItem('p2lang') === 'en') lang = 'en'; } catch (e) {}
+}
 export const LANG=lang;
 export function Tr(s){if(lang==='en'){const e=EN[s];if(e!=null)return e;}return s;}
 export function Trt(strs,...v){
   if(lang==='en'){let k=strs[0];for(let i=1;i<strs.length;i++)k+='{'+(i-1)+'}'+strs[i];const e=EN[k];if(e!=null)return e.replace(/\{(\d+)\}/g,(m,n)=>v[n]);}
   let s=strs[0];for(let i=1;i<strs.length;i++)s+=v[i-1]+strs[i];return s;}
-export function setLang(l){try{localStorage.setItem('p2lang',l);}catch(e){}}
+export function setLang(l) {
+  if (l !== 'sl' && l !== 'en') return;
+  try { localStorage.setItem('p2lang', l); } catch (e) {}
+  const url = new URL(location.href);
+  url.searchParams.set('lang', l);
+  location.replace(url.href);
+}
 // Statično besedilo iz index.html (besedilo elementov ter atributi title, aria-label, alt).
 const HTML_EN={'Igralni svet':'Game world','Kronika (K)':'Chronicle (K)','Kronika':'Chronicle','Zemljevid (M)':'Map (M)','Zemljevid':'Map',
   'Oddalji / približaj (Z)':'Zoom out / in (Z)','Oddalji pogled':'Zoom out','Zvok':'Sound','Zvok vklopljen':'Sound on','Pomoč':'Help',
