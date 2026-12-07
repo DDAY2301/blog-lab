@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, useCallback } from "react";
-import { Link } from "react-router-dom";
 import "./GamesPage.css";
 import { useLocale } from "@/i18n/Locale";
 
@@ -9,6 +8,8 @@ const games = [
   {
     slug: "predjama",
     title: "Predjama: Erazmova trdnjava",
+    titleEn: "Predjama: Erasmus’s Fortress",
+    descriptionEn: "A pixel adventure beneath Predjama Castle, with village life, hunting and minigames.",
     description: "Pikselna pustolovščina pod Predjamskim gradom: zgodba gradu, vas, lov in podigre.",
     thumb: "/igre/predjama/assets/cs_ozadje.webp",
     entry: "/igre/predjama/index.html",
@@ -17,6 +18,8 @@ const games = [
   {
     slug: "varuhi",
     title: "Varuhi podzemlja",
+    titleEn: "Guardians of the Underground",
+    descriptionEn: "Swim through a cave as an olm. Collect food, grow and dodge stalactites.",
     description: "Zaplavaj kot človeška ribica skozi jamsko areno. Zbiraj hrano, rasti in se izogibaj kapnikom.",
     thumb: "/igre/varuhi/assets/arena-concept.png",
     entry: "/igre/varuhi/index.html",
@@ -25,6 +28,8 @@ const games = [
   {
     slug: "zmajev",
     title: "Zmajev vzpon — Ljubljana",
+    titleEn: "Dragon’s Ascent — Ljubljana",
+    descriptionEn: "Guide a small dragon through ten levels on the way to Ljubljana Castle.",
     description: "Deset stopenj vzpona na Ljubljanski grad in raziskovanje mesta z majhnim zmajem.",
     thumb: "/igre/zmajev/assets/menu/ljubljana-ascent.webp",
     entry: "/igre/zmajev/index.html",
@@ -32,8 +37,11 @@ const games = [
   },
 ];
 
+const tagLabels = { "pustolovščina": "adventure", piksel: "pixel art", enorog: "unicorn", akcija: "action", proceduralno: "procedural", ribe: "fish" };
+
 export default function GamesPage() {
-  const { language, locale, tr, href, category } = useLocale();
+  const { tr } = useLocale();
+  const titleOf = game => tr(game.title, game.titleEn || game.title);
   const [openGame, setOpenGame] = useState(null);
   const [loadError, setLoadError] = useState(null);
 
@@ -112,7 +120,7 @@ export default function GamesPage() {
             </div>
             <div className="game-card-content">
               <h2 className="game-card-title">{titleOf(game)}</h2>
-              <p className="game-card-desc">{tr(game.description, descriptions[game.slug])}</p>
+              <p className="game-card-desc">{tr(game.description, game.descriptionEn || game.description)}</p>
               <div className="game-card-tags" aria-label={tr("Oznake", "Tags")}>
                 {game.tags.map((tag) => (
                   <span key={tag} className="game-tag">{tr(tag, tagLabels[tag] || tag)}</span>
