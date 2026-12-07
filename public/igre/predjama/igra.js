@@ -78,7 +78,7 @@ const ICON={},ICONURL={};
 for(const k of['gold','meat','stone','wood','heart','heartE']){ICON[k]=iconCanvas(k);ICONURL[k]=ICON[k].toDataURL();}
 // Naslikane ikone surovin in src (assets/izvorne/svet/nove/ikone.png); prazno srce je potemnjeno srce.
 {const IK={gold:'assets/nv_ik_zlato.webp',meat:'assets/nv_ik_meso.webp',stone:'assets/nv_ik_kamen.webp',wood:'assets/nv_ik_les.webp',heart:'assets/nv_ik_srce.webp'};
-  for(const k in IK){const im=new Image();im.onload=()=>{ICON[k]=im;if(k==='heart'){const c=document.createElement('canvas');c.width=im.naturalWidth;c.height=im.naturalHeight;const g=c.getContext('2d');g.drawImage(im,0,0);
+  for(const k in IK){const im=new Image();im.crossOrigin='anonymous';im.onload=()=>{ICON[k]=im;if(k==='heart'){const c=document.createElement('canvas');c.width=im.naturalWidth;c.height=im.naturalHeight;const g=c.getContext('2d');g.drawImage(im,0,0);
     g.globalCompositeOperation='source-atop';g.fillStyle='rgba(38,28,28,.78)';g.fillRect(0,0,c.width,c.height);ICONURL.heartE=c.toDataURL();try{lastHearts=null;updateHUD();}catch(e){}}};im.src=IK[k];ICONURL[k]=IK[k];}}
 const RES_NAMES={gold:'zlatnikov',meat:'mesa',stone:'kamna',wood:'lesa'};
 const ico=k=>`<img src="${ICONURL[k]}" alt="">`;
@@ -670,7 +670,7 @@ const LK_SRC={igralec:'assets/lk_igralec.webp',igralec_oprema:'assets/lk_igralec
   janez:'assets/lk_janez.webp',jecar:'assets/lk_jecar.webp',kronist:'assets/lk_kronist.webp',luka:'assets/lk_luka.webp',marjeta:'assets/lk_marjeta.webp',
   mojca:'assets/lk_mojca.webp',nosac:'assets/lk_nosac.webp',oskrbnik:'assets/lk_oskrbnik.webp',spela:'assets/lk_spela.webp',strazar:'assets/lk_strazar.webp',
   tone:'assets/lk_tone.webp',vojak:'assets/lk_vojak.webp',jelen:'assets/lk_jelen.webp',prasic:'assets/lk_prasic.webp',volk:'assets/lk_volk.webp',srna_mrtva:'assets/lk_srna_mrtva.webp'};
-const LK={};for(const k in LK_SRC){const i=new Image();i.src=LK_SRC[k];LK[k]=i;}
+const LK={};for(const k in LK_SRC){const i=new Image();i.crossOrigin='anonymous';i.src=LK_SRC[k];LK[k]=i;}
 const LK_GRID={jelen:[4,2],prasic:[4,1],volk:[4,2],srna_mrtva:[1,1]},LK_K=.25,DIR_ROW=[0,3,1,2];
 const NPC_SHEET={mojca:'mojca',tone:'tone',spela:'spela',janez:'janez',marjeta:'marjeta',gregor:'kronist',luka:'luka',
   guard:'strazar',porter:'nosac',steward:'oskrbnik',watchman:'strazar',jailer:'jecar',chronicler:'kronist'};
@@ -1165,7 +1165,7 @@ function openJournal(){st.flags.tutK=1;const facts=st.facts.map(f=>FACTS[f]).fil
   $('#jReset').onclick=()=>{$('#jReset').outerHTML=Tr('<span>Res izbrišem napredek? </span><button class="btn" id="jYes">Da, začni znova</button>');$('#jYes').onclick=()=>{try{localStorage.removeItem(SKEY);}catch(e){}st=clone(S0);location.reload();};};}
 // Izbira jezika: besedila se preberejo ob nalaganju, zato po menjavi stran znova naložimo (napredek ostane).
 function langRow(){return '<div class="langRow" role="group" aria-label="Jezik / Language">'+[['sl','Slovenščina'],['en','English']].map(([l,n])=>`<button class="langBtn${LANG===l?' on':''}" data-lang="${l}" aria-pressed="${LANG===l}">${n}</button>`).join('')+'</div>';}
-function bindLang(root){for(const b of root.querySelectorAll('.langBtn'))b.onclick=()=>{if(b.dataset.lang===LANG)return;setLang(b.dataset.lang);save();location.reload();};}
+function bindLang(root){for(const b of root.querySelectorAll('.langBtn'))b.onclick=()=>{if(b.dataset.lang===LANG)return;save();setLang(b.dataset.lang);};}
 function openHelp(){openModal(Trt`<div class="eyebrow">Kako se igra</div><h2>Pomoč</h2>
   <p><span class="kbd">WASD</span> ali puščice: hoja. <span class="kbd">Preslednica</span> ali <span class="kbd">E</span>: udarec ali dejanje ob osebi, stavbi, vratih. <span class="kbd">K</span>: kronika. <span class="kbd">M</span>: zemljevid. <span class="kbd">Z</span> ali gumb −: oddalji pogled. <span class="kbd">Esc</span>: zapri okno.</p>
   <p>Na telefonu: povleci prst po levi strani zaslona za hojo, okrogli gumb desno za dejanje.</p>
