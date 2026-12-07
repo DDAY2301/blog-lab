@@ -1,0 +1,44 @@
+PREDJAMA 2.0 — ERAZMOVA TRDNJAVA
+Pikselna pustolovščina pod Predjamskim gradom: zgodba gradu, vas, lov in podigre.
+
+KAJ JE TO
+Združitev dveh iger:
+- »Predjama: Erazmova trdnjava« (pikselni svet: vas, lov, gradnja, kviz) in
+- »Skrivnosti v skali« (zgodba gradu v štirih sobah s podigrami in grafikami iz ChatGPT).
+Zgodba prve igre je prenesena v pikselni slog, podigre so ostale iz prve igre.
+
+ZGODBA (glavna naloga, rumena puščica kaže pot)
+I   Prva dostava pred grajskimi vrati: stražar ob mostu, prevzemna miza, nosač,
+    ki nese tovor čez most, oskrbnik pri vratih. Tri odkritja (?): most, letnica
+    nad portalom, skala in zid.
+II  Stražarnica: dežurni stražar, kup drv, kamin, knjiga dežurstva.
+III Mučilnica (loputa v stražarnici): ječar, črtice na steni, ječarjevi predmeti,
+    skrivni rov. Nagrada: čelada.
+IV  Viteška soba (stopnice v mučilnici): kronist, Erazmova pot, zgodovina ali
+    legenda, češnje skozi okno. Nagrada: meč in oklep.
+Oprema se riše na liku (čelada, oklep, zlati meč).
+
+PODIGRE (★)
+- Dvižni most: vitel ob grajskih vratih.
+- Orožarna (čelade): stojalo v stražarnici.  Orožarna II (orožje): skrinja.
+- Kapljice v temi in skrivni rov: mučilnica (rov tudi iz jame v gozdu, ko je osvojen).
+- Češnje za oblegovalce: okno v viteški sobi.
+- Kronistov kviz: knjižna polica v viteški sobi.
+- Zbirka čelad in orožja: oklep na stojalu v viteški sobi (tudi iz kronike).
+
+VAS
+Naloge vasi (les, žaga, jelen, kamen, kamnolom, kviz, trdna vas) so v spodnji
+vrstici kartice naloge in v kroniki (K).
+
+DATOTEKE
+index.html, igra.js (pikselni svet in sobe), zgodba.js (zgodba prve igre),
+podigre: tunnel.js, cherries.js, drawbridge.js, drops.js, orozarna.js, kupdrv.js,
+collection.js; podigre.css (slogi podiger); assets/ (slike podiger).
+izvorno/erazmova-trdnjava-v1.html je nespremenjena prva različica nove igre.
+
+RAZVOJ
+- Strežnik:  powershell -ExecutionPolicy Bypass -File serve.ps1 -Port 8125
+             nato odpri http://localhost:8125/
+- Prenosni HTML:  powershell -ExecutionPolicy Bypass -File build.ps1
+             → Predjama_2.html (en sam HTML z vsem, za objavo ali igranje brez povezave)
+Napredek se shranjuje v brskalniku (ključ predjama-2-v1), ločeno od obeh starih iger.

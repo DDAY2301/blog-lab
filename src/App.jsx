@@ -5,6 +5,7 @@ import ArticleGrid from "@/components/ArticleGrid";
 import ArticleDetail from "@/components/ArticleDetail";
 import EventCalendar from "@/components/EventCalendar";
 import LivePulse from "@/components/LivePulse";
+import GamesPage from "@/components/GamesPage";
 import { categories } from "@/components/Header";
 
 export default function App() {
@@ -17,6 +18,7 @@ export default function App() {
     <MainLayout activeCategory={category?.slug} onCategoryChange={slug => navigate("/?view=" + slug)}>
       {id ? <ArticleDetail key={id} articleId={id} onClose={home} /> :
         category?.slug === "dogodki" ? <section className="container py-8"><h1>Koledar dogodkov</h1><EventCalendar key={params.get("date")} /></section> :
+        category?.slug === "igre" ? <GamesPage /> :
         <div className="container edition">
           {category ? <h1>{category.label}</h1> :
             <div className="edition-opening"><HeroSection /><LivePulse /></div>}

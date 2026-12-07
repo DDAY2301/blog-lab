@@ -1,0 +1,2 @@
+Menu background generated for this project from the supplied old menu reference and approved Old Ljubljana / Steep Hillside background references. The cover is scenery only. A separate decorative mascot beside the intro text uses unchanged Art.dragon via poster.js. No text is baked into the background.
+A gameplay-scale native dragon is now overlaid on the foreground platform; the background asset itself remains unchanged.

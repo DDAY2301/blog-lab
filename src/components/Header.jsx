@@ -10,6 +10,7 @@ export const categories = [
   { slug: "sport", label: "Šport" },
   { slug: "weekend", label: "Weekend" },
   { slug: "dogodki", label: "Koledar" },
+  { slug: "igre", label: "Igre" },
 ];
 
 export default function Header({ activeCategory = "all", onCategoryChange }) {
