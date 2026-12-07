@@ -2,6 +2,7 @@
 
 import { useState, useCallback } from "react";
 import { Link } from "react-router-dom";
+import "./GamesPage.css";
 
 const games = [
   {
@@ -75,7 +76,7 @@ export default function GamesPage() {
               src={openGame.entry}
               title={openGame.title}
               allow="fullscreen; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              sandbox="allow-scripts allow-forms allow-pointer-lock allow-same-origin"
+              sandbox="allow-scripts allow-forms allow-pointer-lock"
               onLoad={() => setLoadError(null)}
               onError={() => setLoadError(true)}
             />
@@ -229,142 +230,6 @@ export default function GamesPage() {
         }
         .game-card-btn:active {
           transform: scale(0.98);
-        }
-
-        /* Iframe overlay */
-        .game-iframe-overlay {
-          position: fixed;
-          inset: 0;
-          z-index: 100;
-          background: rgba(0,0,0,0.85);
-          backdrop-filter: blur(4px);
-          display: grid;
-          grid-template-rows: auto 1fr;
-          height: 100vh;
-          height: 100dvh;
-          animation: fadeIn 0.2s ease;
-        }
-        @keyframes fadeIn {
-          from { opacity: 0; }
-          to { opacity: 1; }
-        }
-        .game-iframe-wrapper {
-          display: grid;
-          grid-template-rows: auto 1fr;
-          min-height: 0;
-          background: #000;
-          width: 100%;
-          max-width: 1200px;
-          margin: 0 auto;
-          border-radius: 12px;
-          overflow: hidden;
-          box-shadow: 0 24px 48px rgba(0,0,0,0.4);
-        }
-        .game-iframe-header {
-          display: flex;
-          align-items: center;
-          justify-content: space-between;
-          padding: 12px 16px;
-          background: var(--brand-ink);
-          border-bottom: 1px solid var(--brand-borderDark);
-          flex-shrink: 0;
-        }
-        .game-iframe-header h2 {
-          margin: 0;
-          font-size: 1rem;
-          font-weight: 600;
-          color: var(--brand-paper);
-        }
-        .game-iframe-close {
-          background: transparent;
-          border: none;
-          color: var(--brand-mutedLight);
-          cursor: pointer;
-          padding: 8px;
-          border-radius: 8px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          transition: color 0.15s ease, background 0.15s ease;
-          flex-shrink: 0;
-        }
-        .game-iframe-close:hover {
-          color: var(--brand-paper);
-          background: var(--brand-mutedDark);
-        }
-        .game-iframe-container {
-          min-height: 0;
-          min-width: 0;
-          display: grid;
-          grid-template-rows: 1fr;
-        }
-        .game-iframe {
-          width: 100%;
-          height: 100%;
-          border: none;
-          background: #000;
-          display: block;
-        }
-        .game-iframe-error {
-          inset: 0;
-          background: rgba(0,0,0,0.95);
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-          justify-content: center;
-          gap: 16px;
-          padding: 24px;
-          text-align: center;
-          color: var(--brand-paper);
-        }
-        .game-iframe-error button,
-        .game-iframe-error a {
-          padding: 10px 20px;
-          border-radius: 8px;
-          font-weight: 600;
-          text-decoration: none;
-          transition: background 0.15s ease;
-        }
-        .game-iframe-error button {
-          background: var(--brand-accent);
-          color: var(--brand-charcoal);
-          border: none;
-          cursor: pointer;
-        }
-        .game-iframe-error button:hover {
-          background: var(--brand-accentHover);
-        }
-        .game-iframe-error a {
-          background: transparent;
-          color: var(--brand-accent);
-          border: 2px solid var(--brand-accent);
-        }
-        .game-iframe-error a:hover {
-          background: var(--brand-accent);
-          color: var(--brand-charcoal);
-        }
-
-        @media (max-width: 640px) {
-          .game-iframe-wrapper {
-            border-radius: 0;
-            max-width: none;
-          }
-          .game-iframe-header {
-            border-radius: 0;
-            padding: 10px 12px;
-          }
-          .game-iframe-header h2 {
-            font-size: 0.875rem;
-          }
-        }
-
-        @media (orientation: landscape) and (max-height: 500px) {
-          .game-iframe-header {
-            padding: 8px 12px;
-          }
-          .game-iframe-header h2 {
-            font-size: 0.875rem;
-          }
         }
       `}</style>
     </section>
