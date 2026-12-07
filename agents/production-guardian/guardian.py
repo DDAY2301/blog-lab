@@ -345,7 +345,7 @@ def http_get(url: str, *, timeout: int = 15) -> tuple[int, str, str]:
 
 def check_remote_health(findings: list[Finding], *, strict_remote: bool = False) -> None:
     public_status, public_body, public_error = http_get(PUBLIC_SITE_URL)
-    if public_status != 200 or "Blog Lab" not in public_body:
+    if public_status != 200 or "blog lab" not in public_body.casefold():
         add_finding(
             findings,
             id="public-site-live",
