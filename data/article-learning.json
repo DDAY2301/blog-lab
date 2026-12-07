@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-07T11:41:13+01:00",
-  "loop_count": 12097,
+  "updated_at": "2026-12-07T11:42:38+01:00",
+  "loop_count": 12098,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-07T11:40:52+01:00",
+      "last_learning_run": "2026-12-07T11:42:18+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 177435,
-          "last_seen": "2026-12-07T11:40:52+01:00",
+          "seen": 177442,
+          "last_seen": "2026-12-07T11:42:18+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 748922,
+          "published": 748986,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-07T11:41:02+01:00",
+      "last_learning_run": "2026-12-07T11:42:28+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 240101,
-          "last_seen": "2026-12-07T11:41:02+01:00",
+          "seen": 240117,
+          "last_seen": "2026-12-07T11:42:28+01:00",
           "last_title": "Bavčar o izbrisanih: Obžalujem, čeprav je zakon omogočal vsem ureditev državljanstva - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 819014,
+          "published": 819084,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-07T11:41:13+01:00",
+      "last_learning_run": "2026-12-07T11:42:38+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -587,12 +587,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.505,
-          "seen": 269850,
-          "last_seen": "2026-12-07T11:41:13+01:00",
-          "last_title": "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
-          "last_provider": "google-news-global",
-          "published": 432746,
+          "score": 2.506,
+          "seen": 269873,
+          "last_seen": "2026-12-07T11:42:38+01:00",
+          "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
+          "last_provider": "google-news-si",
+          "published": 432771,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -651,12 +651,12 @@
           "last_output_id": "tabla-de-az-cares-de-las-frutas-la-cantidad-de-az-car-que-contiene-72b6c67d"
         }
       },
-      "current_source_count": 11,
+      "current_source_count": 23,
       "example_titles": {
         "news.google.com": [
-          "Sindikati zmago proslavili z vzklikom: \"Kdo je zmagal danes? Ljudstvo!\" - N1 Slovenija",
-          "SLOVENIJA DANES ODLOČA O INTERVENTNEM ZAKONU: Volišča odprta do 19. ure, prvi izidi uro pozneje - Regional Obala",
-          "Dnevni pregled: Danes bo Slovenija dobila obrise poti na Euro 2028, Maribor in Celje pa lovita Koper - Nogomania"
+          "(AKTUALNO) Še danes v prodaji 36. št. revije Demokracija: 30 let Demokracije, ki udejanja pravico vedeti več! Načrt za demografsko obnovo sl",
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
         ]
       }
     }
