@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
+import { LanguageToggle, useLocale } from "@/i18n/Locale";
 
 export const categories = [
   { slug: "aktualno", label: "Aktualno" },
@@ -14,6 +15,7 @@ export const categories = [
 ];
 
 export default function Header({ activeCategory = "all", onCategoryChange }) {
+  const { language, locale, tr, href, category } = useLocale();
   const [theme, setTheme] = useState(() => {
     if (typeof window !== 'undefined') {
       return localStorage.getItem('theme') || 'system';
@@ -51,9 +53,9 @@ export default function Header({ activeCategory = "all", onCategoryChange }) {
   const handleThemeChange = (t) => { setTheme(t); localStorage.setItem('theme', t); };
 
   const themes = [
-    { value: 'light', label: 'Light', icon: '☀️' },
-    { value: 'dark', label: 'Dark', icon: '🌙' },
-    { value: 'system', label: 'System', icon: '💻' },
+    { value: 'light', label: tr('Svetla', 'Light'), icon: '☀️' },
+    { value: 'dark', label: tr('Temna', 'Dark'), icon: '🌙' },
+    { value: 'system', label: tr('Sistemska', 'System'), icon: '💻' },
   ];
 
   return (
@@ -62,16 +64,16 @@ export default function Header({ activeCategory = "all", onCategoryChange }) {
     }`}>
       <div className="container header-inner">
         {/* Logo */}
-        <Link to="/" className="header-logo flex items-center gap-2" aria-label="blog lab – domov">
+        <Link to={href("/")} className="header-logo flex items-center gap-2" aria-label={tr("blog lab – domov", "blog lab home")}>
           <span className="wordmark">blog lab</span>
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden lg:flex items-center gap-8 header-nav" aria-label="Main navigation">
+        <nav className="hidden lg:flex items-center gap-8 header-nav" aria-label={tr("Glavna navigacija", "Main navigation")}>
           {categories.map((cat) => (
             <Link
               key={cat.slug}
-              to={`/?view=${cat.slug}`}
+              to={href(`/?view=${cat.slug}`)}
               className={`header-nav-link relative py-2 text-sm font-medium transition-colors ${
                 activeCategory === cat.slug
                   ? 'text-brand-charcoal dark:text-brand-paper'
@@ -80,7 +82,7 @@ export default function Header({ activeCategory = "all", onCategoryChange }) {
               aria-current={activeCategory === cat.slug ? 'page' : undefined}
 
             >
-              {cat.label}
+              {category(cat.slug, cat.label)}
               <span className="absolute bottom-0 left-0 right-0 h-0.5 bg-brand-accent origin-center scale-x-0 transition-transform duration-normal ${
                 activeCategory === cat.slug ? 'scale-x-100' : 'hover:scale-x-100'
               }" />
@@ -90,8 +92,9 @@ export default function Header({ activeCategory = "all", onCategoryChange }) {
 
         {/* Right Actions */}
         <div className="hidden lg:flex items-center gap-3 header-actions">
+          <LanguageToggle />
           {/* Theme Toggle */}
-          <div className="theme-toggle flex items-center gap-1" role="group" aria-label="Theme selection">
+          <div className="theme-toggle flex items-center gap-1" role="group" aria-label={tr("Izbira teme", "Theme selection")}>
             {themes.map((t) => (
               <button
                 key={t.value}
@@ -116,19 +119,20 @@ export default function Header({ activeCategory = "all", onCategoryChange }) {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Prijava
+            {tr("Prijava", "Sign in")}
           </a>
         </div>
 
         {/* Mobile Controls */}
         <div className="lg:hidden flex items-center gap-2 mobile-controls">
-          <Link to="/?view=dogodki" className="calendar-shortcut" onClick={() => setMobileMenuOpen(false)}>Koledar</Link>
+          <LanguageToggle />
+          <Link to={href("/?view=dogodki")} className="calendar-shortcut" onClick={() => setMobileMenuOpen(false)}>{tr("Koledar", "Calendar")}</Link>
           <button
             className="mobile-menu-toggle p-2 rounded-lg bg-transparent text-brand-muted hover:text-brand-charcoal dark:hover:text-brand-paper hover:bg-brand-muted dark:hover:bg-brand-mutedDark transition-colors"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-menu"
-            aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
+            aria-label={mobileMenuOpen ? tr('Zapri meni','Close menu') : tr('Odpri meni','Open menu')}
           >
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               {mobileMenuOpen ? (
@@ -148,7 +152,7 @@ export default function Header({ activeCategory = "all", onCategoryChange }) {
       {mobileMenuOpen && (
         <div id="mobile-menu" className="lg:hidden fixed inset-0 top-16 left-0 right-0 bottom-0 z-50 bg-brand-paperWarm dark:bg-brand-ink animate-slide-down overflow-y-auto">
           <nav className="container py-6 mobile-nav">
-            <div className="mb-6 flex items-center gap-2 theme-toggle" role="group" aria-label="Theme selection">
+            <div className="mb-6 flex items-center gap-2 theme-toggle" role="group" aria-label={tr("Theme selection", "Theme selection")}>
               {themes.map((t) => (
                 <button
                   key={t.value}
@@ -165,7 +169,7 @@ export default function Header({ activeCategory = "all", onCategoryChange }) {
                 </button>
               ))}
             </div>
-            <ul className="space-y-1" role="navigation" aria-label="Mobile navigation">
+            <ul className="space-y-1" role="navigation" aria-label={tr("Mobilna navigacija", "Mobile navigation")}>
               {categories.map((cat) => (
                 <li key={cat.slug}>
                   <button
@@ -177,7 +181,7 @@ export default function Header({ activeCategory = "all", onCategoryChange }) {
                     onClick={() => { onCategoryChange(cat.slug); setMobileMenuOpen(false); }}
                     aria-current={activeCategory === cat.slug ? 'page' : undefined}
                   >
-                    {cat.label}
+                    {category(cat.slug, cat.label)}
                   </button>
                 </li>
               ))}
@@ -189,7 +193,7 @@ export default function Header({ activeCategory = "all", onCategoryChange }) {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Prijava v terminal
+                {tr("Prijava v terminal", "Terminal sign-in")}
               </a>
             </div>
           </nav>

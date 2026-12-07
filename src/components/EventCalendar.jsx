@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useMemo } from "react";
 import { Link } from "react-router-dom";
+import { useLocale } from "@/i18n/Locale";
 
 const EVENT_COLORS = {
   concert: '#8b5cf6',
@@ -22,6 +23,7 @@ const EVENT_ICONS = {
 const dayKey = date => new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Ljubljana", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(date));
 
 export default function EventCalendar() {
+  const { language, locale, tr, href, category } = useLocale();
   const [events, setEvents] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
@@ -74,15 +76,15 @@ export default function EventCalendar() {
 
   const formatDay = (dateStr) => {
     const date = new Date(dateStr + 'T12:00:00Z');
-    return date.toLocaleDateString('sl-SI', { weekday: 'short', day: 'numeric', month: 'short' });
+    return date.toLocaleDateString(locale, { weekday: 'short', day: 'numeric', month: 'short' });
   };
 
   const formatTime = (dateStr) => {
-    return new Date(dateStr).toLocaleTimeString('sl-SI', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Ljubljana' });
+    return new Date(dateStr).toLocaleTimeString(locale, { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Ljubljana' });
   };
 
   if (loading) return (
-    <div className="event-calendar space-y-4" role="status" aria-label="Loading events">
+    <div className="event-calendar space-y-4" role="status" aria-label={tr("Nalaganje dogodkov", "Loading events")}>
       {[...Array(5)].map((_, i) => (
         <div key={i} className="h-20 bg-brand-muted dark:bg-brand-charcoalLight rounded-xl animate-pulse" />
       ))}
@@ -91,20 +93,20 @@ export default function EventCalendar() {
 
   if (error) return (
     <div className="text-center py-12">
-      <p className="text-brand-muted mb-4">Events currently unavailable.</p>
-      <button className="btn btn-secondary" onClick={() => window.location.reload()}>Retry</button>
+      <p className="text-brand-muted mb-4">{tr("Trenutno ni mogoče naložiti dogodkov.", "Events currently unavailable.")}</p>
+      <button className="btn btn-secondary" onClick={() => window.location.reload()}>{tr("Poskusi znova", "Retry")}</button>
     </div>
   );
 
   if (!events.length) return (
-    <p className="text-center text-brand-muted py-12">V koledarju še ni dogodkov.</p>
+    <p className="text-center text-brand-muted py-12">{tr("V koledarju še ni dogodkov.", "No events have been added to the calendar yet.")}</p>
   );
 
   return (
     <div className="event-calendar">
       {/* View Toggle */}
       <div className="flex flex-wrap gap-3 items-center justify-between mb-6">
-        <div className="flex gap-2" role="tablist" aria-label="Calendar view">
+        <div className="flex gap-2" role="tablist" aria-label={tr("Pogled koledarja", "Calendar view")}>
           {['day', 'week', 'month', 'list'].map((v) => (
             <button
               key={v}
@@ -117,9 +119,9 @@ export default function EventCalendar() {
                   : 'bg-brand-muted/50 dark:bg-brand-mutedDark/50 text-brand-muted hover:text-brand-charcoal dark:hover:text-brand-paper'
               }`}
             >
-              {v === 'day' && 'Dan'}{v === 'week' && 'Teden'}
-              {v === 'month' && 'Mesec'}
-              {v === 'list' && 'Seznam'}
+              {v === 'day' && tr("Dan", "Day")}{v === 'week' && tr("Teden", "Week")}
+              {v === 'month' && tr("Mesec", "Month")}
+              {v === 'list' && tr("Seznam", "List")}
             </button>
           ))}
         </div>
@@ -127,24 +129,24 @@ export default function EventCalendar() {
           <button
             onClick={() => setCurrentDate(d => { const n = new Date(d); if (view === "month") n.setUTCMonth(n.getUTCMonth() - 1, 1); else n.setUTCDate(n.getUTCDate() - (view === "week" ? 7 : 1)); return n; })}
             className="p-2 rounded-lg bg-brand-muted/50 dark:bg-brand-mutedDark/50 text-brand-muted hover:text-brand-charcoal dark:hover:text-brand-paper transition-colors"
-            aria-label="Previous"
+            aria-label={tr("Nazaj", "Previous")}
           >
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M15 18l-6-6 6-6"/></svg>
           </button>
           <span className="text-sm font-medium text-brand-charcoal dark:text-brand-paper min-w-[150px] text-center">
-            {view === 'list' ? 'Vsi dogodki' : currentDate.toLocaleDateString('sl-SI', { day: view === 'month' ? undefined : 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Ljubljana' })}
+            {view === 'list' ? tr("Vsi dogodki", "All events") : currentDate.toLocaleDateString(locale, { day: view === 'month' ? undefined : 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Ljubljana' })}
           </span>
           <button
             onClick={() => setCurrentDate(d => { const n = new Date(d); if (view === "month") n.setUTCMonth(n.getUTCMonth() + 1, 1); else n.setUTCDate(n.getUTCDate() + (view === "week" ? 7 : 1)); return n; })}
             className="p-2 rounded-lg bg-brand-muted/50 dark:bg-brand-mutedDark/50 text-brand-muted hover:text-brand-charcoal dark:hover:text-brand-paper transition-colors"
-            aria-label="Next"
+            aria-label={tr("Naprej", "Next")}
           >
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M9 18l6-6-6-6"/></svg>
           </button>
         </div>
       </div>
 
-      {!filteredEvents.length && <p>Za izbrano obdobje ni dogodkov.</p>}
+      {!filteredEvents.length && <p>{tr("Za izbrano obdobje ni dogodkov.", "No events for this period.")}</p>}
       {view === 'list' ? (
         <div className="space-y-3">
           {filteredEvents.map((event) => (
@@ -175,6 +177,7 @@ export default function EventCalendar() {
 }
 
 function EventCard({ event, compact = false }) {
+  const { locale, tr } = useLocale();
   const color = EVENT_COLORS[event.type] || EVENT_COLORS.other;
   const icon = EVENT_ICONS[event.type] || EVENT_ICONS.other;
 
@@ -188,7 +191,7 @@ function EventCard({ event, compact = false }) {
         <div className="flex items-center gap-3 mt-1 text-sm text-brand-muted">
           <time dateTime={event.start} className="flex items-center gap-1">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-            {new Date(event.start).toLocaleTimeString('sl-SI', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Ljubljana' })}
+            {new Date(event.start).toLocaleTimeString(locale, { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Ljubljana' })}
           </time>
           {event.venue && (
             <span className="flex items-center gap-1">
@@ -199,7 +202,7 @@ function EventCard({ event, compact = false }) {
         </div>
       </div>
       {event.url && (
-        <a href={event.url} target="_blank" rel="noopener noreferrer" className="underline px-2 py-2 text-sm">Podrobnosti</a>
+        <a href={event.url} target="_blank" rel="noopener noreferrer" className="underline px-2 py-2 text-sm">{tr("Podrobnosti", "Details")}</a>
       )}
     </article>
   );

@@ -3,6 +3,7 @@
 import { useState, useCallback } from "react";
 import { Link } from "react-router-dom";
 import "./GamesPage.css";
+import { useLocale } from "@/i18n/Locale";
 
 const games = [
   {
@@ -32,6 +33,7 @@ const games = [
 ];
 
 export default function GamesPage() {
+  const { language, locale, tr, href, category } = useLocale();
   const [openGame, setOpenGame] = useState(null);
   const [loadError, setLoadError] = useState(null);
 
@@ -49,11 +51,11 @@ export default function GamesPage() {
       <div className="game-iframe-overlay" role="dialog" aria-modal="true" aria-labelledby="game-title">
         <div className="game-iframe-wrapper">
           <header className="game-iframe-header">
-            <h2 id="game-title">{openGame.title}</h2>
+            <h2 id="game-title">{titleOf(openGame)}</h2>
             <button
               className="game-iframe-close"
               onClick={close}
-              aria-label="Zapri igro in vrni se v katalog"
+              aria-label={tr("Zapri igro in vrni se v katalog", "Close the game and return to the catalogue")}
             >
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <line x1="18" y1="6" x2="6" y2="18"></line>
@@ -64,17 +66,17 @@ export default function GamesPage() {
           <div className="game-iframe-container">
             {loadError && (
               <div className="game-iframe-error" role="alert">
-                <p>Nalaganje igre ni uspelo.</p>
-                <button onClick={close}>Vrni se v katalog</button>
+                <p>{tr("Nalaganje igre ni uspelo.", "The game could not load.")}</p>
+                <button onClick={close}>{tr("Vrni se v katalog", "Back to the catalogue")}</button>
                 <a href={openGame.entry} target="_blank" rel="noopener noreferrer">
-                  Odpri igro v novem zavihku
+                  {tr("Odpri igro v novem zavihku", "Open the game in a new tab")}
                 </a>
               </div>
             )}
             <iframe
               className="game-iframe"
               src={openGame.entry}
-              title={openGame.title}
+              title={titleOf(openGame)}
               allow="fullscreen; accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               sandbox="allow-scripts allow-forms allow-pointer-lock"
               onLoad={() => setLoadError(null)}
@@ -90,14 +92,14 @@ export default function GamesPage() {
     <section className="container py-12 games-page">
       <header className="games-header mb-12">
         <h1 className="text-h1 font-display font-semibold text-brand-charcoal dark:text-brand-paper mb-4">
-          Igre
+          {tr("Igre", "Games")}
         </h1>
         <p className="text-brand-muted text-lg max-w-2xl">
-          Igraj spletne izvoze neposredno v brskalniku. Vse igre so odprtokodne in brezplačne.
+          {tr("Igraj spletne izvoze neposredno v brskalniku. Vse igre so odprtokodne in brezplačne.", "Play these free, open-source games in your browser. The in-game language depends on the game.")}
         </p>
       </header>
 
-      <div className="games-grid" role="list" aria-label="Katalog iger">
+      <div className="games-grid" role="list" aria-label={tr("Katalog iger", "Games catalogue")}>
         {games.map((game) => (
           <article key={game.slug} className="game-card" role="listitem">
             <div className="game-card-media">
@@ -109,19 +111,19 @@ export default function GamesPage() {
               />
             </div>
             <div className="game-card-content">
-              <h2 className="game-card-title">{game.title}</h2>
-              <p className="game-card-desc">{game.description}</p>
-              <div className="game-card-tags" aria-label="Oznake">
+              <h2 className="game-card-title">{titleOf(game)}</h2>
+              <p className="game-card-desc">{tr(game.description, descriptions[game.slug])}</p>
+              <div className="game-card-tags" aria-label={tr("Oznake", "Tags")}>
                 {game.tags.map((tag) => (
-                  <span key={tag} className="game-tag">{tag}</span>
+                  <span key={tag} className="game-tag">{tr(tag, tagLabels[tag] || tag)}</span>
                 ))}
               </div>
               <button
                 className="game-card-btn"
                 onClick={() => open(game)}
-                aria-label={`Igraj ${game.title}`}
+                aria-label={`${tr("Igraj", "Play")} ${titleOf(game)}`}
               >
-                Igraj
+                {tr("Igraj", "Play")}
               </button>
             </div>
           </article>

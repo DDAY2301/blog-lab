@@ -1,8 +1,8 @@
-export function formatArticleDate(dateStr) {
+export function formatArticleDate(dateStr, language = 'sl') {
   if (!dateStr) return '';
   try {
     const date = new Date(dateStr);
-    return date.toLocaleDateString('sl-SI', {
+    return date.toLocaleDateString(language === 'en' ? 'en-GB' : 'sl-SI', {
       day: 'numeric',
       month: 'long',
       year: 'numeric',
