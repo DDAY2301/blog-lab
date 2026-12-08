@@ -20,11 +20,11 @@
     "reason": "prekratek,manjka_fotografija,ponavljanje",
     "at": "2026-12-08T07:39:35+01:00"
   },
-  "publisher_guardian_last_run": "2026-12-08T10:38:42+01:00",
+  "publisher_guardian_last_run": "2026-12-08T10:50:46+01:00",
   "publisher_guardian_last_action": {
     "category": "kolesarstvo",
     "slot": "2026-12-08|07:35|kolesarstvo",
-    "remaining_repairs": 0
+    "remaining_repairs": 1
   },
   "schedule_counter_normalized_at": "2026-10-07T16:45:00+02:00"
 }
