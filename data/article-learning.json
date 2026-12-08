@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-08T11:15:11+01:00",
-  "loop_count": 12506,
+  "updated_at": "2026-12-08T11:16:04+01:00",
+  "loop_count": 12507,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-08T11:14:47+01:00",
+      "last_learning_run": "2026-12-08T11:15:43+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 180511,
-          "last_seen": "2026-12-08T11:14:47+01:00",
+          "seen": 180520,
+          "last_seen": "2026-12-08T11:15:43+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 775098,
+          "published": 775162,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 8,
+      "current_source_count": 9,
       "example_titles": {
         "news.google.com": [
           "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
           "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
+          "Slovenija bo bron lovila proti Finski, Francija po štirih nizih v finale - Delo.si"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-08T11:14:59+01:00",
+      "last_learning_run": "2026-12-08T11:15:53+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 246479,
-          "last_seen": "2026-12-08T11:14:59+01:00",
+          "seen": 246494,
+          "last_seen": "2026-12-08T11:15:53+01:00",
           "last_title": "Bavčar o izbrisanih: Obžalujem, čeprav je zakon omogočal vsem ureditev državljanstva - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 847644,
+          "published": 847714,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-08T11:15:11+01:00",
+      "last_learning_run": "2026-12-08T11:16:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -588,11 +588,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 278154,
-          "last_seen": "2026-12-08T11:15:11+01:00",
+          "seen": 278174,
+          "last_seen": "2026-12-08T11:16:04+01:00",
           "last_title": "Od propada do ponosa Slovenije: čez mitnico je šlo vse, od soli do žafrana - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 442971,
+          "published": 442996,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -663,15 +663,6 @@
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261208-095339.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "prekratek",
-        "manjka_fotografija"
-      ],
-      "title": "Ste pripravljeni? Kmalu s kolesom od Ljubljane do Beograda - Dnevnik"
-    },
     {
       "file": "fallback-failed-20261208-100839.json",
       "category": "kolesarstvo",
@@ -752,6 +743,15 @@
         "manjka_fotografija"
       ],
       "title": "Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles ~ - Portal24"
+    },
+    {
+      "file": "fallback-failed-20261208-111500.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ],
+      "title": "Ste pripravljeni? Kmalu s kolesom od Ljubljane do Beograda - Dnevnik"
     },
     {
       "file": "agent-state",
