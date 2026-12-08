@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-08T18:45:29+01:00",
-  "loop_count": 12691,
+  "updated_at": "2026-12-08T18:46:24+01:00",
+  "loop_count": 12692,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-08T18:45:09+01:00",
+      "last_learning_run": "2026-12-08T18:46:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 182128,
-          "last_seen": "2026-12-08T18:45:09+01:00",
+          "seen": 182136,
+          "last_seen": "2026-12-08T18:46:04+01:00",
           "last_title": "Premier Janša ob ogledu finala mladih košarkarjev udaril po RTV Slovenija: »Plačujemo vas več kot Inštitut Jožef Stefan!« - Slovenske novice",
           "last_provider": "google-news-si",
-          "published": 786938,
+          "published": 787002,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-08T18:45:19+01:00",
+      "last_learning_run": "2026-12-08T18:46:14+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 249760,
-          "last_seen": "2026-12-08T18:45:19+01:00",
-          "last_title": "Janez Janša: V Sloveniji je štiri leta imela oblast vlada, ki ne zna šteti - Svet24",
+          "seen": 249779,
+          "last_seen": "2026-12-08T18:46:14+01:00",
+          "last_title": "Sonja Lokar: Če boste na dan volitev obsedeli doma, boste dobili tisto, česar nočete - Onaplus",
           "last_provider": "google-news-si",
-          "published": 860594,
+          "published": 860664,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-08T18:45:29+01:00",
+      "last_learning_run": "2026-12-08T18:46:24+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -588,11 +588,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 281931,
-          "last_seen": "2026-12-08T18:45:29+01:00",
-          "last_title": "Od propada do ponosa Slovenije: čez mitnico je šlo vse, od soli do žafrana - Dnevnik",
+          "seen": 281952,
+          "last_seen": "2026-12-08T18:46:24+01:00",
+          "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
           "last_provider": "google-news-si",
-          "published": 447596,
+          "published": 447621,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -654,24 +654,15 @@
       "current_source_count": 21,
       "example_titles": {
         "news.google.com": [
+          "Po zavrnitvi razvojnega zakona odpade nižji DDV. Se bo elektrika podražila? - Najdi.si novice",
           "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
         ]
       }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261208-175540.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "prekratek",
-        "manjka_fotografija"
-      ],
-      "title": "Ste pripravljeni? Kmalu s kolesom od Ljubljane do Beograda - Dnevnik"
-    },
     {
       "file": "fallback-failed-20261208-175738.json",
       "category": "kolesarstvo",
@@ -754,10 +745,19 @@
       "title": "GORSKI KOLESARJI DOBILI NOVO PROGO S KRASA: Po Renčelici spust v Vipavsko dolino - Regional Obala"
     },
     {
+      "file": "fallback-failed-20261208-184516.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ],
+      "title": "Ste pripravljeni? Kmalu s kolesom od Ljubljane do Beograda - Dnevnik"
+    },
+    {
       "file": "agent-state",
       "category": "kolesarstvo",
       "errors": [
-        "manjka_fotografija,prekratek"
+        "prekratek,manjka_fotografija"
       ]
     },
     {
@@ -772,7 +772,7 @@
   "failure_summary": {
     "prekratek": 20,
     "manjka_fotografija": 20,
-    "manjka_fotografija,prekratek": 1,
+    "prekratek,manjka_fotografija": 1,
     "prekratek,manjka_fotografija,ponavljanje": 1
   }
 }
