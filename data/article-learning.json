@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-08T23:00:42+01:00",
-  "loop_count": 12787,
+  "updated_at": "2026-12-08T23:01:51+01:00",
+  "loop_count": 12788,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-08T23:00:18+01:00",
+      "last_learning_run": "2026-12-08T23:01:28+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -134,12 +134,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.502,
-          "seen": 182933,
-          "last_seen": "2026-12-08T23:00:18+01:00",
-          "last_title": "Premier Janša ob ogledu finala mladih košarkarjev udaril po RTV Slovenija: »Plačujemo vas več kot Inštitut Jožef Stefan!« - Slovenske novice",
-          "last_provider": "google-news-si",
-          "published": 793082,
+          "score": 2.498,
+          "seen": 182938,
+          "last_seen": "2026-12-08T23:01:28+01:00",
+          "last_title": "Ministrstvo ter Evropska in Slovenska kolesarska zveza podpisali pogodbo o organizaciji EP - Siol.net",
+          "last_provider": "google-news-global",
+          "published": 793146,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,20 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 10,
+      "current_source_count": 6,
       "example_titles": {
         "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
+          "Lakersi trenirali v Stožicah, obiskali Ljubljanski grad in se zapeljali po Ljubljanici - RTV SLO",
+          "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
+          "Slovenski nogometni junaki se vračajo iz Nemčije, doma jih čaka sprejem: poglejte, kdaj in kje - Metropolitan.si"
+        ],
+        "zimmer.hr": [
+          "Naslovnica - Zimmer"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-08T23:00:28+01:00",
+      "last_learning_run": "2026-12-08T23:01:40+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +295,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 251545,
-          "last_seen": "2026-12-08T23:00:28+01:00",
+          "seen": 251563,
+          "last_seen": "2026-12-08T23:01:40+01:00",
           "last_title": "[Video] Lojze Peterle: Nikoli nismo mislili na plan B (Slo 35 let, 5. 7. 2026) - Domovina.je",
           "last_provider": "google-news-si",
-          "published": 867314,
+          "published": 867384,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +460,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-08T23:00:42+01:00",
+      "last_learning_run": "2026-12-08T23:01:51+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -588,11 +591,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 283927,
-          "last_seen": "2026-12-08T23:00:42+01:00",
-          "last_title": "Od propada do ponosa Slovenije: čez mitnico je šlo vse, od soli do žafrana - Dnevnik",
+          "seen": 283938,
+          "last_seen": "2026-12-08T23:01:51+01:00",
+          "last_title": "Slovenija danes praznuje dan reformacije. Veste, zakaj je ta praznik tako pomemben? - Ljubljanainfo.com",
           "last_provider": "google-news-si",
-          "published": 449996,
+          "published": 450021,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -651,27 +654,18 @@
           "last_output_id": "tabla-de-az-cares-de-las-frutas-la-cantidad-de-az-car-que-contiene-72b6c67d"
         }
       },
-      "current_source_count": 21,
+      "current_source_count": 11,
       "example_titles": {
         "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+          "SLOVENIJA DANES ODLOČA O INTERVENTNEM ZAKONU: Volišča odprta do 19. ure, prvi izidi uro pozneje - Regional Obala",
+          "Sindikati zmago proslavili z vzklikom: \"Kdo je zmagal danes? Ljudstvo!\" - N1 Slovenija",
+          "Dnevni pregled: Danes bo Slovenija dobila obrise poti na Euro 2028, Maribor in Celje pa lovita Koper - Nogomania"
         ]
       }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261208-221438.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "prekratek",
-        "manjka_fotografija"
-      ],
-      "title": "Ste pripravljeni? Kmalu s kolesom od Ljubljane do Beograda - Dnevnik"
-    },
     {
       "file": "fallback-failed-20261208-222550.json",
       "category": "kolesarstvo",
@@ -746,6 +740,15 @@
     },
     {
       "file": "fallback-failed-20261208-225834.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ],
+      "title": "Ste pripravljeni? Kmalu s kolesom od Ljubljane do Beograda - Dnevnik"
+    },
+    {
+      "file": "fallback-failed-20261208-230043.json",
       "category": "kolesarstvo",
       "errors": [
         "prekratek",
