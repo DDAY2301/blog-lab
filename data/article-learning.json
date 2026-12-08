@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-08T22:11:33+01:00",
-  "loop_count": 12767,
+  "updated_at": "2026-12-08T22:12:27+01:00",
+  "loop_count": 12768,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-08T22:11:13+01:00",
+      "last_learning_run": "2026-12-08T22:12:03+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -134,12 +134,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.498,
-          "seen": 182756,
-          "last_seen": "2026-12-08T22:11:13+01:00",
-          "last_title": "Ministrstvo ter Evropska in Slovenska kolesarska zveza podpisali pogodbo o organizaciji EP - Siol.net",
-          "last_provider": "google-news-global",
-          "published": 791802,
+          "score": 2.502,
+          "seen": 182766,
+          "last_seen": "2026-12-08T22:12:03+01:00",
+          "last_title": "Premier Janša ob ogledu finala mladih košarkarjev udaril po RTV Slovenija: »Plačujemo vas več kot Inštitut Jožef Stefan!« - Slovenske novice",
+          "last_provider": "google-news-si",
+          "published": 791866,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 5,
+      "current_source_count": 10,
       "example_titles": {
         "news.google.com": [
-          "Lakersi trenirali v Stožicah, obiskali Ljubljanski grad in se zapeljali po Ljubljanici - RTV SLO",
-          "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
-          "Slovenski nogometni junaki se vračajo iz Nemčije, doma jih čaka sprejem: poglejte, kdaj in kje - Metropolitan.si"
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
+          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
+          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-08T22:11:23+01:00",
+      "last_learning_run": "2026-12-08T22:12:15+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 251169,
-          "last_seen": "2026-12-08T22:11:23+01:00",
+          "seen": 251190,
+          "last_seen": "2026-12-08T22:12:15+01:00",
           "last_title": "Janez Janša: V Sloveniji je štiri leta imela oblast vlada, ki ne zna šteti - Svet24",
           "last_provider": "google-news-si",
-          "published": 865914,
+          "published": 865984,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-08T22:11:33+01:00",
+      "last_learning_run": "2026-12-08T22:12:27+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -588,11 +588,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 283510,
-          "last_seen": "2026-12-08T22:11:33+01:00",
+          "seen": 283534,
+          "last_seen": "2026-12-08T22:12:27+01:00",
           "last_title": "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing Magazin",
           "last_provider": "google-news-si",
-          "published": 449496,
+          "published": 449521,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
