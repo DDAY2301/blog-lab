@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-08T19:34:49+01:00",
-  "loop_count": 12709,
+  "updated_at": "2026-12-08T19:35:41+01:00",
+  "loop_count": 12710,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-08T19:34:25+01:00",
+      "last_learning_run": "2026-12-08T19:35:21+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 182264,
-          "last_seen": "2026-12-08T19:34:25+01:00",
+          "seen": 182272,
+          "last_seen": "2026-12-08T19:35:21+01:00",
           "last_title": "Premier Janša ob ogledu finala mladih košarkarjev udaril po RTV Slovenija: »Plačujemo vas več kot Inštitut Jožef Stefan!« - Slovenske novice",
           "last_provider": "google-news-si",
-          "published": 788090,
+          "published": 788154,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-08T19:34:38+01:00",
+      "last_learning_run": "2026-12-08T19:35:31+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 250086,
-          "last_seen": "2026-12-08T19:34:38+01:00",
+          "seen": 250105,
+          "last_seen": "2026-12-08T19:35:31+01:00",
           "last_title": "Sonja Lokar: Če boste na dan volitev obsedeli doma, boste dobili tisto, česar nočete - Onaplus",
           "last_provider": "google-news-si",
-          "published": 861854,
+          "published": 861924,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-08T19:34:49+01:00",
+      "last_learning_run": "2026-12-08T19:35:41+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -588,11 +588,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 282292,
-          "last_seen": "2026-12-08T19:34:49+01:00",
+          "seen": 282313,
+          "last_seen": "2026-12-08T19:35:41+01:00",
           "last_title": "Od propada do ponosa Slovenije: čez mitnico je šlo vse, od soli do žafrana - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 448046,
+          "published": 448071,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -663,15 +663,6 @@
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261208-184307.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "GORSKI KOLESARJI DOBILI NOVO PROGO S KRASA: Po Renčelici spust v Vipavsko dolino - Regional Obala"
-    },
     {
       "file": "fallback-failed-20261208-184516.json",
       "category": "kolesarstvo",
@@ -746,6 +737,15 @@
     },
     {
       "file": "fallback-failed-20261208-192752.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ],
+      "title": "Ste pripravljeni? Kmalu s kolesom od Ljubljane do Beograda - Dnevnik"
+    },
+    {
+      "file": "fallback-failed-20261208-193433.json",
       "category": "kolesarstvo",
       "errors": [
         "prekratek",
