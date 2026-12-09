@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-09T10:24:49+01:00",
-  "loop_count": 12904,
+  "updated_at": "2026-12-09T10:39:10+01:00",
+  "loop_count": 12905,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-09T10:24:29+01:00",
+      "last_learning_run": "2026-12-09T10:38:46+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -57,16 +57,16 @@
           "last_provider": "bing-web"
         },
         "microsoft.com": {
-          "score": 49.282,
-          "seen": 71,
-          "last_seen": "2026-12-09T02:54:35+01:00",
+          "score": 50.052,
+          "seen": 72,
+          "last_seen": "2026-12-09T10:38:46+01:00",
           "last_title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
           "last_provider": "bing-web"
         },
         "support.microsoft.com": {
-          "score": 22.185,
-          "seen": 34,
-          "last_seen": "2026-12-09T02:54:35+01:00",
+          "score": 22.955,
+          "seen": 35,
+          "last_seen": "2026-12-09T10:38:46+01:00",
           "last_title": "Getting ready for the Windows 11 upgrade | Microsoft Support",
           "last_provider": "bing-web"
         },
@@ -139,7 +139,7 @@
           "last_seen": "2026-12-09T10:24:29+01:00",
           "last_title": "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
           "last_provider": "google-news-si",
-          "published": 800570,
+          "published": 800634,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,21 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 7,
+      "current_source_count": 3,
       "example_titles": {
-        "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
+        "microsoft.com": [
+          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps"
+        ],
+        "support.microsoft.com": [
+          "Getting ready for the Windows 11 upgrade | Microsoft Support"
+        ],
+        "techcommunity.microsoft.com": [
+          "The Skills Hub Blog - techcommunity.microsoft.com"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-09T10:24:39+01:00",
+      "last_learning_run": "2026-12-09T10:38:58+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -296,7 +300,7 @@
           "last_seen": "2026-12-09T10:24:39+01:00",
           "last_title": "[Video] Lojze Peterle: Nikoli nismo mislili na plan B (Slo 35 let, 5. 7. 2026) - Domovina.je",
           "last_provider": "google-news-si",
-          "published": 875504,
+          "published": 875574,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +451,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 19,
-      "example_titles": {
-        "news.google.com": [
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
-          "Golob: Ne predstavljam si, da bi kdo želel živeti v državi, v kateri bi politika imela pooblastila policije - N1 Slovenija"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "aktualno": {
-      "last_learning_run": "2026-12-09T10:24:49+01:00",
+      "last_learning_run": "2026-12-09T10:39:10+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -587,12 +585,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 286414,
           "last_seen": "2026-12-09T10:24:49+01:00",
           "last_title": "Vreme danes: nevihte nad večjim delom Slovenije, na Primorskem tudi burja - Dnevne Novice",
           "last_provider": "google-news-si",
-          "published": 452921,
+          "published": 452946,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -651,14 +649,8 @@
           "last_output_id": "tabla-de-az-cares-de-las-frutas-la-cantidad-de-az-car-que-contiene-72b6c67d"
         }
       },
-      "current_source_count": 24,
-      "example_titles": {
-        "news.google.com": [
-          "(AKTUALNO) Še danes v prodaji 36. št. revije Demokracija: 30 let Demokracije, ki udejanja pravico vedeti več! Načrt za demografsko obnovo sl",
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     }
   },
   "recent_articles": [],
