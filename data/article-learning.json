@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-09T16:19:12+01:00",
-  "loop_count": 13036,
+  "updated_at": "2026-12-09T16:26:27+01:00",
+  "loop_count": 13037,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-09T16:18:49+01:00",
+      "last_learning_run": "2026-12-09T16:26:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 184841,
-          "last_seen": "2026-12-09T16:18:49+01:00",
+          "seen": 184848,
+          "last_seen": "2026-12-09T16:26:04+01:00",
           "last_title": "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
           "last_provider": "google-news-si",
-          "published": 809018,
+          "published": 809082,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-09T16:18:59+01:00",
+      "last_learning_run": "2026-12-09T16:26:15+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 256065,
-          "last_seen": "2026-12-09T16:18:59+01:00",
-          "last_title": "Po Janši, ki noče feministične zunanje politike, se je s kritiko na njegov račun oglasila predsednica Pirc Musar - Info360",
+          "seen": 256084,
+          "last_seen": "2026-12-09T16:26:15+01:00",
+          "last_title": "Bavčar o izbrisanih: Obžalujem, čeprav je zakon omogočal vsem ureditev državljanstva - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 884744,
+          "published": 884814,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,7 +447,7 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 18,
+      "current_source_count": 19,
       "example_titles": {
         "news.google.com": [
           "Kajzer po glasovanju v ZN glede Palestine zagotovil, da Slovenija ne spreminja svoje politike - Dnevnik",
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-09T16:19:12+01:00",
+      "last_learning_run": "2026-12-09T16:26:27+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -588,11 +588,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 289224,
-          "last_seen": "2026-12-09T16:19:12+01:00",
+          "seen": 289246,
+          "last_seen": "2026-12-09T16:26:27+01:00",
           "last_title": "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com",
           "last_provider": "google-news-si",
-          "published": 456221,
+          "published": 456246,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -663,15 +663,6 @@
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261209-121428.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "prekratek",
-        "manjka_fotografija"
-      ],
-      "title": "Ste pripravljeni? Kmalu s kolesom od Ljubljane do Beograda - Dnevnik"
-    },
     {
       "file": "fallback-failed-20261209-122606.json",
       "category": "kolesarstvo",
@@ -754,10 +745,18 @@
       "title": "GORSKI KOLESARJI DOBILI NOVO PROGO S KRASA: Po Renčelici spust v Vipavsko dolino - Regional Obala"
     },
     {
+      "file": "fallback-failed-20261209-162515.json",
+      "category": "dediscina",
+      "errors": [
+        "prekratek"
+      ],
+      "title": "Poletna muzejska noč v znamenju kulture, dediščine in umetnosti - ekopercapodistria.si"
+    },
+    {
       "file": "agent-state",
       "category": "dediscina",
       "errors": [
-        "fallback_no_fresh_evidence"
+        "prekratek"
       ]
     },
     {
@@ -766,13 +765,12 @@
       "errors": [
         "ponavljanje"
       ],
-      "slot": "2026-12-09|07:35|kolesarstvo"
+      "slot": "2026-12-09|10:45|dediscina"
     }
   ],
   "failure_summary": {
-    "prekratek": 20,
-    "manjka_fotografija": 20,
-    "fallback_no_fresh_evidence": 1,
+    "prekratek": 21,
+    "manjka_fotografija": 19,
     "ponavljanje": 1
   }
 }
