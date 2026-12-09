@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-09T02:53:57+01:00",
-  "loop_count": 12841,
+  "updated_at": "2026-12-09T02:55:00+01:00",
+  "loop_count": 12842,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-09T02:53:27+01:00",
+      "last_learning_run": "2026-12-09T02:54:35+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -57,17 +57,17 @@
           "last_provider": "bing-web"
         },
         "microsoft.com": {
-          "score": 48.512,
-          "seen": 70,
-          "last_seen": "2026-12-07T12:58:16+01:00",
+          "score": 49.282,
+          "seen": 71,
+          "last_seen": "2026-12-09T02:54:35+01:00",
           "last_title": "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
           "last_provider": "bing-web"
         },
         "support.microsoft.com": {
-          "score": 21.415,
-          "seen": 33,
-          "last_seen": "2026-12-04T09:40:55+01:00",
-          "last_title": "Sign in to Microsoft 365 | Microsoft Support",
+          "score": 22.185,
+          "seen": 34,
+          "last_seen": "2026-12-09T02:54:35+01:00",
+          "last_title": "Getting ready for the Windows 11 upgrade | Microsoft Support",
           "last_provider": "bing-web"
         },
         "amazon.com": {
@@ -139,7 +139,7 @@
           "last_seen": "2026-12-09T02:53:27+01:00",
           "last_title": "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
           "last_provider": "google-news-si",
-          "published": 796538,
+          "published": 796602,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,18 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 2,
       "example_titles": {
-        "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
+        "microsoft.com": [
+          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps"
+        ],
+        "support.microsoft.com": [
+          "Getting ready for the Windows 11 upgrade | Microsoft Support"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-09T02:53:40+01:00",
+      "last_learning_run": "2026-12-09T02:54:47+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -296,7 +297,7 @@
           "last_seen": "2026-12-09T02:53:40+01:00",
           "last_title": "Bavčar o izbrisanih: Obžalujem, čeprav je zakon omogočal vsem ureditev državljanstva - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 871094,
+          "published": 871164,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +448,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 19,
-      "example_titles": {
-        "news.google.com": [
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net",
-          "Milan Kučan spregovoril o aferi Black Cube: \"Pričakovati je, da bo politika najprej naredila korak pri sebi\" - Večer"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "aktualno": {
-      "last_learning_run": "2026-12-09T02:53:57+01:00",
+      "last_learning_run": "2026-12-09T02:55:00+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -520,12 +515,12 @@
           "last_provider": "bing-web"
         },
         "accounts.google.com": {
-          "score": 17.821,
+          "score": 19.553,
           "published": 3546,
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3",
-          "seen": 16,
-          "last_seen": "2026-12-08T20:13:04+01:00",
-          "last_title": "Gmail - Email from Google",
+          "seen": 18,
+          "last_seen": "2026-12-09T02:55:00+01:00",
+          "last_title": "Google Vids: Sign-in",
           "last_provider": "bing-web"
         },
         "reddit.com": {
@@ -587,12 +582,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 285059,
           "last_seen": "2026-12-09T02:53:57+01:00",
           "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 451346,
+          "published": 451371,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -651,12 +646,14 @@
           "last_output_id": "tabla-de-az-cares-de-las-frutas-la-cantidad-de-az-car-que-contiene-72b6c67d"
         }
       },
-      "current_source_count": 22,
+      "current_source_count": 3,
       "example_titles": {
-        "news.google.com": [
-          "(AKTUALNO) Še danes v prodaji 36. št. revije Demokracija: 30 let Demokracije, ki udejanja pravico vedeti več! Načrt za demografsko obnovo sl",
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
+        "accounts.google.com": [
+          "Google Docs",
+          "Google Vids: Sign-in"
+        ],
+        "workspace.google.com": [
+          "Google Docs: Online Document & PDF Editor | Google Workspace"
         ]
       }
     }
