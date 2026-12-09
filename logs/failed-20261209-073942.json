@@ -1,0 +1,38 @@
+{
+  "category": "kolesarstvo",
+  "errors": [
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Haloze stavijo na kolesarski turizem",
+    "excerpt": "Nove kolesarnice in 20 električnih koles",
+    "seoDescription": "",
+    "content": "Slovenija se postopoma uveljavlja kot eden najboljših kolesarskih destinacij v Evropi. Haloze so že dolgo vidile potencial kolesarskega turizma in začele investirati v nove kolesarnice in električna kolesa.\n\nNovo kolesarnico, ki bo odprla svoje vrata v bližnji prihodnosti, bo Haloze v mestu Ljubljana. Nova kolesarnica bo imela širok izbor koles, vključno z električnimi modeli, ki bodo idealni za kolesarje, ki želijo izkusiti kolesarjenje na elektriko.\n\nHaloze so že začele sodelovati z lokalnimi kolesarskimi ekipe in organizirati kolesarske dogodke, kot so maraton kolesarjenja po Ljubljani. Te dogodke bo mogoče slediti na spletni strani Haloze.\n\nNova kolesarnica bo tudi dom za kolesarsko ekipo Haloze, ki bo nudila kolesarjem možnost izposoje koles in kolesarske opreme.\n\nHaloze so že začele sodelovati z lokalnimi podjetji, da bi zagotovili, da kolesarji bodo imeli dostop do kvalitetne kolesarske opreme in storitev.\n\nNova kolesarnica bo tudi prostor za kolesarske dogodke in prireditve, kot so kolesarske razstave, predavanja in seminarji.\n\nHaloze so že začele sodelovati z lokalnimi ustanovami, da bi zagotovili, da kolesarji bodo imeli dostop do kvalitetne kolesarske opreme in storitev.\n\nNova kolesarnica bo tudi prostor za kolesarske dogodke in prireditve, kot so kolesarske razstave, predavanja in seminarji.\n\nHaloze so že začele sodelovati z lokalnimi ustanovami, da bi zagotovili, da kolesarji bodo imeli dostop do kvalitetne kolesarske opreme in storitev.",
+    "category": "Kolesarstvo",
+    "tags": [
+      "kolesarstvo",
+      "turizem"
+    ],
+    "heroImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/08_Slovenia_rural_landscape_-_bicycle_expedition_with_panniers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Three male cyclists wearing helmets during a summer bicycle tour in rural Slovenia near Luže.",
+      "caption": "Marek Ślusarczyk ( Tupungato ) Photo gallery · Wikimedia Commons · CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:08_Slovenia_rural_landscape_-_bicycle_expedition_with_panniers.jpg"
+    },
+    "gallery": [],
+    "video": {
+      "url": "https://example.com/video.mp4",
+      "title": "Nova kolesarnica v Ljubljani"
+    },
+    "sources": [
+      {
+        "label": "Portal24",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVDgwcUpXWTcwTHdZQi1pZWFCdzhYR3pjank1LWJBbGZPdnZGcTY0Z2hNbUlkTjFISU5IU2JKLW1qYVRFWjNMSUFLV3BxUS0tcl9YTF9hSmNuYlNNTW9VX3VpYzZUZGFtczRDeDFpbHBwSmVnSEVTN1pHMjdLN0FEc3ZBdkg0WnYzM0VxT20wdkU2QjRWdmxFa3ljUjItUnM?oc=5"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "pulse",
+    "templateLabel": "Pulse",
+    "id": "haloze-stavijo-na-kolesarski-turizem-1c4ffdce"
+  }
+}
