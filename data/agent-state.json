@@ -20,11 +20,11 @@
     "reason": "ponavljanje",
     "at": "2026-12-09T07:39:42+01:00"
   },
-  "publisher_guardian_last_run": "2026-12-09T10:38:40+01:00",
+  "publisher_guardian_last_run": "2026-12-09T10:55:29+01:00",
   "publisher_guardian_last_action": {
     "category": "kolesarstvo",
     "slot": "2026-12-09|07:35|kolesarstvo",
-    "remaining_repairs": 0
+    "remaining_repairs": 1
   },
   "schedule_counter_normalized_at": "2026-10-07T16:45:00+02:00"
 }
