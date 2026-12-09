@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-09T12:58:28+01:00",
-  "loop_count": 12957,
+  "updated_at": "2026-12-09T12:59:16+01:00",
+  "loop_count": 12958,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-09T12:57:59+01:00",
+      "last_learning_run": "2026-12-09T12:58:56+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 184295,
-          "last_seen": "2026-12-09T12:57:59+01:00",
+          "seen": 184302,
+          "last_seen": "2026-12-09T12:58:56+01:00",
           "last_title": "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
           "last_provider": "google-news-si",
-          "published": 803962,
+          "published": 804026,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-09T12:58:10+01:00",
+      "last_learning_run": "2026-12-09T12:59:05+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 254606,
-          "last_seen": "2026-12-09T12:58:10+01:00",
+          "seen": 254625,
+          "last_seen": "2026-12-09T12:59:05+01:00",
           "last_title": "Po Janši, ki noče feministične zunanje politike, se je s kritiko na njegov račun oglasila predsednica Pirc Musar - Info360",
           "last_provider": "google-news-si",
-          "published": 879214,
+          "published": 879284,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-09T12:58:28+01:00",
+      "last_learning_run": "2026-12-09T12:59:16+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -588,11 +588,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 287548,
-          "last_seen": "2026-12-09T12:58:28+01:00",
-          "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
+          "seen": 287572,
+          "last_seen": "2026-12-09T12:59:16+01:00",
+          "last_title": "Vreme danes: nevihte nad večjim delom Slovenije, na Primorskem tudi burja - Dnevne Novice",
           "last_provider": "google-news-si",
-          "published": 454246,
+          "published": 454271,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -651,27 +651,18 @@
           "last_output_id": "tabla-de-az-cares-de-las-frutas-la-cantidad-de-az-car-que-contiene-72b6c67d"
         }
       },
-      "current_source_count": 22,
+      "current_source_count": 24,
       "example_titles": {
         "news.google.com": [
+          "(AKTUALNO) Še danes v prodaji 36. št. revije Demokracija: 30 let Demokracije, ki udejanja pravico vedeti več! Načrt za demografsko obnovo sl",
           "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
         ]
       }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261209-120039.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "prekratek",
-        "manjka_fotografija"
-      ],
-      "title": "Zaradi kolesarske dirke v soboto obsežne zapore cest na Gorenjskem in na Vršiču - Delo.si"
-    },
     {
       "file": "fallback-failed-20261209-121032.json",
       "category": "kolesarstvo",
@@ -746,6 +737,15 @@
     },
     {
       "file": "fallback-failed-20261209-125556.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ],
+      "title": "Ste pripravljeni? Kmalu s kolesom od Ljubljane do Beograda - Dnevnik"
+    },
+    {
+      "file": "fallback-failed-20261209-125812.json",
       "category": "kolesarstvo",
       "errors": [
         "prekratek",
