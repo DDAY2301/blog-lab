@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-10T07:09:50+01:00",
-  "loop_count": 13159,
+  "updated_at": "2026-12-10T07:23:43+01:00",
+  "loop_count": 13160,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-10T07:09:25+01:00",
+      "last_learning_run": "2026-12-10T07:23:23+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -139,7 +139,7 @@
           "last_seen": "2026-12-10T07:09:25+01:00",
           "last_title": "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
           "last_provider": "google-news-si",
-          "published": 816890,
+          "published": 816954,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,16 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 8,
+      "current_source_count": 2,
       "example_titles": {
-        "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Poljakinje pokazale svojo moč in še petič s 3:0 odpravile slovenske odbojkarice - RTV SLO"
+        "talkjesus.com": [
+          "\"The Awful Horror \"",
+          "IS it biblical to have to ask permision to visit another church?"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-10T07:09:38+01:00",
+      "last_learning_run": "2026-12-10T07:23:33+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +291,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 258317,
-          "last_seen": "2026-12-10T07:09:38+01:00",
+          "seen": 258334,
+          "last_seen": "2026-12-10T07:23:33+01:00",
           "last_title": "Bavčar o izbrisanih: Obžalujem, čeprav je zakon omogočal vsem ureditev državljanstva - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 893354,
+          "published": 893424,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +456,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-10T07:09:50+01:00",
+      "last_learning_run": "2026-12-10T07:23:43+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -588,11 +587,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 291906,
-          "last_seen": "2026-12-10T07:09:50+01:00",
+          "seen": 291928,
+          "last_seen": "2026-12-10T07:23:43+01:00",
           "last_title": "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com",
           "last_provider": "google-news-si",
-          "published": 459296,
+          "published": 459321,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
