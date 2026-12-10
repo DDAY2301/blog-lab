@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-10T17:40:27+01:00",
-  "loop_count": 13350,
+  "updated_at": "2026-12-10T17:41:35+01:00",
+  "loop_count": 13351,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-10T17:40:07+01:00",
+      "last_learning_run": "2026-12-10T17:41:09+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 187342,
-          "last_seen": "2026-12-10T17:40:07+01:00",
-          "last_title": "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
+          "seen": 187350,
+          "last_seen": "2026-12-10T17:41:09+01:00",
+          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 829114,
+          "published": 829178,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 7,
+      "current_source_count": 8,
       "example_titles": {
         "news.google.com": [
           "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
           "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Slovenija sanja o velikem finalu, a zato bo potrebno presenetiti najboljšo ekipo na svetu - Šport TV"
+          "Poljakinje pokazale svojo moč in še petič s 3:0 odpravile slovenske odbojkarice - RTV SLO"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-10T17:40:17+01:00",
+      "last_learning_run": "2026-12-10T17:41:19+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 261695,
-          "last_seen": "2026-12-10T17:40:17+01:00",
-          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
+          "seen": 261713,
+          "last_seen": "2026-12-10T17:41:19+01:00",
+          "last_title": "Po Janši, ki noče feministične zunanje politike, se je s kritiko na njegov račun oglasila predsednica Pirc Musar - Info360",
           "last_provider": "google-news-si",
-          "published": 906724,
+          "published": 906794,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -452,12 +452,12 @@
         "news.google.com": [
           "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
           "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
-          "Janša diplomatom: Zunanjo politiko vodi vlada, samo to je uradna politika Slovenije - Siol.net"
+          "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-10T17:40:27+01:00",
+      "last_learning_run": "2026-12-10T17:41:35+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -588,11 +588,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 296049,
-          "last_seen": "2026-12-10T17:40:27+01:00",
-          "last_title": "Naša dežela bo danes razdeljena na srečneže na soncu in nas ostale v loncu - Dnevnik",
+          "seen": 296071,
+          "last_seen": "2026-12-10T17:41:35+01:00",
+          "last_title": "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing Magazin",
           "last_provider": "google-news-si",
-          "published": 464071,
+          "published": 464096,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -656,22 +656,13 @@
         "news.google.com": [
           "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
           "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Slovenska glasbenica ostro nad aktualno oblast: \"Ne vem, ali naj temu rečem ironija, paradoks ali vzporedni svet\" - Večer"
+          "Ko so bile ZDA stare toliko kot danes Slovenija, so bile na robu razpada - Zanima.me"
         ]
       }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261210-163100.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "prekratek",
-        "manjka_fotografija"
-      ],
-      "title": "Ste pripravljeni? Kmalu s kolesom od Ljubljane do Beograda - Dnevnik"
-    },
     {
       "file": "fallback-failed-20261210-164304.json",
       "category": "kolesarstvo",
@@ -746,6 +737,15 @@
     },
     {
       "file": "fallback-failed-20261210-173011.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ],
+      "title": "Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles ~ - Portal24"
+    },
+    {
+      "file": "fallback-failed-20261210-174014.json",
       "category": "kolesarstvo",
       "errors": [
         "prekratek",
