@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-10T17:41:35+01:00",
-  "loop_count": 13351,
+  "updated_at": "2026-12-10T17:42:44+01:00",
+  "loop_count": 13352,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-10T17:41:09+01:00",
+      "last_learning_run": "2026-12-10T17:42:15+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 187350,
-          "last_seen": "2026-12-10T17:41:09+01:00",
-          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
+          "seen": 187358,
+          "last_seen": "2026-12-10T17:42:15+01:00",
+          "last_title": "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
           "last_provider": "google-news-si",
-          "published": 829178,
+          "published": 829242,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -232,12 +232,12 @@
         "news.google.com": [
           "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
           "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Poljakinje pokazale svojo moč in še petič s 3:0 odpravile slovenske odbojkarice - RTV SLO"
+          "Slovenija sanja o velikem finalu, a zato bo potrebno presenetiti najboljšo ekipo na svetu - Šport TV"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-10T17:41:19+01:00",
+      "last_learning_run": "2026-12-10T17:42:35+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 261713,
-          "last_seen": "2026-12-10T17:41:19+01:00",
+          "seen": 261731,
+          "last_seen": "2026-12-10T17:42:35+01:00",
           "last_title": "Po Janši, ki noče feministične zunanje politike, se je s kritiko na njegov račun oglasila predsednica Pirc Musar - Info360",
           "last_provider": "google-news-si",
-          "published": 906794,
+          "published": 906864,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-10T17:41:35+01:00",
+      "last_learning_run": "2026-12-10T17:42:44+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -588,11 +588,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 296071,
-          "last_seen": "2026-12-10T17:41:35+01:00",
+          "seen": 296093,
+          "last_seen": "2026-12-10T17:42:44+01:00",
           "last_title": "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing Magazin",
           "last_provider": "google-news-si",
-          "published": 464096,
+          "published": 464121,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
