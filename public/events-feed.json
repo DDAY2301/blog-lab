@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:00:15+01:00",
+  "updatedAt": "2026-12-10T09:53:07+01:00",
   "status": "partial",
   "sourcesChecked": [
     "Kino Šiška",
@@ -137,6 +137,16 @@
       "startAt": "2026-12-19T23:00:00+01:00",
       "endAt": "",
       "id": "event-13-grand-prix-special-delivery"
+    },
+    {
+      "title": "BOŽIČNA EX-YU LUDARA",
+      "url": "https://www.galahala.com/",
+      "source": "Gala Hala",
+      "type": "Koncert · Metelkova",
+      "place": "Gala Hala · AKC Metelkova",
+      "startAt": "2026-12-24T22:00:00+01:00",
+      "endAt": "",
+      "id": "event-11-bo-i-na-ex-yu-ludara"
     }
   ]
 }
