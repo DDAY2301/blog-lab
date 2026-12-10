@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-10T22:31:20+01:00",
-  "loop_count": 13465,
+  "updated_at": "2026-12-10T22:41:04+01:00",
+  "loop_count": 13466,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-10T22:30:58+01:00",
+      "last_learning_run": "2026-12-10T22:40:43+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -139,7 +139,7 @@
           "last_seen": "2026-12-10T22:30:58+01:00",
           "last_title": "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
           "last_provider": "google-news-si",
-          "published": 836474,
+          "published": 836538,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,15 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 8,
+      "current_source_count": 1,
       "example_titles": {
-        "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Slovenija sanja o velikem finalu, a zato bo potrebno presenetiti najboljšo ekipo na svetu - Šport TV"
+        "slovenia.info": [
+          "Uradni slovenski turistični portal | I feel Slovenia"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-10T22:31:10+01:00",
+      "last_learning_run": "2026-12-10T22:40:53+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -296,7 +294,7 @@
           "last_seen": "2026-12-10T22:31:10+01:00",
           "last_title": "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
           "last_provider": "google-news-si",
-          "published": 914774,
+          "published": 914844,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +445,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 17,
-      "example_titles": {
-        "news.google.com": [
-          "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
-          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče",
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "aktualno": {
-      "last_learning_run": "2026-12-10T22:31:20+01:00",
+      "last_learning_run": "2026-12-10T22:41:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -587,12 +579,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 298539,
           "last_seen": "2026-12-10T22:31:20+01:00",
           "last_title": "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa",
           "last_provider": "google-news-si",
-          "published": 466946,
+          "published": 466971,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -651,15 +643,10 @@
           "last_output_id": "tabla-de-az-cares-de-las-frutas-la-cantidad-de-az-car-que-contiene-72b6c67d"
         }
       },
-      "current_source_count": 13,
+      "current_source_count": 1,
       "example_titles": {
-        "news.google.com": [
-          "SLOVENIJA DANES ODLOČA O INTERVENTNEM ZAKONU: Volišča odprta do 19. ure, prvi izidi uro pozneje - Regional Obala",
-          "Dnevni pregled: Danes bo Slovenija dobila obrise poti na Euro 2028, Maribor in Celje pa lovita Koper - Nogomania",
-          "Slovenija bo danes dobila tekmeca v dodatnih kvalifikacijah za elito lige narodov: Zmaga bi se poznala tudi iz finančnega vidika - Planet No"
-        ],
-        "developer.fedex.com": [
-          "Basic Integrated Visibility | FedEx Developer Portal"
+        "slovenia.info": [
+          "Uradni slovenski turistični portal | I feel Slovenia"
         ]
       }
     }
