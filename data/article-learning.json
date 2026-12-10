@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-10T21:11:33+01:00",
-  "loop_count": 13432,
+  "updated_at": "2026-12-10T21:13:05+01:00",
+  "loop_count": 13433,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-10T21:11:11+01:00",
+      "last_learning_run": "2026-12-10T21:12:34+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 187968,
-          "last_seen": "2026-12-10T21:11:11+01:00",
+          "seen": 187976,
+          "last_seen": "2026-12-10T21:12:34+01:00",
           "last_title": "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
           "last_provider": "google-news-si",
-          "published": 834362,
+          "published": 834426,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -232,12 +232,12 @@
         "news.google.com": [
           "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
           "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Poljakinje pokazale svojo moč in še petič s 3:0 odpravile slovenske odbojkarice - RTV SLO"
+          "Slovenija sanja o velikem finalu, a zato bo potrebno presenetiti najboljšo ekipo na svetu - Šport TV"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-10T21:11:22+01:00",
+      "last_learning_run": "2026-12-10T21:12:54+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 263133,
-          "last_seen": "2026-12-10T21:11:22+01:00",
-          "last_title": "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
+          "seen": 263151,
+          "last_seen": "2026-12-10T21:12:54+01:00",
+          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 912464,
+          "published": 912534,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,7 +447,7 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 17,
+      "current_source_count": 18,
       "example_titles": {
         "news.google.com": [
           "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-10T21:11:33+01:00",
+      "last_learning_run": "2026-12-10T21:13:05+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -588,11 +588,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 297863,
-          "last_seen": "2026-12-10T21:11:33+01:00",
-          "last_title": "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing Magazin",
+          "seen": 297885,
+          "last_seen": "2026-12-10T21:13:05+01:00",
+          "last_title": "Od propada do ponosa Slovenije: čez mitnico je šlo vse, od soli do žafrana - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 466121,
+          "published": 466146,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
