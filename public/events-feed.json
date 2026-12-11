@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T09:53:07+01:00",
+  "updatedAt": "2026-12-11T06:58:26+01:00",
   "status": "partial",
   "sourcesChecked": [
     "Kino Šiška",
@@ -147,6 +147,16 @@
       "startAt": "2026-12-24T22:00:00+01:00",
       "endAt": "",
       "id": "event-11-bo-i-na-ex-yu-ludara"
+    },
+    {
+      "title": "BOŽIČNE KARABRUKE",
+      "url": "https://www.galahala.com/",
+      "source": "Gala Hala",
+      "type": "Koncert · Metelkova",
+      "place": "Gala Hala · AKC Metelkova",
+      "startAt": "2026-12-25T21:00:00+01:00",
+      "endAt": "",
+      "id": "event-12-bo-i-ne-karabruke"
     }
   ]
 }
