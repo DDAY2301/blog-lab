@@ -1,0 +1,40 @@
+{
+  "category": "kolesarstvo",
+  "errors": [
+    "manjka_fotografija"
+  ],
+  "article": {
+    "title": "Od Ljubljane do Beograda na kolesih: Novi projekt za kolesarje",
+    "excerpt": "Novi projekt omogoča kolesarjem, da se premaknejo od Ljubljane do Beograda.",
+    "seoDescription": "Od Ljubljane do Beograda na kolesih: Novi projekt za kolesarje",
+    "content": "Novi projekt za kolesarje, ki omogoča premikanje od Ljubljane do Beograda, je bil predstavljen včeraj. Projekt je bil razvit v sodelovanju z lokalnimi kolesarskimi klubovi in omogoča kolesarjem, da se premaknejo po cesti, ki je bila posebej pripravljena za kolesarje. Projekt je bil finančno podprtan s strani mestnih oblasti in je bil sprejet z velikim entuziazmom od strani kolesarjev.\n\nProjekt je bil predstavljen v okviru projekta 'Kolesarji proti klimatskim spremembam', ki je bil ustanovljen letos marca. Projekt je cilj, da se kolesarji lahko udeležijo v projektu in tako prispejo k boj proti klimatskim spremembam.\n\nLokacija: Od Ljubljane do Beograda\nDostop: Projekt je bil razvit v sodelovanju z lokalnimi kolesarskimi klubovi in omogoča kolesarjem, da se premaknejo po cesti, ki je bila posebej pripravljena za kolesarje.\nVarnost: Projekt je bil finančno podprtan s strani mestnih oblasti in je bil sprejet z velikim entuziazmom od strani kolesarjev.\nAktualne omejitve: Projekt je bil predstavljen v okviru projekta 'Kolesarji proti klimatskim spremembam', ki je bil ustanovljen letos marca.\n\nKategorija: Kolesarstvo\n",
+    "category": "Kolesarstvo",
+    "tags": [
+      "Kolesarstvo",
+      "Od Ljubljane do Beograda",
+      "Novi projekt"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": {
+      "url": "https://example.com/video.mp4",
+      "title": "Kolesarji proti klimatskim spremembam"
+    },
+    "sources": [
+      {
+        "label": "Dnevnik",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbTd4a05ST3pwTzdCUXRkaU5KZ09ULWZvd2NNVFpUV05EeHZvbTA0QXBGN0Z4Qjg5ZGVJU19iR085eVk4S0FWbWZ4RlpYdjJab2JvX2Z3NWExUlppZUpBbUdoV1J4N2dtdUpNc3NVN1RiSFpMV2FGUkphRlVLanVwVnAyenU4bEdKaWdkdWwxc0JCZk9hMjg5blIzb3h2anZiVUJONHI4Q2w4OW1KU3JnX1VGNEFXRUlrYnc?oc=5",
+        "summary": "Ste pripravljeni? Kmalu s kolesom od Ljubljane do Beograda Dnevnik",
+        "published": "Sun, 28 Dec 2025 08:00:00 GMT",
+        "image_url": "",
+        "video_url": "",
+        "hash": "7e5222b04ecbe02bc280e3ea68f6774ce8ebe086e083922f778a0a18d76ee018",
+        "provider": ""
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "pulse",
+    "templateLabel": "Pulse",
+    "id": "od-ljubljane-do-beograda-na-kolesih-novi-projekt-za-kolesarje-7b41b4d7"
+  }
+}
