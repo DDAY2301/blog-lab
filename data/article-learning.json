@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-12T07:24:46+01:00",
-  "loop_count": 13813,
+  "updated_at": "2026-12-12T07:40:48+01:00",
+  "loop_count": 13814,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-12T07:24:23+01:00",
+      "last_learning_run": "2026-12-12T07:40:28+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 190791,
-          "last_seen": "2026-12-12T07:24:23+01:00",
+          "seen": 190800,
+          "last_seen": "2026-12-12T07:40:28+01:00",
           "last_title": "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
           "last_provider": "google-news-si",
-          "published": 858746,
+          "published": 858810,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-12T07:24:35+01:00",
+      "last_learning_run": "2026-12-12T07:40:38+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 269403,
-          "last_seen": "2026-12-12T07:24:35+01:00",
-          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
+          "seen": 269419,
+          "last_seen": "2026-12-12T07:40:38+01:00",
+          "last_title": "Po Janši, ki noče feministične zunanje politike, se je s kritiko na njegov račun oglasila predsednica Pirc Musar - Info360",
           "last_provider": "google-news-si",
-          "published": 939134,
+          "published": 939204,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -451,13 +451,13 @@
       "example_titles": {
         "news.google.com": [
           "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
-          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice",
+          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice",
           "Pirc Musar: Ne bom tiho, ko zunanja politika ne bo skladna z ustavnimi vrednotami države - Siol.net"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-12T07:24:46+01:00",
+      "last_learning_run": "2026-12-12T07:40:48+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -588,11 +588,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 306024,
-          "last_seen": "2026-12-12T07:24:46+01:00",
+          "seen": 306046,
+          "last_seen": "2026-12-12T07:40:48+01:00",
           "last_title": "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com",
           "last_provider": "google-news-si",
-          "published": 475646,
+          "published": 475671,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -663,15 +663,6 @@
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261211-213826.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "prekratek",
-        "manjka_fotografija"
-      ],
-      "title": "Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles ~ - Portal24"
-    },
     {
       "file": "fallback-failed-20261211-215338.json",
       "category": "kolesarstvo",
@@ -754,6 +745,15 @@
       "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
     },
     {
+      "file": "fallback-failed-20261212-073949.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
+    },
+    {
       "file": "agent-state",
       "category": "kolesarstvo",
       "errors": [
@@ -764,14 +764,15 @@
       "file": "agent-state",
       "category": "kolesarstvo",
       "errors": [
-        "prekratek"
+        "manjka_fotografija,ponavljanje"
       ],
-      "slot": "2026-12-11|19:10|gourmet"
+      "slot": "2026-12-12|07:35|kolesarstvo"
     }
   ],
   "failure_summary": {
-    "prekratek": 21,
+    "prekratek": 20,
     "manjka_fotografija": 20,
-    "manjka_fotografija,prekratek": 1
+    "manjka_fotografija,prekratek": 1,
+    "manjka_fotografija,ponavljanje": 1
   }
 }
