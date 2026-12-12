@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:58:26+01:00",
+  "updatedAt": "2026-12-12T02:37:22+01:00",
   "status": "partial",
   "sourcesChecked": [
     "Kino Šiška",
@@ -67,26 +67,6 @@
       "startAt": "2026-10-15T09:00:00+02:00",
       "endAt": "2027-01-31T18:00:00+01:00",
       "description": "The spatial installation Stretch 3789 opens on 15 October 2026 and runs daily from 09:00 to 18:00 through 31 January 2027 in the S Gallery."
-    },
-    {
-      "title": "CONNECTIONS w/Kosta",
-      "url": "https://www.galahala.com/",
-      "source": "Gala Hala",
-      "type": "Koncert · Metelkova",
-      "place": "Gala Hala · AKC Metelkova",
-      "startAt": "2026-12-11T23:00:00+01:00",
-      "endAt": "",
-      "id": "event-12-connections-w-kosta"
-    },
-    {
-      "title": "MIR|ЯOR w/ Laure Croft",
-      "url": "https://www.klub-k4.si/",
-      "source": "Klub K4",
-      "type": "Club · elektronika",
-      "place": "Klub K4 · Ljubljana",
-      "startAt": "2026-12-11T23:00:00+01:00",
-      "endAt": "",
-      "id": "event-13-mir-or-w-laure-croft"
     },
     {
       "title": "AMBRA, OMEGA SUN, WOYGN",
@@ -157,6 +137,16 @@
       "startAt": "2026-12-25T21:00:00+01:00",
       "endAt": "",
       "id": "event-12-bo-i-ne-karabruke"
+    },
+    {
+      "title": "TETKINE ZIMSKE RADOSTI",
+      "url": "https://www.galahala.com/",
+      "source": "Gala Hala",
+      "type": "Koncert · Metelkova",
+      "place": "Gala Hala · AKC Metelkova",
+      "startAt": "2026-12-26T22:00:00+01:00",
+      "endAt": "",
+      "id": "event-11-tetkine-zimske-radosti"
     }
   ]
 }
