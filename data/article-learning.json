@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-13T13:58:00+01:00",
-  "loop_count": 14292,
+  "updated_at": "2026-12-13T13:58:49+01:00",
+  "loop_count": 14293,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-13T13:57:33+01:00",
+      "last_learning_run": "2026-12-13T13:58:31+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -139,7 +139,7 @@
           "last_seen": "2026-12-13T13:56:15+01:00",
           "last_title": "Premier Janša ob ogledu finala mladih košarkarjev udaril po RTV Slovenija: »Plačujemo vas več kot Inštitut Jožef Stefan!« - Slovenske novice",
           "last_provider": "google-news-si",
-          "published": 889402,
+          "published": 889466,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,18 +227,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 2,
-      "example_titles": {
-        "microsoft.com": [
-          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps"
-        ],
-        "support.microsoft.com": [
-          "Getting ready for the Windows 11 upgrade | Microsoft Support"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "politika": {
-      "last_learning_run": "2026-12-13T13:57:45+01:00",
+      "last_learning_run": "2026-12-13T13:58:40+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -297,7 +290,7 @@
           "last_seen": "2026-12-13T13:56:25+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 972664,
+          "published": 972734,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -448,15 +441,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 1,
-      "example_titles": {
-        "hellorayo.co.uk": [
-          "Kings of Leon announce July 2026 UK shows"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "aktualno": {
-      "last_learning_run": "2026-12-13T13:58:00+01:00",
+      "last_learning_run": "2026-12-13T13:58:49+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -503,12 +492,12 @@
           "last_provider": "bing-web"
         },
         "youtube.com": {
-          "score": 53.064,
+          "score": 54.254,
           "published": 4269,
           "last_output_id": "what-does-potem-mean-9df2e44a",
-          "seen": 55,
-          "last_seen": "2026-12-12T10:57:40+01:00",
-          "last_title": "Chess.com - YouTube",
+          "seen": 56,
+          "last_seen": "2026-12-13T13:58:49+01:00",
+          "last_title": "Câmeras Escondidas (06/03/16) - Garçom Rouba Comida",
           "last_provider": "bing-web"
         },
         "the-slovenia.com": {
@@ -605,7 +594,7 @@
           "last_seen": "2026-12-13T13:56:36+01:00",
           "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 487621,
+          "published": 487646,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -654,32 +643,16 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 4,
+      "current_source_count": 1,
       "example_titles": {
-        "n1info.si": [
-          "Novice | N1",
-          "N1 Slovenija - Neodvisni informativni portal"
-        ],
-        "slovenskenovice.delo.si": [
-          "Slovenske novice - 24 ur na dan"
-        ],
-        "24ur.com": [
-          "Slovenija | Aktualne domače novice | 24ur.com"
+        "youtube.com": [
+          "Câmeras Escondidas (06/03/16) - Garçom Rouba Comida"
         ]
       }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261213-125518.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
-    },
     {
       "file": "fallback-failed-20261213-125732.json",
       "category": "kolesarstvo",
@@ -754,6 +727,15 @@
     },
     {
       "file": "fallback-failed-20261213-134445.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
+    },
+    {
+      "file": "fallback-failed-20261213-135749.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
