@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-13T18:59:39+01:00",
-  "loop_count": 14419,
+  "updated_at": "2026-12-13T19:00:51+01:00",
+  "loop_count": 14420,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-13T18:59:24+01:00",
+      "last_learning_run": "2026-12-13T19:00:21+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -139,7 +139,7 @@
           "last_seen": "2026-12-13T18:59:24+01:00",
           "last_title": "Slovenija proti Danski danes odpira svoje nastope na letošnjem evropskem prvenstvu - Šport TV",
           "last_provider": "google-news-si",
-          "published": 897530,
+          "published": 897594,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,24 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 4,
       "example_titles": {
-        "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
-          "Poljakinje pokazale svojo moč in še petič s 3:0 odpravile slovenske odbojkarice - RTV SLO"
+        "tpr.org": [
+          "A 116-year-old Pennsylvania woman has been named the world's oldest person"
+        ],
+        "theguardian.com": [
+          "A 116-year-old American woman is now the world’s oldest person"
+        ],
+        "cbsnews.com": [
+          "116-year-old Pennsylvania woman officially confirmed as the world"
+        ],
+        "usatoday.com": [
+          "American Naomi Whitehead, 116, named world's oldest living person"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-13T18:59:31+01:00",
+      "last_learning_run": "2026-12-13T19:00:33+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -296,7 +303,7 @@
           "last_seen": "2026-12-13T18:59:31+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 981554,
+          "published": 981624,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +454,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 19,
-      "example_titles": {
-        "news.google.com": [
-          "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
-          "Kajzer po glasovanju v ZN glede Palestine zagotovil, da Slovenija ne spreminja svoje politike - Dnevnik",
-          "Na Radiu Ognjišče zadnje predvolilno soočenje: v ospredju prisluhi, zdravstvo, zunanja politika in sprava - Radio Ognjišče"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "aktualno": {
-      "last_learning_run": "2026-12-13T18:59:39+01:00",
+      "last_learning_run": "2026-12-13T19:00:51+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -480,8 +481,8 @@
         "youtube.com",
         "the-slovenia.com",
         "accounts.google.com",
-        "reddit.com",
         "n1info.si",
+        "reddit.com",
         "baseball-reference.com",
         "tastyblacks.com",
         "medicalnewstoday.com",
@@ -528,6 +529,13 @@
           "last_title": "Google Vids: Sign-in",
           "last_provider": "bing-web"
         },
+        "n1info.si": {
+          "score": 12.559,
+          "seen": 8,
+          "last_seen": "2026-12-13T19:00:51+01:00",
+          "last_title": "N1 Slovenija - Neodvisni informativni portal",
+          "last_provider": "bing-web"
+        },
         "reddit.com": {
           "score": 9.852,
           "published": 7906,
@@ -535,13 +543,6 @@
           "seen": 16,
           "last_seen": "2026-12-04T18:55:59+01:00",
           "last_title": "Anything better than Google Translate for Thai? - Reddit",
-          "last_provider": "bing-web"
-        },
-        "n1info.si": {
-          "score": 9.603,
-          "seen": 6,
-          "last_seen": "2026-12-13T16:57:27+01:00",
-          "last_title": "N1 Slovenija - Neodvisni informativni portal",
           "last_provider": "bing-web"
         },
         "baseball-reference.com": {
@@ -601,12 +602,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 318322,
           "last_seen": "2026-12-13T18:59:39+01:00",
           "last_title": "Spomin na prvo vlado po 2. svet. vojni: Zaobljuba dela v korist ljudi vladajoče zavezuje tudi danes - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 490796,
+          "published": 490821,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,27 +656,23 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 19,
+      "current_source_count": 4,
       "example_titles": {
-        "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+        "n1info.si": [
+          "Novice | N1",
+          "N1 Slovenija - Neodvisni informativni portal"
+        ],
+        "slovenskenovice.delo.si": [
+          "Slovenske novice - 24 ur na dan"
+        ],
+        "24ur.com": [
+          "Slovenija | Aktualne domače novice | 24ur.com"
         ]
       }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261213-181240.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
-    },
     {
       "file": "fallback-failed-20261213-181455.json",
       "category": "kolesarstvo",
@@ -750,6 +747,15 @@
     },
     {
       "file": "fallback-failed-20261213-185731.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
+    },
+    {
+      "file": "fallback-failed-20261213-185929.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
