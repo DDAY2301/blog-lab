@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-14T22:46:11+01:00",
-  "loop_count": 14824,
+  "updated_at": "2026-12-14T22:56:06+01:00",
+  "loop_count": 14825,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-14T22:45:50+01:00",
+      "last_learning_run": "2026-12-14T22:55:39+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 199261,
-          "last_seen": "2026-12-14T22:45:50+01:00",
+          "seen": 199269,
+          "last_seen": "2026-12-14T22:55:39+01:00",
           "last_title": "Odlični obeti, Slovenija se bi lahko že danes razveselila novega globusa - Žurnal24",
           "last_provider": "google-news-si",
-          "published": 923450,
+          "published": 923514,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-14T22:46:01+01:00",
+      "last_learning_run": "2026-12-14T22:55:56+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 285973,
-          "last_seen": "2026-12-14T22:46:01+01:00",
-          "last_title": "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
+          "seen": 285991,
+          "last_seen": "2026-12-14T22:55:56+01:00",
+          "last_title": "Dr. Vesna V. Godina: Referendumi so v Sloveniji v resnici edini ostanki prave demokracije - Onaplus",
           "last_provider": "google-news-si",
-          "published": 1009904,
+          "published": 1009974,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 19,
+      "current_source_count": 18,
       "example_titles": {
         "news.google.com": [
-          "Kajzer po glasovanju v ZN glede Palestine zagotovil, da Slovenija ne spreminja svoje politike - Dnevnik",
           "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
+          "Kajzer po glasovanju v ZN glede Palestine zagotovil, da Slovenija ne spreminja svoje politike - Dnevnik",
           "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-14T22:46:11+01:00",
+      "last_learning_run": "2026-12-14T22:56:06+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 326238,
-          "last_seen": "2026-12-14T22:46:11+01:00",
+          "seen": 326258,
+          "last_seen": "2026-12-14T22:56:06+01:00",
           "last_title": "Ko je Slovenijo priznala evropska dvanajsterica. \"Od danes dihamo lažje.\" - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 500921,
+          "published": 500946,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -667,15 +667,6 @@
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261214-220049.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "clanek_brez_slovenskega_konteksta",
-        "viri_ne_podpirajo_slovenske_rubrike"
-      ],
-      "title": "Amazon.com: Bikes - Cycling: Sports & Outdoors: Mountain ..."
-    },
     {
       "file": "fallback-failed-20261214-221023.json",
       "category": "kolesarstvo",
@@ -758,19 +749,28 @@
       "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
     },
     {
+      "file": "fallback-failed-20261214-225447.json",
+      "category": "gore",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Slovenija uvrstila pohodništvo in alpinizem v nacionalno kulturno dediščino - connectingregion.com"
+    },
+    {
       "file": "agent-state",
-      "category": "kolesarstvo",
+      "category": "gore",
       "errors": [
         "manjka_fotografija,prekratek"
       ]
     },
     {
       "file": "agent-state",
-      "category": "kolesarstvo",
+      "category": "gore",
       "errors": [
-        "vir_ni_v_podlagi,manjka_fotografija,viri_ne_podpirajo_slovenske_rubrike"
+        "manjka_fotografija,ponavljanje"
       ],
-      "slot": "2026-12-14|13:30|sezonsko"
+      "slot": "2026-12-14|16:20|gore"
     }
   ],
   "failure_summary": {
@@ -779,6 +779,6 @@
     "clanek_brez_slovenskega_konteksta": 1,
     "viri_ne_podpirajo_slovenske_rubrike": 1,
     "manjka_fotografija,prekratek": 1,
-    "vir_ni_v_podlagi,manjka_fotografija,viri_ne_podpirajo_slovenske_rubrike": 1
+    "manjka_fotografija,ponavljanje": 1
   }
 }
