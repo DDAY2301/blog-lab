@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-14T22:57:11+01:00",
-  "loop_count": 14826,
+  "updated_at": "2026-12-14T23:10:52+01:00",
+  "loop_count": 14827,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-14T22:56:50+01:00",
+      "last_learning_run": "2026-12-14T23:10:32+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 199269,
-          "last_seen": "2026-12-14T22:55:39+01:00",
+          "seen": 199277,
+          "last_seen": "2026-12-14T23:10:32+01:00",
           "last_title": "Odlični obeti, Slovenija se bi lahko že danes razveselila novega globusa - Žurnal24",
           "last_provider": "google-news-si",
-          "published": 923578,
+          "published": 923642,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,16 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 2,
+      "current_source_count": 8,
       "example_titles": {
-        "microsoft.com": [
-          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",
-          "Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps"
+        "news.google.com": [
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
+          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
+          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-14T22:57:01+01:00",
+      "last_learning_run": "2026-12-14T23:10:42+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -291,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 285991,
-          "last_seen": "2026-12-14T22:55:56+01:00",
-          "last_title": "Dr. Vesna V. Godina: Referendumi so v Sloveniji v resnici edini ostanki prave demokracije - Onaplus",
+          "seen": 286009,
+          "last_seen": "2026-12-14T23:10:42+01:00",
+          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 1010044,
+          "published": 1010114,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -446,15 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 1,
+      "current_source_count": 18,
       "example_titles": {
-        "poultryhatch.com": [
-          "The 21-Day Lifecycle of Chicken Egg Hatching: A Complete Guide"
+        "news.google.com": [
+          "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
+          "Kajzer po glasovanju v ZN glede Palestine zagotovil, da Slovenija ne spreminja svoje politike - Dnevnik",
+          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-14T22:57:11+01:00",
+      "last_learning_run": "2026-12-14T23:10:52+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -598,12 +601,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.502,
-          "seen": 326258,
-          "last_seen": "2026-12-14T22:56:06+01:00",
-          "last_title": "Ko je Slovenijo priznala evropska dvanajsterica. \"Od danes dihamo lažje.\" - RTV SLO",
+          "score": 2.506,
+          "seen": 326278,
+          "last_seen": "2026-12-14T23:10:52+01:00",
+          "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
           "last_provider": "google-news-si",
-          "published": 500971,
+          "published": 500996,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -652,25 +655,18 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 1,
+      "current_source_count": 20,
       "example_titles": {
-        "potomacgeneratorservice.com": [
-          "Whole Home Generator Installation | Kensington, MD | Potomac Generator Service & Repair, Inc"
+        "news.google.com": [
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
+          "Slovenska glasbenica ostro nad aktualno oblast: \"Ne vem, ali naj temu rečem ironija, paradoks ali vzporedni svet\" - Večer"
         ]
       }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261214-221232.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
-    },
     {
       "file": "fallback-failed-20261214-221435.json",
       "category": "kolesarstvo",
@@ -753,27 +749,34 @@
       "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
     },
     {
-      "file": "agent-state",
-      "category": "kolesarstvo",
+      "file": "fallback-failed-20261214-230946.json",
+      "category": "gourmet",
       "errors": [
-        "manjka_fotografija,prekratek"
+        "prekratek"
+      ],
+      "title": "To je najbolj vesela ulica na Balkanu, na njej radi jedo in popivajo tudi številni Slovenci - Metropolitan.si"
+    },
+    {
+      "file": "agent-state",
+      "category": "gourmet",
+      "errors": [
+        "prekratek"
       ]
     },
     {
       "file": "agent-state",
-      "category": "kolesarstvo",
+      "category": "gourmet",
       "errors": [
-        "manjka_fotografija,ponavljanje"
+        "ponavljanje"
       ],
-      "slot": "2026-12-14|16:20|gore"
+      "slot": "2026-12-14|19:10|gourmet"
     }
   ],
   "failure_summary": {
-    "manjka_fotografija": 19,
-    "prekratek": 19,
+    "prekratek": 20,
+    "manjka_fotografija": 18,
     "clanek_brez_slovenskega_konteksta": 1,
     "viri_ne_podpirajo_slovenske_rubrike": 1,
-    "manjka_fotografija,prekratek": 1,
-    "manjka_fotografija,ponavljanje": 1
+    "ponavljanje": 1
   }
 }
