@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-14T21:27:10+01:00",
-  "loop_count": 14790,
+  "updated_at": "2026-12-14T21:28:22+01:00",
+  "loop_count": 14791,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-14T21:26:39+01:00",
+      "last_learning_run": "2026-12-14T21:28:03+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 198982,
-          "last_seen": "2026-12-14T21:25:31+01:00",
-          "last_title": "Danes praznuje slovenski šport: Zakaj je prav 23. september postal njegov dan? - telegraf.si",
+          "seen": 198990,
+          "last_seen": "2026-12-14T21:28:03+01:00",
+          "last_title": "Odlični obeti, Slovenija se bi lahko že danes razveselila novega globusa - Žurnal24",
           "last_provider": "google-news-si",
-          "published": 921274,
+          "published": 921338,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,15 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 1,
+      "current_source_count": 8,
       "example_titles": {
-        "wellsfargo.com": [
-          "Wells Fargo Financial Services & Support"
+        "news.google.com": [
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
+          "Slovenija po 24 letih znova v finalu evropskega prvenstva U18, za zlato na Šport TV proti Italiji! - Šport TV",
+          "Največji šok: Italijane potolkel malček, Slovenija po finale v tem terminu - Ekipa"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-14T21:26:55+01:00",
+      "last_learning_run": "2026-12-14T21:28:12+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -290,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 285355,
-          "last_seen": "2026-12-14T21:25:44+01:00",
-          "last_title": "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
+          "seen": 285373,
+          "last_seen": "2026-12-14T21:28:12+01:00",
+          "last_title": "Janez Janša: V Sloveniji je štiri leta imela oblast vlada, ki ne zna šteti - Svet24",
           "last_provider": "google-news-si",
-          "published": 1007524,
+          "published": 1007594,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -445,11 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 0,
-      "example_titles": {}
+      "current_source_count": 18,
+      "example_titles": {
+        "news.google.com": [
+          "Kajzer po glasovanju v ZN glede Palestine zagotovil, da Slovenija ne spreminja svoje politike - Dnevnik",
+          "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
+          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice"
+        ]
+      }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-14T21:27:10+01:00",
+      "last_learning_run": "2026-12-14T21:28:22+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -593,12 +601,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.502,
-          "seen": 325561,
-          "last_seen": "2026-12-14T21:25:56+01:00",
-          "last_title": "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing magazin",
+          "score": 2.506,
+          "seen": 325581,
+          "last_seen": "2026-12-14T21:28:22+01:00",
+          "last_title": "Ko je Slovenijo priznala evropska dvanajsterica. \"Od danes dihamo lažje.\" - RTV SLO",
           "last_provider": "google-news-si",
-          "published": 500071,
+          "published": 500096,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -647,20 +655,12 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 5,
+      "current_source_count": 20,
       "example_titles": {
-        "youtube.com": [
-          "Michael Jackson isolated vocals - YouTube"
-        ],
-        "stayhappening.com": [
-          "Events & Happenings in Hyderabad, TS"
-        ],
-        "allevents.in": [
-          "All Events in Hyderabad, Today and Upcoming Events in Hyderabad",
-          "Explore Upcoming Events & Things To Do In Hyderabad, TS, India | AllEvents"
-        ],
-        "in.bookmyshow.com": [
-          "Top Upcoming Events in Hyderabad | Best Live Events in Hyderabad ..."
+        "news.google.com": [
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
+          "Slovenska glasbenica ostro nad aktualno oblast: \"Ne vem, ali naj temu rečem ironija, paradoks ali vzporedni svet\" - Večer"
         ]
       }
     }
