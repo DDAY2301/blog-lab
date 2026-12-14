@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-14T21:29:16+01:00",
-  "loop_count": 14792,
+  "updated_at": "2026-12-14T21:31:04+01:00",
+  "loop_count": 14793,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-14T21:28:53+01:00",
+      "last_learning_run": "2026-12-14T21:30:43+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 198998,
-          "last_seen": "2026-12-14T21:28:53+01:00",
+          "seen": 199006,
+          "last_seen": "2026-12-14T21:30:43+01:00",
           "last_title": "Odlični obeti, Slovenija se bi lahko že danes razveselila novega globusa - Žurnal24",
           "last_provider": "google-news-si",
-          "published": 921402,
+          "published": 921466,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-14T21:29:06+01:00",
+      "last_learning_run": "2026-12-14T21:30:53+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 285391,
-          "last_seen": "2026-12-14T21:29:06+01:00",
+          "seen": 285409,
+          "last_seen": "2026-12-14T21:30:53+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 1007664,
+          "published": 1007734,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-14T21:29:16+01:00",
+      "last_learning_run": "2026-12-14T21:31:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 325600,
-          "last_seen": "2026-12-14T21:29:16+01:00",
-          "last_title": "Vreme danes: nevihte nad večjim delom Slovenije, na Primorskem tudi burja - Dnevne Novice",
+          "seen": 325620,
+          "last_seen": "2026-12-14T21:31:04+01:00",
+          "last_title": "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing magazin",
           "last_provider": "google-news-si",
-          "published": 500121,
+          "published": 500146,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,7 +655,7 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 19,
+      "current_source_count": 20,
       "example_titles": {
         "news.google.com": [
           "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
@@ -759,14 +759,14 @@
     },
     {
       "file": "agent-state",
-      "category": "kolesarstvo",
+      "category": "gore",
       "errors": [
-        "manjka_fotografija,prekratek"
+        "fallback_no_fresh_evidence"
       ]
     },
     {
       "file": "agent-state",
-      "category": "kolesarstvo",
+      "category": "gore",
       "errors": [
         "vir_ni_v_podlagi,manjka_fotografija,viri_ne_podpirajo_slovenske_rubrike"
       ],
@@ -776,7 +776,7 @@
   "failure_summary": {
     "manjka_fotografija": 20,
     "prekratek": 20,
-    "manjka_fotografija,prekratek": 1,
+    "fallback_no_fresh_evidence": 1,
     "vir_ni_v_podlagi,manjka_fotografija,viri_ne_podpirajo_slovenske_rubrike": 1
   }
 }
