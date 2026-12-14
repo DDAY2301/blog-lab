@@ -1,0 +1,35 @@
+{
+  "category": "gourmet",
+  "errors": [
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Najbolj vesela ulica na Balkanu",
+    "excerpt": "Številni Slovenci radi jedo in popivajo na tej ulici.",
+    "seoDescription": "Najbolj vesela ulica na Balkanu, kjer radi jedo in popivajo tudi številni Slovenci.",
+    "content": "Na Balkanu je številnih lepih mest, vendar je eno od njih zelo posebnega. To je najbolj vesela ulica na celotnem Balkanu, kjer radi jedo in popivajo tudi številni Slovenci. Ulica je znana po svoji lepoti in vzdušnosti, kar jočinajo tudi številni restavraciji in barji. Na tej ulici lahko najdete širok izbor jedi, od klasike do modernih kreacij. Tudi pijača je na tej ulici široko zastopana, od klasike do eksperimentalnih receptov.\n\nLepote ulice se kaže tudi v njegovih lepilih in arhitekturnih detajlih. Zanimiva je tudi njena zgodovina, ki jo lahko najdete na različnih spletnih straneh in turistikih informacijah. \n\nAvtor: [Vir]",
+    "category": "Gourmet",
+    "tags": [
+      "Gourmet",
+      "Balkan"
+    ],
+    "heroImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/SiroviStruklji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Sirovi štruklji (skutini); \" cheese-\"dumplings\" \", slovenian food",
+      "caption": "Sl-Ziga · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SiroviStruklji.jpg"
+    },
+    "gallery": [],
+    "video": null,
+    "sources": [
+      {
+        "label": "Metropolitan.si",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYm40d0xrVW5WV3dpajhLeVI4bGpIVV91OUI5WmJ3MXkyNlZDS21CdWJiSmlYU0JqUlNvNFhHc3RpaHBTYU5DM1VSaWZwV3A4UEMxZkFDc05XeDRxTzl0OXAxUXkya0dodWZ5ZlU0Tlh1d2w1VW14S0RNMXpBV0R2aE5CcGljeF8tYUxacg?oc=5"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "fieldnote",
+    "templateLabel": "Field Note",
+    "id": "najbolj-vesela-ulica-na-balkanu-d685d3ec"
+  }
+}
