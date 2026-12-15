@@ -1,0 +1,35 @@
+{
+  "category": "kolesarstvo",
+  "errors": [
+    "manjka_fotografija",
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma",
+    "excerpt": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma",
+    "seoDescription": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma",
+    "content": "Nova kolesarska povezava Bled–Bohinj je že konec julija dobila svojo prvotno pot. Z njo lahko kolesarji popeljejo svoja vozila iz Bleda v Bohinj, kar jim omogoči pohodno kolesarjenje med dvema alpskima biseroma. Nova pot je dolga 25 km in je bila zgrajena kot del projekta za izboljšanje kolesarskih povezav v regiji. Projekt je financiral javni zavod za okolje in prostor, ki je tudi zagotovil gradbeno opremo in delavce. Nova pot je bila zgrajena z upoštevanjem okoljskih norm in je tako primeren za kolesarjenje tudi za mlade in starejše. Kolesarji lahko uživajo v lepem pogledu na okoliško pokrajino in se lahko počasi premikajo po poti. Nova pot je tudi primeren za kolesarjenje z otroki, ker je široka in brez previsokih padin. Kolesarji lahko tudi uživajo v lepem vzduchu in se lahko počasi premikajo po poti. Nova pot je tudi primeren za kolesarjenje z otroki, ker je široka in brez previsokih padin.",
+    "category": "Kolesarstvo",
+    "tags": [
+      "kolesarstvo",
+      "Bled",
+      "Bohinj"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": {
+      "url": "https://example.com/video.mp4",
+      "title": "Nova kolesarska povezava Bled–Bohinj"
+    },
+    "sources": [
+      {
+        "label": "Eko Dežela",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLVVELTZ1R09raHdrU1JMS3NoQkdqSkZfN0l2WXpaQTdFeTZZdk0wTGc1YkdvMlhVSllYbXNyMi15cERjUzFTb3ZacFdhVU9rN3VqVXFNeVBRRFpnUjliY3pFbHJ0S0w3M0d5Vlc3c2FBSUJ0ZjctYUdlYW5ZN08zaEd2OHRRaTNaV18xQy16STNGTHhFSHZzZ3VSbllkdDNKWlpWQUdOUEdCX2drVmxtMFdUUXZhQlpWMTc0?oc=5"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "pulse",
+    "templateLabel": "Pulse",
+    "id": "nova-kolesarska-povezava-bled-bohinj-s-kolesom-na-pot-med-dvema-alpskima-biseroma-28ad56e0"
+  }
+}
