@@ -1,0 +1,29 @@
+{
+  "category": "gore",
+  "errors": [
+    "manjka_fotografija",
+    "prekratek"
+  ],
+  "article": {
+    "title": "Slovenija uvrstila pohodništvo in alpinizem v nacionalno kulturno dediščino - connectingregion.com"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "lead_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeUQzcGFyV2RmNy1iUWp0cG1hQ2tVdUhUbmtUenE5RHl6c0RJak9lamlRS3V0cm9meFVVdzBPS3d3U0hQUVRhS0FoZDdJZVZZU1pSOU1GaDlxeTRab3N1bGkxRk9wTWpWT1JqeGhqLTJFS2N1R1J4Y3NsMFNqVEtCVGxVbG1nWElhTkZoZmlkYlBqOTgzcUxOMG1peTNCRFNxdVRobnJJMEd0UFdsbmVQN3JVMTFoUQ?oc=5",
+      "title": "Slovenija uvrstila pohodništvo in alpinizem v nacionalno kulturno dediščino - connectingregion.com",
+      "errors": [
+        "manjka_fotografija"
+      ]
+    },
+    {
+      "attempt": 2,
+      "lead_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKOFRYNXFQdXcyU1RVYmZvLVpHS2pFc3ZnMWVuc0JHQ3A3QUNuUVEtSk9YaXY0ak4tNW9BTnU0TjhOdE5KUTJod0xFaTdCdy1Sb3RLTkRfMkhkZ011TzR4cTBSemFHTnRSMzZaM3QyNENnYXdNTG5tWmJrUQ?oc=5",
+      "title": "How to Turn a Lake Bled Weekend Into a Week on the Alpe Adria Trail - Matador Network",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ]
+    }
+  ]
+}
