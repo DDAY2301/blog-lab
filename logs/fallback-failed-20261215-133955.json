@@ -1,0 +1,29 @@
+{
+  "category": "sezonsko",
+  "errors": [
+    "prekratek",
+    "manjka_fotografija"
+  ],
+  "article": {
+    "title": "Iščete idejo za jesenski izlet? V Ljubljani se predstavlja destinacija, ki je Slovencem presenetljivo blizu - Metropolitan.si"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "lead_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5md0hGX0NJYThjMDhCNnMxSy1SajVSUDBuTm9nN29oWUlWaW5QWFlZSUJ5RFFlZy1GbmxXOG0zNGJNR2R0OFBSRzNCdTNMd0FtVFVldzhnRjMzN2YzRW9WSWpWNlRIa1RSMjkwZTFjZw?oc=5",
+      "title": "Iščete idejo za jesenski izlet? V Ljubljani se predstavlja destinacija, ki je Slovencem presenetljivo blizu - Metropolitan.si",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ]
+    },
+    {
+      "attempt": 2,
+      "lead_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SYUsydTk3OS1SSThSdUFndEtKTmlKX3Rmb0dkbUhjRk9udXIwbF9vMzZReVNUYXNvcmd6YVdOdFIwbXdLZEZaclVxR1A1VUxhLTRJNGkzNE80UmxSMnp4bzF2ZjdZcnZ6cnZRSTNxX2tZT3B0QVRiRWVIZw?oc=5",
+      "title": "Iz Slovenije v Italijo nekoliko drugače: Jesenska pot, na kateri je že vožnja del doživetja - dnevne-novice.com",
+      "errors": [
+        "prekratek"
+      ]
+    }
+  ]
+}
