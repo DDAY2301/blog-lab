@@ -1,0 +1,37 @@
+{
+  "category": "dediscina",
+  "errors": [
+    "manjka_fotografija"
+  ],
+  "article": {
+    "title": "Brežiški grad: ko se 3D-doživetja in mobilna aplikacija oziroma soba pobega srečajo z zgodovino",
+    "excerpt": "Brežiški grad je eden izmed najpomembnejših kulturnih spomenikov v Sloveniji. Zgodovina gradu sega v srednji vek, ko je bil zgrajen kot utrdba za obrambo ozemlja.",
+    "seoDescription": "Brežiški grad je eden izmed najpomembnejših kulturnih spomenikov v Sloveniji. Zgodovina gradu sega v srednji vek, ko je bil zgrajen kot utrdba za obrambo ozemlja.",
+    "content": "Brežiški grad je eden izmed najpomembnejših kulturnih spomenikov v Sloveniji. Zgodovina gradu sega v srednji vek, ko je bil zgrajen kot utrdba za obrambo ozemlja. Grad je bil zgrajen na strateškem mestu, kjer se srečujejo dve glavni cesti, kar mu je omogočalo kontroliranje območja. V času srednjega veka je bil grad pomembno središče kulturne in gospodarske dejavnosti. V času novoga veka je bil grad obnovljen in danes je eden izmed najbolj obiskanih kulturnih spomenikov v Sloveniji.\n\nGrad je znan po svoji unikatni arhitekturi, ki kombinira elemente srednjega in novogovrskega sloga. Na gradu se nahajajo tudi številne umetnine in artefakte, ki so pomembni za razumevanje zgodovine gradu in okolice. \n\nDanes je grad odprt za javnost in obiskovalci lahko ogledajo notranjost gradu in se naučijo o zgodovini in kulturni dediščini. Grad je tudi sedež muzeja, ki prikazuje zgodovino gradu in okolice. \n\nBrežiški grad je eden izmed najpomembnejših kulturnih spomenikov v Sloveniji in je pomemben del kulturne dediščine države.",
+    "category": "Dediščina",
+    "tags": [
+      "breziski grad",
+      "srednji vek",
+      "utrdba",
+      "kulturna dediščina"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": {
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "title": "Breziski grad"
+    },
+    "sources": [
+      {
+        "label": "ePosavje",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFozOV8xYVN1aHhDMXgta2hTRlkzbmUwNG1SSW5pbVFQZDdhZHBaMXBCcEMxUUdCVmNkV0dGa2w4RWtCVC1ZZDlVemVRVFJudU9ZSnZmbnZxZlVJZzl1V2t4MEN6NjNVVnBtcTlfZ1lTZEtyaGVQWUtwamp0NHo4WmlKME93TXh5MjRzTXBTaVhLRjdUUUkxY2ZMZWc1VnlYSW9LR0dRelNVbXdZRTBpNEhCcEdMWmJvY1pqeEhudHFPSllQUWZhT09tS1Q?oc=5"
+      }
+    ],
+    "skip": false,
+    "reason": "",
+    "fallback": false,
+    "visualTemplate": "studio",
+    "templateLabel": "Studio",
+    "id": "breziski-grad-ko-se-3d-dozivetja-in-mobilna-aplikacija-oziroma-soba-pobega-srecajo-z-zgodo-2a2cd15a"
+  }
+}
