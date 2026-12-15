@@ -1,16 +1,115 @@
 {
-  "updatedAt": "2026-12-14T22:06:55+01:00",
-  "status": "partial",
+  "updatedAt": "2026-12-15T20:38:27+01:00",
+  "status": "fresh",
   "sourcesChecked": [
+    "Visit Ljubljana",
     "Kino Šiška",
     "Gala Hala",
     "Klub K4",
     "Cirkus Klub"
   ],
-  "sourcesFailed": [
-    "Visit Ljubljana: HTTPError"
-  ],
+  "sourcesFailed": [],
   "items": [
+    {
+      "title": "Med naravo in kulturo",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/med-naravo-in-kulturo",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Slovenski etnografski muzej · Metelkova ulica 2, Ljubljana",
+      "startAt": "2006-03-09T00:00:00+01:00",
+      "endAt": "2030-01-31T00:00:00+01:00",
+      "id": "event-01-med-naravo-in-kulturo"
+    },
+    {
+      "title": "Plečnikova Lectarija",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/plecnikova-lectarija",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Slovenski etnografski muzej · Metelkova ulica 2, Ljubljana",
+      "startAt": "2022-06-01T00:00:00+02:00",
+      "endAt": "2032-06-01T00:00:00+02:00",
+      "id": "event-02-ple-nikova-lectarija"
+    },
+    {
+      "title": "Ljubljana. Zgodovina. Mesto.",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/ljubljana-zgodovina-mesto",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Mestni muzej Ljubljana – MGML · Gosposka ulica 15, Ljubljana",
+      "startAt": "2023-12-01T00:00:00+01:00",
+      "endAt": "2030-12-31T00:00:00+01:00",
+      "id": "event-03-ljubljana-zgodovina-mesto"
+    },
+    {
+      "title": "Človek in čas",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/clovek-in-cas",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Slovenski etnografski muzej · Metelkova ulica 2, Ljubljana",
+      "startAt": "2024-01-05T00:00:00+01:00",
+      "endAt": "2030-12-31T00:00:00+01:00",
+      "id": "event-04-lovek-in-as"
+    },
+    {
+      "title": "Ko ilustracije oživijo",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/ko-ilustracije-ozivijo",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Ljubljanski grad · Grajska planota 1, Ljubljana",
+      "startAt": "2025-11-20T09:00:00+01:00",
+      "endAt": "2027-01-10T18:00:00+01:00",
+      "id": "event-05-ko-ilustracije-o-ivijo"
+    },
+    {
+      "title": "untranqil now",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/untranqil-now",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Cukrarna · Poljanski nasip 40, Ljubljana",
+      "startAt": "2026-07-07T00:00:00+02:00",
+      "endAt": "2027-01-03T00:00:00+01:00",
+      "id": "event-06-untranqil-now"
+    },
+    {
+      "title": "Shirin Salehi, HUM, HUM, HUM",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/shirin-salehi-hum-hum-hum",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Mednarodni grafični likovni center, Grad Tivoli · Pod turnom 3, Ljubljana",
+      "startAt": "2026-09-11T10:00:00+02:00",
+      "endAt": "2027-01-17T18:00:00+01:00",
+      "id": "event-07-shirin-salehi-hum-hum-hum"
+    },
+    {
+      "title": "Zajesti (Špela Petrič)",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/odprtje-razstave-zajesti-spela-petric",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Cukrarna · Poljanski nasip 40, Ljubljana",
+      "startAt": "2026-09-15T00:00:00+02:00",
+      "endAt": "2027-01-03T00:00:00+01:00",
+      "id": "event-08-zajesti-pela-petri"
+    },
+    {
+      "title": "Liminalne vode",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/liminalne-vode",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "MGLC Švicarija · Pod turnom 4, Ljubljana",
+      "startAt": "2026-10-06T10:00:00+02:00",
+      "endAt": "2027-01-17T18:00:00+01:00",
+      "id": "event-09-liminalne-vode"
+    },
+    {
+      "title": "Gledališko delo: Brecht na slovenskih odrih",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/gledalisko-delo-brecht-na-slovenskih-odrih",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Slovenski gledališki inštitut – Gledališki muzej · Mestni trg 17, Ljubljana",
+      "startAt": "2026-10-06T18:00:00+02:00",
+      "endAt": "2027-02-10T16:00:00+01:00",
+      "id": "event-10-gledali-ko-delo-brecht-na-slovenskih-odrih"
+    },
     {
       "price": null,
       "languages": [],
@@ -69,14 +168,254 @@
       "description": "The spatial installation Stretch 3789 opens on 15 October 2026 and runs daily from 09:00 to 18:00 through 31 January 2027 in the S Gallery."
     },
     {
-      "title": "OJAČEVALNICA: ZAKLJUČNI NASTOP",
-      "url": "https://www.galahala.com/",
-      "source": "Gala Hala",
-      "type": "Koncert · Metelkova",
-      "place": "Gala Hala · AKC Metelkova",
+      "title": "Ana Čavić, Nit brez konca",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/ana-cavic-nit-brez-konca",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Mednarodni grafični likovni center, Grad Tivoli · Pod turnom 3, Ljubljana",
+      "startAt": "2026-10-16T10:00:00+02:00",
+      "endAt": "2027-02-02T18:00:00+01:00",
+      "id": "event-14-ana-avi-nit-brez-konca"
+    },
+    {
+      "title": "Ujeti odmevi osrednjeslovenske regije",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/ujeti-odmevi-osrednjeslovenske-regije",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Jakopičevo sprehajališče · Park Tivoli, Ljubljana",
+      "startAt": "2026-11-02T00:00:00+01:00",
+      "endAt": "2027-01-15T00:00:00+01:00",
+      "id": "event-15-ujeti-odmevi-osrednjeslovenske-regije"
+    },
+    {
+      "title": "V objemu kina",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/v-objemu-kina",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Slovenska kinoteka · Miklošičeva cesta 28, Ljubljana",
+      "startAt": "2026-11-10T18:00:00+01:00",
+      "endAt": "2027-12-19T18:00:00+01:00",
+      "id": "event-16-v-objemu-kina"
+    },
+    {
+      "title": "Vesoljna Ljubljana",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/vesoljna-ljubljana",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Gallusovo nabrežje, Ljubljana",
+      "startAt": "2026-11-18T00:00:00+01:00",
+      "endAt": "2027-01-11T00:00:00+01:00",
+      "id": "event-17-vesoljna-ljubljana"
+    },
+    {
+      "title": "Polhov Gradec: Otvoritev drsališča Gabrje",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/otvoritev-drsalisca-gabrje",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Drsališče Gabrje, Šujica 150, 1356 Dobrova",
+      "startAt": "2026-11-20T00:00:00+01:00",
+      "endAt": "2027-02-28T00:00:00+01:00",
+      "id": "event-18-polhov-gradec-otvoritev-drsali-a-gabrje"
+    },
+    {
+      "title": "Kamnik: Večerni sprehod med lučkami",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/vecerni-sprehod-med-luckami",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Arboretum Volčji Potok · Volčji Potok 3, Radomlje",
+      "startAt": "2026-11-20T15:00:00+01:00",
+      "endAt": "2027-01-10T21:00:00+01:00",
+      "id": "event-19-kamnik-ve-erni-sprehod-med-lu-kami"
+    },
+    {
+      "title": "Božični koncerti Festivala Ljubljana",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bozicni-koncerti-festivala-ljubljana",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Križanke · Trg francoske revolucije 1, Ljubljana",
+      "startAt": "2026-11-23T00:00:00+01:00",
+      "endAt": "2026-12-17T00:00:00+01:00",
+      "id": "event-20-bo-i-ni-koncerti-festivala-ljubljana"
+    },
+    {
+      "title": "Praznični sejmi",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/praznicni-sejem",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Breg, Cankarjevo nabrežje, Prešernov trg, Kongresni trg, Stritarjeva ulica, Pogačarjev trg, Ljubljanski grad",
+      "startAt": "2026-11-27T00:00:00+01:00",
+      "endAt": "2027-01-06T00:00:00+01:00",
+      "id": "event-21-prazni-ni-sejmi"
+    },
+    {
+      "title": "Lesene jaslice na Ljubljanskem gradu",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/jaslice",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Grajska kapela na Ljubljanskem gradu",
+      "startAt": "2026-11-27T09:00:00+01:00",
+      "endAt": "2027-02-02T18:00:00+01:00",
+      "id": "event-22-lesene-jaslice-na-ljubljanskem-gradu"
+    },
+    {
+      "title": "Grajski praznični sejem",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/grajski-praznicni-sejem",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Ljubljanski grad · Grajska planota 1, Ljubljana",
+      "startAt": "2026-11-27T11:00:00+01:00",
+      "endAt": "2027-01-06T18:00:00+01:00",
+      "id": "event-23-grajski-prazni-ni-sejem"
+    },
+    {
+      "title": "Cigličeva Ljubljana",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/cigliceva-ljubljana",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Krakovski nasip · Trnovo, Ljubljana",
+      "startAt": "2026-11-30T00:00:00+01:00",
+      "endAt": "2027-01-11T00:00:00+01:00",
+      "id": "event-24-cigli-eva-ljubljana"
+    },
+    {
+      "title": "XII. Decembrski sejem ilustracije",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/decembrski-sejem-ilustracije",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Vodnikova domačija · Vodnikova cesta 65, Ljubljana",
+      "startAt": "2026-12-01T00:00:00+01:00",
+      "endAt": "2026-12-24T00:00:00+01:00",
+      "id": "event-25-xii-decembrski-sejem-ilustracije"
+    },
+    {
+      "title": "Čarobni gozd",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/carobni-gozd",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Kongresni trg · center, Ljubljana",
+      "startAt": "2026-12-03T17:00:00+01:00",
+      "endAt": "2026-12-23T19:00:00+01:00",
+      "id": "event-26-arobni-gozd"
+    },
+    {
+      "title": "Prireditve na Pogačarjevem trgu",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Pogačarjev trg",
+      "startAt": "2026-12-04T19:30:00+01:00",
+      "endAt": "2026-12-30T22:30:00+01:00",
+      "id": "event-27-prireditve-na-poga-arjevem-trgu"
+    },
+    {
+      "title": "Nastopi pevskih zborčkov",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/nastopi-pevskih-zborckov",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Mestna hiša (Magistrat, Rotovž) · Mestni trg 1, Ljubljana",
       "startAt": "2026-12-14T17:00:00+01:00",
-      "endAt": "",
-      "id": "event-14-oja-evalnica-zaklju-ni-nastop"
+      "endAt": "2026-12-16T19:00:00+01:00",
+      "id": "event-28-nastopi-pevskih-zbor-kov"
+    },
+    {
+      "title": "Glasbeni program na Novem trgu",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-novem-trgu",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Novi trg, 1000 Ljubljana",
+      "startAt": "2026-12-15T19:00:00+01:00",
+      "endAt": "2026-12-25T21:00:00+01:00",
+      "id": "event-29-glasbeni-program-na-novem-trgu"
+    },
+    {
+      "title": "Edmond Rostand, Martin Crimp: Cyrano de Bergerac",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/edmond-rostand-martin-crimp-cyrano-de-bergerac",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Veliki oder v SNG Drama Ljubljana, Litostrojska cesta 56, 1000 Ljubljana",
+      "startAt": "2026-12-15T19:30:00+01:00",
+      "endAt": "2026-12-15T22:10:00+01:00",
+      "id": "event-30-edmond-rostand-martin-crimp-cyrano-de-bergerac"
+    },
+    {
+      "title": "Lajnarji v starem mestnem jedru",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/lajnarji-v-starem-mestnem-jedru",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Mestno središče (vogal Trubarjeve in Prešernovega trga ter pred Filipovem dvorcem)",
+      "startAt": "2026-12-16T16:00:00+01:00",
+      "endAt": "2026-12-23T19:00:00+01:00",
+      "id": "event-31-lajnarji-v-starem-mestnem-jedru"
+    },
+    {
+      "title": "Četrtkovi koncerti v ljubljanski stolnici",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/cetrtkovi-koncerti-v-ljubljanski-stolnici",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Stolnica (Cerkev sv. Nikolaja) · Dolničarjeva ulica 1, Ljubljana",
+      "startAt": "2026-12-17T17:00:00+01:00",
+      "endAt": "2026-12-17T17:40:00+01:00",
+      "id": "event-32-etrtkovi-koncerti-v-ljubljanski-stolnici"
+    },
+    {
+      "title": "RED",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/red",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Gledališče Glej, Gregorčičeva ulica 3, 1000 Ljubljana",
+      "startAt": "2026-12-17T20:00:00+01:00",
+      "endAt": "2026-12-17T21:00:00+01:00",
+      "id": "event-33-red"
+    },
+    {
+      "title": "Volnene cvetlice",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/volnene-cvetlice",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Center Rog · Trubarjeva cesta 72, Ljubljana",
+      "startAt": "2026-12-18T17:00:00+01:00",
+      "endAt": "2026-12-18T20:00:00+01:00",
+      "id": "event-34-volnene-cvetlice"
+    },
+    {
+      "title": "Šmartno pri Litiji: Dobrodelna kulinarična ulica",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/dobrodelna-kulinaricna-ulica",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Staretov trg, 1275 Šmartno pri Litiji",
+      "startAt": "2026-12-18T17:00:00+01:00",
+      "endAt": "2026-12-18T22:00:00+01:00",
+      "id": "event-35-martno-pri-litiji-dobrodelna-kulinari-na-ulica"
+    },
+    {
+      "title": "Kamnik: Luči pravljične Šutne",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/kamnik-luci-pravljicne-sutne",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Šutna, 1241 Kamnik",
+      "startAt": "2026-12-18T18:00:00+01:00",
+      "endAt": "2026-12-18T20:00:00+01:00",
+      "id": "event-36-kamnik-lu-i-pravlji-ne-utne"
+    },
+    {
+      "title": "Kamnik: Srednjeveška večerja na Starem gradu nad Kamnikom",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/srednjeveska-vecerja-na-starem-gradu-nad-kamnikom",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Stari grad nad Kamnikom, Novi trg 5, 1241 Kamnik",
+      "startAt": "2026-12-18T19:00:00+01:00",
+      "endAt": "2026-12-18T23:00:00+01:00",
+      "id": "event-37-kamnik-srednjeve-ka-ve-erja-na-starem-gradu-nad-kamnikom"
+    },
+    {
+      "title": "Zadnja večerja",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/zadnja-vecerja",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Dom kulture Kamnik, Fužine 10, 1241 Kamnik",
+      "startAt": "2026-12-18T19:30:00+01:00",
+      "endAt": "2026-12-18T21:00:00+01:00",
+      "id": "event-38-zadnja-ve-erja"
     },
     {
       "title": "ZAKLJUČNI OBRAČUN",
@@ -89,6 +428,76 @@
       "id": "event-14-zaklju-ni-obra-un"
     },
     {
+      "title": "#FUKSi Heineken X-mas Oldies Goldies Vol. 5",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/fuksi-heineken-x-mas-oldies-goldies-vol-5",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Odiseja (BTC City), Moskovska ulica 11, 1000 Ljubljana",
+      "startAt": "2026-12-18T22:30:00+01:00",
+      "endAt": "2026-12-19T05:00:00+01:00",
+      "id": "event-40-fuksi-heineken-x-mas-oldies-goldies-vol-5"
+    },
+    {
+      "title": "Koča dedka Mraza in babice Zime",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/koca-dedka-mraza-in-babice-zime",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Kongresni trg · center, Ljubljana",
+      "startAt": "2026-12-19T10:00:00+01:00",
+      "endAt": "2026-12-23T18:00:00+01:00",
+      "id": "event-41-ko-a-dedka-mraza-in-babice-zime"
+    },
+    {
+      "title": "Praznični churrosi",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/praznicni-churrosi",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Center Rog · Trubarjeva cesta 72, Ljubljana",
+      "startAt": "2026-12-19T10:00:00+01:00",
+      "endAt": "2026-12-19T13:00:00+01:00",
+      "id": "event-42-prazni-ni-churrosi"
+    },
+    {
+      "title": "Cukrarna skozi čas",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/cukrarna-skozi-cas",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Cukrarna · Poljanski nasip 40, Ljubljana",
+      "startAt": "2026-12-19T11:00:00+01:00",
+      "endAt": "",
+      "id": "event-43-cukrarna-skozi-as"
+    },
+    {
+      "title": "Grosuplje: Obisk Božička in praznični koncertni večer",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/obisk-bozicka-in-praznicni-koncertni-vecer",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Mestno drsališče Grosuplje, Taborska cesta 6, 1290 Grosuplje",
+      "startAt": "2026-12-19T15:00:00+01:00",
+      "endAt": "2026-12-19T21:00:00+01:00",
+      "id": "event-44-grosuplje-obisk-bo-i-ka-in-prazni-ni-koncertni-ve-er"
+    },
+    {
+      "title": "Zimski skok v Sotesko",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/zimski-skok-v-sotesko",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Kulturna četrt Soteska (zbor pred Gledališčem Glej, Gregorčičeva ulica 3, 1000 Ljubljana)",
+      "startAt": "2026-12-19T16:30:00+01:00",
+      "endAt": "2026-12-19T17:45:00+01:00",
+      "id": "event-45-zimski-skok-v-sotesko"
+    },
+    {
+      "title": "Christos Papadopoulos: Moj neomajno nevedni korak",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/christos-papadopoulos-moj-neomajno-nevedni-korak",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Cankarjev dom · Prešernova cesta 10, Ljubljana",
+      "startAt": "2026-12-19T19:30:00+01:00",
+      "endAt": "2026-12-19T20:30:00+01:00",
+      "id": "event-46-christos-papadopoulos-moj-neomajno-nevedni-korak"
+    },
+    {
       "title": "Grand Prix: Special Delivery",
       "url": "https://www.klub-k4.si/",
       "source": "Klub K4",
@@ -97,6 +506,86 @@
       "startAt": "2026-12-19T23:00:00+01:00",
       "endAt": "",
       "id": "event-13-grand-prix-special-delivery"
+    },
+    {
+      "title": "Vožnja z Miklavževim in Božičkovim muzejskim vlakom",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/voznja-z-miklavzevim-in-bozickovim-muzejskim-vlakom",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Litija-Ljubljana/Ljubljana-Kamnik/Kamnik-Ljubljana",
+      "startAt": "2026-12-20T00:00:00+01:00",
+      "endAt": "",
+      "id": "event-48-vo-nja-z-miklav-evim-in-bo-i-kovim-muzejskim-vlakom"
+    },
+    {
+      "title": "Nedeljski bolšji sejem na Letališki",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bolsji-sejem-letaliska",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Bolšji sejem Letališka, Letališka cesta 4, 1000 Ljubljana",
+      "startAt": "2026-12-20T04:00:00+01:00",
+      "endAt": "2026-12-20T14:00:00+01:00",
+      "id": "event-49-nedeljski-bol-ji-sejem-na-letali-ki"
+    },
+    {
+      "title": "Nedeljski bolšji trg",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bolsji-sejem-starin",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Breg, Ljubljana",
+      "startAt": "2026-12-20T08:00:00+01:00",
+      "endAt": "2026-12-20T15:00:00+01:00",
+      "id": "event-50-nedeljski-bol-ji-trg"
+    },
+    {
+      "title": "Šmartno pri Litiji: Adventno popoldne na gradu Bogenšperk",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/adventno-popoldne-na-gradu-bogensperk",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Muzej in grad Bogenšperk · Bogenšperk 5, Šmartno pri Litiji",
+      "startAt": "2026-12-20T15:00:00+01:00",
+      "endAt": "2026-12-20T18:00:00+01:00",
+      "id": "event-51-martno-pri-litiji-adventno-popoldne-na-gradu-bogen-perk"
+    },
+    {
+      "title": "Praznični mimohodi Ledene kraljice",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/ledena-kraljica",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Mestni trg → Prešernov trg → Kongresni trg → Novi trg → Breg",
+      "startAt": "2026-12-20T17:00:00+01:00",
+      "endAt": "2026-12-20T18:30:00+01:00",
+      "id": "event-52-prazni-ni-mimohodi-ledene-kraljice"
+    },
+    {
+      "title": "Slovenia on Stage",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/slovenia-on-stage",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Vodnikov trg 5, 1000 Ljubljana",
+      "startAt": "2026-12-20T20:00:00+01:00",
+      "endAt": "2026-12-20T21:30:00+01:00",
+      "id": "event-53-slovenia-on-stage"
+    },
+    {
+      "title": "Robert Icke: Zdravnica",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/robert-icke-zdravnica",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Veliki oder v SNG Drama Ljubljana, Litostrojska cesta 56, 1000 Ljubljana",
+      "startAt": "2026-12-23T19:30:00+01:00",
+      "endAt": "2026-12-23T22:05:00+01:00",
+      "id": "event-54-robert-icke-zdravnica"
+    },
+    {
+      "title": "Božični koncert",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bozicni-koncert-2",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Ljubljana",
+      "startAt": "2026-12-24T17:00:00+01:00",
+      "endAt": "2026-12-24T18:00:00+01:00",
+      "id": "event-55-bo-i-ni-koncert"
     },
     {
       "title": "BOŽIČNA EX-YU LUDARA",
@@ -119,6 +608,36 @@
       "id": "event-12-bo-i-ne-karabruke"
     },
     {
+      "title": "Sprevodi Dedka Mraza",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/sprevodi-dedka-mraza",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Breg, Čevljarski most, Mestni trg, Stritarjeva ulica, Prešernov trg, Wolfova, Kongresni trg, oder Novi trg",
+      "startAt": "2026-12-26T17:00:00+01:00",
+      "endAt": "2026-12-30T19:00:00+01:00",
+      "id": "event-58-sprevodi-dedka-mraza"
+    },
+    {
+      "title": "Kamnik: Žive jaslice z božično zgodbo",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bozicna-zgodba-z-zivimi-jaslicami",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Pred prireditvenim šotorom nasproti Term Snovik, Snovik 7, 1219 Laze v Tuhinju",
+      "startAt": "2026-12-26T17:00:00+01:00",
+      "endAt": "2026-12-26T20:00:00+01:00",
+      "id": "event-59-kamnik-ive-jaslice-z-bo-i-no-zgodbo"
+    },
+    {
+      "title": "Glasbeni program na Kongresnem trgu",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Kongresni trg · center, Ljubljana",
+      "startAt": "2026-12-26T19:00:00+01:00",
+      "endAt": "2027-01-01T23:00:00+01:00",
+      "id": "event-60-glasbeni-program-na-kongresnem-trgu"
+    },
+    {
       "title": "TETKINE ZIMSKE RADOSTI",
       "url": "https://www.galahala.com/",
       "source": "Gala Hala",
@@ -127,6 +646,36 @@
       "startAt": "2026-12-26T22:00:00+01:00",
       "endAt": "",
       "id": "event-11-tetkine-zimske-radosti"
+    },
+    {
+      "title": "Ana Mraz s prijatelji",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/ana-mraz-s-prijatelji",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Krekov trg pred Lutkovnim gledališčem",
+      "startAt": "2026-12-27T10:00:00+01:00",
+      "endAt": "2026-12-29T19:30:00+01:00",
+      "id": "event-62-ana-mraz-s-prijatelji"
+    },
+    {
+      "title": "Božič v Ljubljani s simfoniki Cantabile",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bozic-v-ljubljani",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Grand Hotel Union Eurostars · Miklošičeva cesta 1, Ljubljana",
+      "startAt": "2026-12-27T19:00:00+01:00",
+      "endAt": "2026-12-27T21:30:00+01:00",
+      "id": "event-63-bo-i-v-ljubljani-s-simfoniki-cantabile"
+    },
+    {
+      "title": "Kamnik: Prednovoletni koncerti in silvestrovanje",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/prednovoletni-koncerti-v-pravljicnem-kamniku",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Mestni oder, Pobočje Malega gradu, 1241 Kamnik",
+      "startAt": "2026-12-28T19:00:00+01:00",
+      "endAt": "2026-12-28T23:00:00+01:00",
+      "id": "event-64-kamnik-prednovoletni-koncerti-in-silvestrovanje"
     }
   ]
 }
