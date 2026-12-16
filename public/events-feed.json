@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:38:27+01:00",
+  "updatedAt": "2026-12-16T10:13:55+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -326,16 +326,6 @@
       "startAt": "2026-12-15T19:00:00+01:00",
       "endAt": "2026-12-25T21:00:00+01:00",
       "id": "event-29-glasbeni-program-na-novem-trgu"
-    },
-    {
-      "title": "Edmond Rostand, Martin Crimp: Cyrano de Bergerac",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/edmond-rostand-martin-crimp-cyrano-de-bergerac",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Veliki oder v SNG Drama Ljubljana, Litostrojska cesta 56, 1000 Ljubljana",
-      "startAt": "2026-12-15T19:30:00+01:00",
-      "endAt": "2026-12-15T22:10:00+01:00",
-      "id": "event-30-edmond-rostand-martin-crimp-cyrano-de-bergerac"
     },
     {
       "title": "Lajnarji v starem mestnem jedru",
@@ -676,6 +666,26 @@
       "startAt": "2026-12-28T19:00:00+01:00",
       "endAt": "2026-12-28T23:00:00+01:00",
       "id": "event-64-kamnik-prednovoletni-koncerti-in-silvestrovanje"
+    },
+    {
+      "title": "Sergej Prokofjev – Leo Mujić: Pepelka",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/sergej-prokofjev-leo-mujic-pepelka",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Cankarjev dom · Prešernova cesta 10, Ljubljana",
+      "startAt": "2026-12-30T18:00:00+01:00",
+      "endAt": "2026-12-30T19:10:00+01:00",
+      "id": "event-64-sergej-prokofjev-leo-muji-pepelka"
+    },
+    {
+      "title": "Glasbeni program na Trgu francoske revolucije",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-trgu-francoske-revolucije",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Trg francoske revolucije · center, Ljubljana",
+      "startAt": "2026-12-30T19:00:00+01:00",
+      "endAt": "2026-12-30T23:00:00+01:00",
+      "id": "event-65-glasbeni-program-na-trgu-francoske-revolucije"
     }
   ]
 }
