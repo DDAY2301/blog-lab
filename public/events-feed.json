@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:12:49+01:00",
+  "updatedAt": "2026-12-17T07:05:11+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -306,16 +306,6 @@
       "startAt": "2026-12-04T19:30:00+01:00",
       "endAt": "2026-12-30T22:30:00+01:00",
       "id": "event-27-prireditve-na-poga-arjevem-trgu"
-    },
-    {
-      "title": "Nastopi pevskih zborčkov",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/nastopi-pevskih-zborckov",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Mestna hiša (Magistrat, Rotovž) · Mestni trg 1, Ljubljana",
-      "startAt": "2026-12-14T17:00:00+01:00",
-      "endAt": "2026-12-16T19:00:00+01:00",
-      "id": "event-28-nastopi-pevskih-zbor-kov"
     },
     {
       "title": "Glasbeni program na Novem trgu",
@@ -686,6 +676,46 @@
       "startAt": "2026-12-30T19:00:00+01:00",
       "endAt": "2026-12-30T23:00:00+01:00",
       "id": "event-65-glasbeni-program-na-trgu-francoske-revolucije"
+    },
+    {
+      "title": "Silvestrovanja na prostem",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Kongresni trg · center, Ljubljana",
+      "startAt": "2026-12-31T16:00:00+01:00",
+      "endAt": "2026-12-31T18:00:00+01:00",
+      "id": "event-65-silvestrovanja-na-prostem"
+    },
+    {
+      "title": "Silvestrovanje za otroke",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanje-za-otroke",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Kongresni trg · center, Ljubljana",
+      "startAt": "2026-12-31T16:00:00+01:00",
+      "endAt": "2026-12-31T17:10:00+01:00",
+      "id": "event-66-silvestrovanje-za-otroke"
+    },
+    {
+      "title": "DANCE THE YEAR AWAY: VHS EXTRAVAGANZA",
+      "url": "https://www.galahala.com/",
+      "source": "Gala Hala",
+      "type": "Koncert · Metelkova",
+      "place": "Gala Hala · AKC Metelkova",
+      "startAt": "2026-12-31T23:00:00+01:00",
+      "endAt": "",
+      "id": "event-67-dance-the-year-away-vhs-extravaganza"
+    },
+    {
+      "title": "K4 X NYE RAVE",
+      "url": "https://www.klub-k4.si/",
+      "source": "Klub K4",
+      "type": "Club · elektronika",
+      "place": "Klub K4 · Ljubljana",
+      "startAt": "2026-12-31T23:00:00+01:00",
+      "endAt": "",
+      "id": "event-68-k4-x-nye-rave"
     }
   ]
 }
