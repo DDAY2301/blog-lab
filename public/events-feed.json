@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:10:52+01:00",
+  "updatedAt": "2026-12-17T21:38:12+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -696,6 +696,16 @@
       "startAt": "2026-12-31T16:00:00+01:00",
       "endAt": "2026-12-31T17:10:00+01:00",
       "id": "event-66-silvestrovanje-za-otroke"
+    },
+    {
+      "title": "Četrtkovi koncerti v ljubljanski stolnici",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/cetrtkovi-koncerti-v-ljubljanski-stolnici",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Stolnica (Cerkev sv. Nikolaja) · Dolničarjeva ulica 1, Ljubljana",
+      "startAt": "2026-12-31T17:00:00+01:00",
+      "endAt": "2026-12-31T17:40:00+01:00",
+      "id": "event-67-etrtkovi-koncerti-v-ljubljanski-stolnici"
     },
     {
       "title": "DANCE THE YEAR AWAY: VHS EXTRAVAGANZA",
