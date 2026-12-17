@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-17T22:45:49+01:00",
-  "loop_count": 15919,
+  "updated_at": "2026-12-17T22:55:13+01:00",
+  "loop_count": 15920,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-17T22:45:28+01:00",
+      "last_learning_run": "2026-12-17T22:54:45+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -139,7 +139,7 @@
           "last_seen": "2026-12-17T22:45:28+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 993530,
+          "published": 993594,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 9,
-      "example_titles": {
-        "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
-          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "politika": {
-      "last_learning_run": "2026-12-17T22:45:38+01:00",
+      "last_learning_run": "2026-12-17T22:54:57+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -263,10 +257,10 @@
         "erome.com",
         "experian.com",
         "irs.gov",
+        "sba.gov",
         "cotc.com",
         "dictionary.com",
-        "hellovein.com",
-        "kudyznudy.cz"
+        "hellovein.com"
       ],
       "source_health": {
         "pewresearch.org": {
@@ -296,7 +290,7 @@
           "last_seen": "2026-12-17T22:45:38+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 1086554,
+          "published": 1086624,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -325,6 +319,13 @@
           "seen": 2,
           "last_seen": "2026-12-01T16:57:38+01:00",
           "last_title": "Estate tax | Internal Revenue Service",
+          "last_provider": "bing-web"
+        },
+        "sba.gov": {
+          "score": 1.559,
+          "seen": 2,
+          "last_seen": "2026-12-17T22:54:57+01:00",
+          "last_title": "7(a) Working Capital Pilot Program Addendum to SBA Form 1919 - Small Business Administration",
           "last_provider": "bing-web"
         },
         "cotc.com": {
@@ -438,26 +439,24 @@
           "last_seen": "2026-10-23T19:39:47+02:00",
           "last_title": "Ward Transport & Logistics Corp Tracking - Free Package Tracking & Real-Time Updates | 17TRACK",
           "last_provider": "bing-web"
-        },
-        "aljazeera.com": {
-          "score": 0.945,
-          "seen": 1,
-          "last_seen": "2026-12-04T19:52:00+01:00",
-          "last_title": "Middle East News | Today's latest from Al Jazeera",
-          "last_provider": "bing-web"
         }
       },
-      "current_source_count": 21,
+      "current_source_count": 4,
       "example_titles": {
-        "news.google.com": [
-          "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
-          "Kajzer po glasovanju v ZN glede Palestine zagotovil, da Slovenija ne spreminja svoje politike - Dnevnik",
-          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice"
+        "sba.gov": [
+          "Borrower Information Form - Small Business Administration",
+          "7(a) Working Capital Pilot Program Addendum to SBA Form 1919 - Small Business Administration"
+        ],
+        "lendistry.com": [
+          "SBA Form 1919 Applicant Certification | Lendistry"
+        ],
+        "catweb2.sba.gov": [
+          "SBA Form 1919 - Small Business Administration"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-17T22:45:49+01:00",
+      "last_learning_run": "2026-12-17T22:55:13+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -601,12 +600,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 348033,
           "last_seen": "2026-12-17T22:45:49+01:00",
           "last_title": "Na premieri podkasta sMMo danes čakali avtorja, ki se je javil kar s policijske postaje - Marketing magazin",
           "last_provider": "google-news-si",
-          "published": 528296,
+          "published": 528321,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,12 +654,10 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 21,
+      "current_source_count": 1,
       "example_titles": {
-        "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Slovenska glasbenica ostro nad aktualno oblast: \"Ne vem, ali naj temu rečem ironija, paradoks ali vzporedni svet\" - Večer"
+        "careers.dartmouth-hitchcock.org": [
+          "Exercise and Movement"
         ]
       }
     }
