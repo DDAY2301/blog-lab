@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-18T11:02:08+01:00",
-  "loop_count": 16103,
+  "updated_at": "2026-12-18T11:11:15+01:00",
+  "loop_count": 16104,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-18T11:01:46+01:00",
+      "last_learning_run": "2026-12-18T11:10:55+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -134,12 +134,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.498,
-          "seen": 212101,
-          "last_seen": "2026-12-18T11:01:46+01:00",
-          "last_title": "Ena tekma, dve (zgodovinski) medalji: Bogataj olimpijska prvakinja, Križnar bronasta! - RTV SLO",
-          "last_provider": "google-news-global",
-          "published": 1005306,
+          "score": 2.502,
+          "seen": 212110,
+          "last_seen": "2026-12-18T11:10:55+01:00",
+          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
+          "last_provider": "google-news-si",
+          "published": 1005370,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 4,
+      "current_source_count": 9,
       "example_titles": {
         "news.google.com": [
-          "Lakersi trenirali v Stožicah, obiskali Ljubljanski grad in se zapeljali po Ljubljanici - RTV SLO",
-          "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
-          "Ministrstvo ter Evropska in Slovenska kolesarska zveza podpisali pogodbo o organizaciji EP - Siol.net"
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
+          "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
+          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-18T11:01:57+01:00",
+      "last_learning_run": "2026-12-18T11:11:05+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 311624,
-          "last_seen": "2026-12-18T11:01:57+01:00",
-          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
+          "seen": 311645,
+          "last_seen": "2026-12-18T11:11:05+01:00",
+          "last_title": "Zunanji minister Kajzer: Zunanja politika ni privatna politika predsednika vlade - Večer",
           "last_provider": "google-news-si",
-          "published": 1099434,
+          "published": 1099504,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-18T11:02:08+01:00",
+      "last_learning_run": "2026-12-18T11:11:15+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -601,12 +601,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.502,
-          "seen": 351702,
-          "last_seen": "2026-12-18T11:02:08+01:00",
-          "last_title": "30 let slovenske mornarice. Danes ima dve vojaški ladji in 140 pripadnikov. - RTV SLO",
-          "last_provider": "google-news-global",
-          "published": 532896,
+          "score": 2.506,
+          "seen": 351723,
+          "last_seen": "2026-12-18T11:11:15+01:00",
+          "last_title": "Državni zbor sprejel državna proračuna za prihodnji dve leti | Občina Aktualno - MojaObčina.si",
+          "last_provider": "google-news-si",
+          "published": 532921,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,15 +655,12 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 21,
       "example_titles": {
         "news.google.com": [
-          "Slovenija preprečila pristanek izraelskega letala: tako se odziva Fraport - Info360",
-          "Žvižgala na proslavi v Kopru, nato pa šok: aktivistki 1750 evrov globe! - Slovenske novice",
-          "Kaj se dogaja v znani slovenski bolnišnici: kriminalisti preiskali tudi pisarno direktorja - Metropolitan.si"
-        ],
-        "usmagazine.com": [
-          "Spice Girls: Where Are They Now?"
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
+          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
+          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
         ]
       }
     }
