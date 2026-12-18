@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:38:12+01:00",
+  "updatedAt": "2026-12-18T06:36:04+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -228,16 +228,6 @@
       "id": "event-19-kamnik-ve-erni-sprehod-med-lu-kami"
     },
     {
-      "title": "Božični koncerti Festivala Ljubljana",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bozicni-koncerti-festivala-ljubljana",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Križanke · Trg francoske revolucije 1, Ljubljana",
-      "startAt": "2026-11-23T00:00:00+01:00",
-      "endAt": "2026-12-17T00:00:00+01:00",
-      "id": "event-20-bo-i-ni-koncerti-festivala-ljubljana"
-    },
-    {
       "title": "Praznični sejmi",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/praznicni-sejem",
       "source": "Visit Ljubljana",
@@ -326,26 +316,6 @@
       "startAt": "2026-12-16T16:00:00+01:00",
       "endAt": "2026-12-23T19:00:00+01:00",
       "id": "event-31-lajnarji-v-starem-mestnem-jedru"
-    },
-    {
-      "title": "Četrtkovi koncerti v ljubljanski stolnici",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/cetrtkovi-koncerti-v-ljubljanski-stolnici",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Stolnica (Cerkev sv. Nikolaja) · Dolničarjeva ulica 1, Ljubljana",
-      "startAt": "2026-12-17T17:00:00+01:00",
-      "endAt": "2026-12-17T17:40:00+01:00",
-      "id": "event-32-etrtkovi-koncerti-v-ljubljanski-stolnici"
-    },
-    {
-      "title": "RED",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/red",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Gledališče Glej, Gregorčičeva ulica 3, 1000 Ljubljana",
-      "startAt": "2026-12-17T20:00:00+01:00",
-      "endAt": "2026-12-17T21:00:00+01:00",
-      "id": "event-33-red"
     },
     {
       "title": "Volnene cvetlice",
@@ -726,6 +696,16 @@
       "startAt": "2026-12-31T23:00:00+01:00",
       "endAt": "",
       "id": "event-68-k4-x-nye-rave"
+    },
+    {
+      "title": "Ognjemet",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/ognjemet",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Ljubljanski grad · Grajska planota 1, Ljubljana",
+      "startAt": "2027-01-01T00:00:00+01:00",
+      "endAt": "2027-01-01T00:05:00+01:00",
+      "id": "event-67-ognjemet"
     }
   ]
 }
