@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:36:27+01:00",
+  "updatedAt": "2026-12-19T06:26:03+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -316,66 +316,6 @@
       "startAt": "2026-12-16T16:00:00+01:00",
       "endAt": "2026-12-23T19:00:00+01:00",
       "id": "event-31-lajnarji-v-starem-mestnem-jedru"
-    },
-    {
-      "title": "Volnene cvetlice",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/volnene-cvetlice",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Center Rog · Trubarjeva cesta 72, Ljubljana",
-      "startAt": "2026-12-18T17:00:00+01:00",
-      "endAt": "2026-12-18T20:00:00+01:00",
-      "id": "event-34-volnene-cvetlice"
-    },
-    {
-      "title": "Šmartno pri Litiji: Dobrodelna kulinarična ulica",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/dobrodelna-kulinaricna-ulica",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Staretov trg, 1275 Šmartno pri Litiji",
-      "startAt": "2026-12-18T17:00:00+01:00",
-      "endAt": "2026-12-18T22:00:00+01:00",
-      "id": "event-35-martno-pri-litiji-dobrodelna-kulinari-na-ulica"
-    },
-    {
-      "title": "Kamnik: Luči pravljične Šutne",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/kamnik-luci-pravljicne-sutne",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Šutna, 1241 Kamnik",
-      "startAt": "2026-12-18T18:00:00+01:00",
-      "endAt": "2026-12-18T20:00:00+01:00",
-      "id": "event-36-kamnik-lu-i-pravlji-ne-utne"
-    },
-    {
-      "title": "Kamnik: Srednjeveška večerja na Starem gradu nad Kamnikom",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/srednjeveska-vecerja-na-starem-gradu-nad-kamnikom",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Stari grad nad Kamnikom, Novi trg 5, 1241 Kamnik",
-      "startAt": "2026-12-18T19:00:00+01:00",
-      "endAt": "2026-12-18T23:00:00+01:00",
-      "id": "event-37-kamnik-srednjeve-ka-ve-erja-na-starem-gradu-nad-kamnikom"
-    },
-    {
-      "title": "Zadnja večerja",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/zadnja-vecerja",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Dom kulture Kamnik, Fužine 10, 1241 Kamnik",
-      "startAt": "2026-12-18T19:30:00+01:00",
-      "endAt": "2026-12-18T21:00:00+01:00",
-      "id": "event-38-zadnja-ve-erja"
-    },
-    {
-      "title": "ZAKLJUČNI OBRAČUN",
-      "url": "https://www.galahala.com/",
-      "source": "Gala Hala",
-      "type": "Koncert · Metelkova",
-      "place": "Gala Hala · AKC Metelkova",
-      "startAt": "2026-12-18T22:00:00+01:00",
-      "endAt": "",
-      "id": "event-14-zaklju-ni-obra-un"
     },
     {
       "title": "#FUKSi Heineken X-mas Oldies Goldies Vol. 5",
