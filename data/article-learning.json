@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-19T09:14:57+01:00",
-  "loop_count": 16505,
+  "updated_at": "2026-12-19T09:26:12+01:00",
+  "loop_count": 16506,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-19T09:14:35+01:00",
+      "last_learning_run": "2026-12-19T09:25:47+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 215707,
-          "last_seen": "2026-12-19T09:14:35+01:00",
+          "seen": 215718,
+          "last_seen": "2026-12-19T09:25:47+01:00",
           "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
           "last_provider": "google-news-si",
-          "published": 1031034,
+          "published": 1031098,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-19T09:14:47+01:00",
+      "last_learning_run": "2026-12-19T09:25:59+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 319660,
-          "last_seen": "2026-12-19T09:14:47+01:00",
+          "seen": 319681,
+          "last_seen": "2026-12-19T09:25:59+01:00",
           "last_title": "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
           "last_provider": "google-news-si",
-          "published": 1127574,
+          "published": 1127644,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-19T09:14:57+01:00",
+      "last_learning_run": "2026-12-19T09:26:12+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 359758,
-          "last_seen": "2026-12-19T09:14:57+01:00",
+          "seen": 359778,
+          "last_seen": "2026-12-19T09:26:12+01:00",
           "last_title": "Državni zbor sprejel državna proračuna za prihodnji dve leti | Občina Aktualno - MojaObčina.si",
           "last_provider": "google-news-si",
-          "published": 542946,
+          "published": 542971,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
