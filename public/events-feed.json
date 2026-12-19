@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:52:52+01:00",
+  "updatedAt": "2026-12-20T00:10:14+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -318,16 +318,6 @@
       "id": "event-31-lajnarji-v-starem-mestnem-jedru"
     },
     {
-      "title": "#FUKSi Heineken X-mas Oldies Goldies Vol. 5",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/fuksi-heineken-x-mas-oldies-goldies-vol-5",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Odiseja (BTC City), Moskovska ulica 11, 1000 Ljubljana",
-      "startAt": "2026-12-18T22:30:00+01:00",
-      "endAt": "2026-12-19T05:00:00+01:00",
-      "id": "event-40-fuksi-heineken-x-mas-oldies-goldies-vol-5"
-    },
-    {
       "title": "Koča dedka Mraza in babice Zime",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/koca-dedka-mraza-in-babice-zime",
       "source": "Visit Ljubljana",
@@ -336,66 +326,6 @@
       "startAt": "2026-12-19T10:00:00+01:00",
       "endAt": "2026-12-23T18:00:00+01:00",
       "id": "event-41-ko-a-dedka-mraza-in-babice-zime"
-    },
-    {
-      "title": "Praznični churrosi",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/praznicni-churrosi",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Center Rog · Trubarjeva cesta 72, Ljubljana",
-      "startAt": "2026-12-19T10:00:00+01:00",
-      "endAt": "2026-12-19T13:00:00+01:00",
-      "id": "event-42-prazni-ni-churrosi"
-    },
-    {
-      "title": "Cukrarna skozi čas",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/cukrarna-skozi-cas",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Cukrarna · Poljanski nasip 40, Ljubljana",
-      "startAt": "2026-12-19T11:00:00+01:00",
-      "endAt": "",
-      "id": "event-43-cukrarna-skozi-as"
-    },
-    {
-      "title": "Grosuplje: Obisk Božička in praznični koncertni večer",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/obisk-bozicka-in-praznicni-koncertni-vecer",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Mestno drsališče Grosuplje, Taborska cesta 6, 1290 Grosuplje",
-      "startAt": "2026-12-19T15:00:00+01:00",
-      "endAt": "2026-12-19T21:00:00+01:00",
-      "id": "event-44-grosuplje-obisk-bo-i-ka-in-prazni-ni-koncertni-ve-er"
-    },
-    {
-      "title": "Zimski skok v Sotesko",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/zimski-skok-v-sotesko",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Kulturna četrt Soteska (zbor pred Gledališčem Glej, Gregorčičeva ulica 3, 1000 Ljubljana)",
-      "startAt": "2026-12-19T16:30:00+01:00",
-      "endAt": "2026-12-19T17:45:00+01:00",
-      "id": "event-45-zimski-skok-v-sotesko"
-    },
-    {
-      "title": "Christos Papadopoulos: Moj neomajno nevedni korak",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/christos-papadopoulos-moj-neomajno-nevedni-korak",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Cankarjev dom · Prešernova cesta 10, Ljubljana",
-      "startAt": "2026-12-19T19:30:00+01:00",
-      "endAt": "2026-12-19T20:30:00+01:00",
-      "id": "event-46-christos-papadopoulos-moj-neomajno-nevedni-korak"
-    },
-    {
-      "title": "Grand Prix: Special Delivery",
-      "url": "https://www.klub-k4.si/",
-      "source": "Klub K4",
-      "type": "Club · elektronika",
-      "place": "Klub K4 · Ljubljana",
-      "startAt": "2026-12-19T23:00:00+01:00",
-      "endAt": "",
-      "id": "event-13-grand-prix-special-delivery"
     },
     {
       "title": "Vožnja z Miklavževim in Božičkovim muzejskim vlakom",
