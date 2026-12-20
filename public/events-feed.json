@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:09:26+01:00",
+  "updatedAt": "2026-12-21T00:40:36+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -328,66 +328,6 @@
       "id": "event-41-ko-a-dedka-mraza-in-babice-zime"
     },
     {
-      "title": "Vožnja z Miklavževim in Božičkovim muzejskim vlakom",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/voznja-z-miklavzevim-in-bozickovim-muzejskim-vlakom",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Litija-Ljubljana/Ljubljana-Kamnik/Kamnik-Ljubljana",
-      "startAt": "2026-12-20T00:00:00+01:00",
-      "endAt": "",
-      "id": "event-48-vo-nja-z-miklav-evim-in-bo-i-kovim-muzejskim-vlakom"
-    },
-    {
-      "title": "Nedeljski bolšji sejem na Letališki",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bolsji-sejem-letaliska",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Bolšji sejem Letališka, Letališka cesta 4, 1000 Ljubljana",
-      "startAt": "2026-12-20T04:00:00+01:00",
-      "endAt": "2026-12-20T14:00:00+01:00",
-      "id": "event-49-nedeljski-bol-ji-sejem-na-letali-ki"
-    },
-    {
-      "title": "Nedeljski bolšji trg",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bolsji-sejem-starin",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Breg, Ljubljana",
-      "startAt": "2026-12-20T08:00:00+01:00",
-      "endAt": "2026-12-20T15:00:00+01:00",
-      "id": "event-50-nedeljski-bol-ji-trg"
-    },
-    {
-      "title": "Šmartno pri Litiji: Adventno popoldne na gradu Bogenšperk",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/adventno-popoldne-na-gradu-bogensperk",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Muzej in grad Bogenšperk · Bogenšperk 5, Šmartno pri Litiji",
-      "startAt": "2026-12-20T15:00:00+01:00",
-      "endAt": "2026-12-20T18:00:00+01:00",
-      "id": "event-51-martno-pri-litiji-adventno-popoldne-na-gradu-bogen-perk"
-    },
-    {
-      "title": "Praznični mimohodi Ledene kraljice",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/ledena-kraljica",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Mestni trg → Prešernov trg → Kongresni trg → Novi trg → Breg",
-      "startAt": "2026-12-20T17:00:00+01:00",
-      "endAt": "2026-12-20T18:30:00+01:00",
-      "id": "event-52-prazni-ni-mimohodi-ledene-kraljice"
-    },
-    {
-      "title": "Slovenia on Stage",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/slovenia-on-stage",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Vodnikov trg 5, 1000 Ljubljana",
-      "startAt": "2026-12-20T20:00:00+01:00",
-      "endAt": "2026-12-20T21:30:00+01:00",
-      "id": "event-53-slovenia-on-stage"
-    },
-    {
       "title": "Robert Icke: Zdravnica",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/robert-icke-zdravnica",
       "source": "Visit Ljubljana",
@@ -416,6 +356,16 @@
       "startAt": "2026-12-24T22:00:00+01:00",
       "endAt": "",
       "id": "event-11-bo-i-na-ex-yu-ludara"
+    },
+    {
+      "title": "Slovenia on Stage",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/slovenia-on-stage",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Vodnikov trg 5, 1000 Ljubljana",
+      "startAt": "2026-12-25T19:00:00+01:00",
+      "endAt": "2026-12-25T20:30:00+01:00",
+      "id": "event-33-slovenia-on-stage"
     },
     {
       "title": "BOŽIČNE KARABRUKE",
