@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:16:34+01:00",
+  "updatedAt": "2026-12-20T15:39:35+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -468,6 +468,16 @@
       "id": "event-11-tetkine-zimske-radosti"
     },
     {
+      "title": "Nedeljski bolšji sejem na Letališki",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bolsji-sejem-letaliska",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Bolšji sejem Letališka, Letališka cesta 4, 1000 Ljubljana",
+      "startAt": "2026-12-27T04:00:00+01:00",
+      "endAt": "2026-12-27T14:00:00+01:00",
+      "id": "event-44-nedeljski-bol-ji-sejem-na-letali-ki"
+    },
+    {
       "title": "Ana Mraz s prijatelji",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/ana-mraz-s-prijatelji",
       "source": "Visit Ljubljana",
@@ -576,6 +586,16 @@
       "startAt": "2027-01-01T00:00:00+01:00",
       "endAt": "2027-01-01T00:05:00+01:00",
       "id": "event-67-ognjemet"
+    },
+    {
+      "title": "DISCO NERO: PRVI PRVI",
+      "url": "https://www.galahala.com/",
+      "source": "Gala Hala",
+      "type": "Koncert · Metelkova",
+      "place": "Gala Hala · AKC Metelkova",
+      "startAt": "2027-01-01T22:00:00+01:00",
+      "endAt": "",
+      "id": "event-56-disco-nero-prvi-prvi"
     }
   ]
 }
