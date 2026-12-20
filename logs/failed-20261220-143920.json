@@ -1,0 +1,35 @@
+{
+  "category": "sezonsko",
+  "errors": [
+    "manjka:tags",
+    "prekratek",
+    "brez_virov",
+    "naslov_ni_v_rubriki"
+  ],
+  "article": {
+    "title": "Vremenski preobrat je tu: Arso opozarja na dolgotrajne nalive, kaj nas čaka za vikend?",
+    "excerpt": "Arso opozarja na dolgotrajne nalive, kaj nas čaka za vikend?",
+    "seoDescription": "Vremenski preobrat je tu: Arso opozarja na dolgotrajne nalive, kaj nas čaka za vikend?",
+    "content": "Vremenski preobrat je tu. Arso opozarja na dolgotrajne nalive, ki nas čaka za vikend. Po podatkih Arsa bodo v naslednjih dneh dolgotrajne nalive, kar pomeni, da bomo morali pripraviti se na vlažno vreme in močne deževe. To je poseben čas za vse, ki živijo v Sloveniji, saj bomo morali pripraviti se na vlažno vreme in močne deževe. \n\nPo podatkih Arsa bodo v naslednjih dneh dolgotrajne nalive, kar pomeni, da bomo morali pripraviti se na vlažno vreme in močne deževe. To je poseben čas za vse, ki živijo v Sloveniji, saj bomo morali pripraviti se na vlažno vreme in močne deževe.\n\nArso opozarja na dolgotrajne nalive, ki nas čaka za vikend. Po podatkih Arsa bodo v naslednjih dneh dolgotrajne nalive, kar pomeni, da bomo morali pripraviti se na vlažno vreme in močne deževe. To je poseben čas za vse, ki živijo v Sloveniji, saj bomo morali pripraviti se na vlažno vreme in močne deževe.",
+    "category": "Sezonsko",
+    "tags": [
+      "sezonsko",
+      "vreme",
+      "Arso",
+      "dolgotrajne nalive"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": null,
+    "sources": [
+      {
+        "label": "Dolenjskainfo.com",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU3JaSEk3TE1lMUZjSUdSRF9CYUE1Vmxnd3JabUIzcXIyVl9lOVAwSWNWYkNyNm05RWpXZ05kTVl5a0FPaUZzQV84dXNMMk9PZ0JRTFpYd2o3S2o4WXZ4WExrQkZqd2R4ODFiYTZQNmN6aERlT1pBWDdseDZNdHJYLVNvWTFsVnBsQzY5Rk5oWHN3aTlrVzEyT05UNFl3UVk4YXpPbll5cEpTN3UyejhEVVdabHJ1b0xNQk1yQnd6UGZrdTF3Q01ieGw2Zy10Zw?oc=5"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "fieldnote",
+    "templateLabel": "Field Note",
+    "id": "vremenski-preobrat-je-tu-arso-opozarja-na-dolgotrajne-nalive-kaj-nas-caka-za-vikend-b7477d59"
+  }
+}
