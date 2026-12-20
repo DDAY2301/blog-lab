@@ -1,0 +1,32 @@
+{
+  "category": "gourmet",
+  "errors": [
+    "prekratek"
+  ],
+  "article": {
+    "title": "Novo odprta gostilna v Kamniku",
+    "excerpt": "Gostilna Pri planinskem orlu je znova odprta in ponuja primorski okus.",
+    "seoDescription": "Gostilna Pri planinskem orlu je znova odprta in ponuja primorski okus.",
+    "content": "Gostilna Pri planinskem orlu je znova odprta in ponuja primorski okus. Po obnovitvi je gostilna ponudila nove jedi in pijače, ki bodo zanimali vsakega ljubitelja hrane.\n\nGostilna Pri planinskem orlu je znana po svoji izvrsteni kuhinji in širokem izboru jedi. Od tradicionalnih slovenskih jedi do modernih kreacij, gostilna ponuja nekaj za vsakokoli.\n\nLokacija gostilne je idealna za tiste, ki hoto izkusiti lepoto Kamnika. Gostilna je blizu centra mesta in ponuja lep pogled na okolico.\n\nAvtorizirani vir: [Kamnik.info](https://news.google.com/rss/articles/CBMingFBVV95cUxQWFg5bUI1djZaVUNOR2xodTFVaS1jTkNhcmdPbDBsdmxENlRsOGttTVJ3YlVjZUNtV214Y2pFZm9ORE1oT3VJNmxZTjdWWkNKbnZrUXF2VjJDOFJESkxRcmlWRlJ3T3BlMW1iblQ5UVJjdXJfOF9FbFhmVlVHSmhZNTJFYWFxR1RzVVI5OXZIYTFpZHZOVjF4VDBxUFRRUQ?oc=5)",
+    "category": "Gourmet",
+    "tags": [
+      "Kamnik",
+      "gostilna",
+      "pri planinskem orlu"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": null,
+    "sources": [
+      {
+        "label": "Kamnik.info",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFg5bUI1djZaVUNOR2xodTFVaS1jTkNhcmdPbDBsdmxENlRsOGttTVJ3YlVjZUNtV214Y2pFZm9ORE1oT3VJNmxZTjdWWkNKbnZrUXF2VjJDOFJESkxRcmlWRlJ3T3BlMW1iblQ5UVJjdXJfOF9FbFhmVlVHSmhZNTJFYWFxR1RzVVI5OXZIYTFpZHZOVjF4VDBxUFRRUQ?oc=5"
+      }
+    ],
+    "skip": false,
+    "fallback": false,
+    "visualTemplate": "fieldnote",
+    "templateLabel": "Field Note",
+    "id": "novo-odprta-gostilna-v-kamniku-ee7f845d"
+  }
+}
