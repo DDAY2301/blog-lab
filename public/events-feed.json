@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:39:35+01:00",
+  "updatedAt": "2026-12-20T21:09:26+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -476,6 +476,16 @@
       "startAt": "2026-12-27T04:00:00+01:00",
       "endAt": "2026-12-27T14:00:00+01:00",
       "id": "event-44-nedeljski-bol-ji-sejem-na-letali-ki"
+    },
+    {
+      "title": "Nedeljski bolšji trg",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bolsji-sejem-starin",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Kongresni trg · center, Ljubljana",
+      "startAt": "2026-12-27T08:00:00+01:00",
+      "endAt": "2026-12-27T15:00:00+01:00",
+      "id": "event-45-nedeljski-bol-ji-trg"
     },
     {
       "title": "Ana Mraz s prijatelji",
