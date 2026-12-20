@@ -1,0 +1,33 @@
+{
+  "category": "dediscina",
+  "errors": [
+    "manjka_fotografija",
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Turistično izobraževanje za lokalne vodnike po Velikih Laščah",
+    "excerpt": "Lokalni vodniki bodo izobraževali obiskovalce o zgodovinskih znamenitostih in kulturni dediščini Velikih Laščah.",
+    "seoDescription": "Turistično izobraževanje za lokalne vodnike po Velikih Laščah in gradu Turjak.",
+    "content": "Veliki Lašči so zanimiva destinacija za turiste, ki se zanima za zgodovino in kulturno dediščino. Lokalni vodniki bodo izobraževali obiskovalce o zgodovinskih znamenitostih in kulturni dediščini Velikih Laščah. Izobraževanje bo začelo kmalu in bodo se naučili o zgodovini gradu Turjak in okolice.\n\nGrad Turjak je eden najpomembnejših zgodovinskih objektov v Sloveniji. Zgradil ga je leta 1379 grof Herman II. Celjski. Grad je bil v času svojega največjega razcveta središče Celjskega vojvodstva. Danes je grad Turjak muzej in je odprtil za javnost.\n\nLokalni vodniki bodo tudi poučevali obiskovalce o kulturni dediščini Velikih Laščah. Bodo jim pokazali stare hiše, cerkvijo in druga zanimiva mesta.\n\nTuristično izobraževanje za lokalne vodnike bo pomagalo, da bodo lahko bolj učinkovito poučevali obiskovalce o zgodovinskih znamenitostih in kulturni dediščini Velikih Laščah.",
+    "category": "Dediščina",
+    "tags": [
+      "Veliki Lašči",
+      "Grad Turjak",
+      "Lokalni vodniki"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": null,
+    "sources": [
+      {
+        "label": "Dolenjskainfo.com",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdllkdExuckFSMkZFbUpMMjFCR1RaLUNTaGEzbnFLYnkybUVBMWN6VTNpSC1PVWE2MnhpUnZMSzI4ZkE0aUJTUHJDRi1yLUlTSDNpbXR5RzFBTzRWQ2VnQWdoU2s4ZkkyZG1adlZvUEtRX053UjFFZmFaUFprOGFBZlBRU1ZGRlFrMmMwWWFwbnl3WnJIMEV2MGhCZXI1Y2lLZWFkSzRQN3dXTXNlMkFNX1JuakRRMzcyX1B6THJlSDhDak94SWFDdlU5dWQyUXQ3bjhNNVhR?oc=5"
+      }
+    ],
+    "skip": false,
+    "fallback": false,
+    "visualTemplate": "fieldnote",
+    "templateLabel": "Field Note",
+    "id": "turisticno-izobrazevanje-za-lokalne-vodnike-po-velikih-lascah-cfbcab56"
+  }
+}
