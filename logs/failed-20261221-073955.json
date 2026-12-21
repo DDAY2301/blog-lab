@@ -1,0 +1,34 @@
+{
+  "category": "kolesarstvo",
+  "errors": [
+    "prekratek",
+    "manjka_fotografija",
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma",
+    "excerpt": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma",
+    "seoDescription": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma",
+    "content": "Nova kolesarska povezava Bled–Bohinj je že konec julija 2026 odprta za kolesarje. Nova povezava omogoča kolesarjem, da se lahko potujejo med dvema alpskima biseroma, Bledom in Bohinjem. Povezava je dolga okoli 20 km in vključuje različne vrste terena, od planinskih poti do cestnih delov. Kolesarji lahko uživajo v lepem pogledu na okolico, medtem ko se potujetejo po novi povezavi. Nova kolesarska povezava Bled–Bohinj je eden izmed najboljših kolesarskih poti v Sloveniji.",
+    "category": "Kolesarstvo",
+    "tags": [
+      "kolesarstvo"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": {
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "title": "Nova kolesarska povezava Bled–Bohinj"
+    },
+    "sources": [
+      {
+        "label": "Eko Dežela",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLVVELTZ1R09raHdrU1JMS3NoQkdqSkZfN0l2WXpaQTdFeTZZdk0wTGc1YkdvMlhVSllYbXNyMi15cERjUzFTb3ZacFdhVU9rN3VqVXFNeVBRRFpnUjliY3pFbHJ0S0w3M0d5Vlc3c2FBSUJ0ZjctYUdlYW5ZN08zaEd2OHRRaTNaV18xQy16STNGTHhFSHZzZ3VSbllkdDNKWlpWQUdOUEdCX2drVmxtMFdUUXZhQlpWMTc0?oc=5"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "pulse",
+    "templateLabel": "Pulse",
+    "id": "nova-kolesarska-povezava-bled-bohinj-s-kolesom-na-pot-med-dvema-alpskima-biseroma-28ad56e0"
+  }
+}
