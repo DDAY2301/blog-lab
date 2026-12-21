@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-21T07:25:30+01:00",
-  "loop_count": 17185,
+  "updated_at": "2026-12-21T07:41:16+01:00",
+  "loop_count": 17186,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-21T07:25:10+01:00",
+      "last_learning_run": "2026-12-21T07:40:56+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 222756,
-          "last_seen": "2026-12-21T07:25:10+01:00",
-          "last_title": "10 LET NA TVOJI ŠPORTNI POTI: Decathlon Slovenija praznuje desetletje inovacij, povezovanja in vrhunske kakovosti - Zadovoljna.si",
+          "seen": 222766,
+          "last_seen": "2026-12-21T07:40:56+01:00",
+          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 1074554,
+          "published": 1074618,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-21T07:25:20+01:00",
+      "last_learning_run": "2026-12-21T07:41:06+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 332887,
-          "last_seen": "2026-12-21T07:25:20+01:00",
+          "seen": 332907,
+          "last_seen": "2026-12-21T07:41:06+01:00",
           "last_title": "Zunanji minister Kajzer: Zunanja politika ni privatna politika predsednika vlade - Večer",
           "last_provider": "google-news-si",
-          "published": 1175174,
+          "published": 1175244,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-21T07:25:30+01:00",
+      "last_learning_run": "2026-12-21T07:41:16+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 372618,
-          "last_seen": "2026-12-21T07:25:30+01:00",
+          "seen": 372638,
+          "last_seen": "2026-12-21T07:41:16+01:00",
           "last_title": "Državni zbor sprejel državna proračuna za prihodnji dve leti | Občina Aktualno - MojaObčina.si",
           "last_provider": "google-news-si",
-          "published": 559946,
+          "published": 559971,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -667,15 +667,6 @@
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261220-215350.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
-    },
     {
       "file": "fallback-failed-20261220-220037.json",
       "category": "kolesarstvo",
@@ -758,6 +749,15 @@
       "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
     },
     {
+      "file": "fallback-failed-20261221-074009.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
+    },
+    {
       "file": "agent-state",
       "category": "kolesarstvo",
       "errors": [
@@ -768,14 +768,15 @@
       "file": "agent-state",
       "category": "kolesarstvo",
       "errors": [
-        "prekratek"
+        "prekratek,manjka_fotografija,ponavljanje"
       ],
-      "slot": "2026-12-20|19:10|gourmet"
+      "slot": "2026-12-21|07:35|kolesarstvo"
     }
   ],
   "failure_summary": {
-    "prekratek": 21,
     "manjka_fotografija": 20,
-    "manjka_fotografija,prekratek": 1
+    "prekratek": 20,
+    "manjka_fotografija,prekratek": 1,
+    "prekratek,manjka_fotografija,ponavljanje": 1
   }
 }
