@@ -1,0 +1,34 @@
+{
+  "category": "sezonsko",
+  "errors": [
+    "prekratek",
+    "manjka_fotografija",
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Nova sezona, novo zvišanje cen: za kampiranje boste zdaj mogli odšteti kar 10%",
+    "excerpt": "Nova sezona za kampiranje v Sloveniji pomeni tudi zvišanje cen. Aplikacija za odštete je zdaj na voljo.",
+    "seoDescription": "Nova sezona za kampiranje v Sloveniji pomeni tudi zvišanje cen. Aplikacija za odštete je zdaj na voljo.",
+    "content": "Nova sezona za kampiranje v Sloveniji je v celoti že v poteku. Aplikacija za odštete je zdaj na voljo, kar pomeni, da boste lahko odšteli kar 10% od cene kampiranja. To je veliko boljše, kot prejšnja sezona, ko ste lahko odšteli samo 5%. Nova aplikacija je bila razvita v sodelovanju z mestom Ljubljana in je zdaj na voljo za uporabo v vseh mestih Slovenije.\n\nNova aplikacija omogoča, da boste lahko odšteli 10% od cene kampiranja, kar je veliko boljše, kot prejšnja sezona. Aplikacija je bila razvita v sodelovanju z mestom Ljubljana in je zdaj na voljo za uporabo v vseh mestih Slovenije.\n\nNova aplikacija omogoča, da boste lahko odšteli 10% od cene kampiranja, kar je veliko boljše, kot prejšnja sezona. Aplikacija je bila razvita v sodelovanju z mestom Ljubljana in je zdaj na voljo za uporabo v vseh mestih Slovenije.\n\nNova aplikacija omogoča, da boste lahko odšteli 10% od cene kampiranja, kar je veliko boljše, kot prejšnja sezona. Aplikacija je bila razvita v sodelovanju z mestom Ljubljana in je zdaj na voljo za uporabo v vseh mestih Slovenije.",
+    "category": "Sezonsko",
+    "tags": [
+      "nova sezona",
+      "kampiranje",
+      "odštete",
+      "Ljubljana"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": null,
+    "sources": [
+      {
+        "label": "Metropolitan.si",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3WmNaWmZsYzZ5bThRTUdiczhsbWM1SWRZRG1BNl9WWEZhVEQwZHo5bEIxZlRhRFVGT2FDeTVpU0J4U0lTNERweFR3S1J4UF9ob3dWU0k3UE1UQTUwOGNDUHQ1emg5SThkNkxaZ0luazJ5V2xEc0xqdTBR?oc=5"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "fieldnote",
+    "templateLabel": "Field Note",
+    "id": "nova-sezona-novo-zvisanje-cen-za-kampiranje-boste-zdaj-mogli-odsteti-kar-10-24e9848f"
+  }
+}
