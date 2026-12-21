@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-21T04:38:54+01:00",
-  "loop_count": 17158,
+  "updated_at": "2026-12-21T04:40:09+01:00",
+  "loop_count": 17159,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-21T04:38:28+01:00",
+      "last_learning_run": "2026-12-21T04:39:38+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -139,7 +139,7 @@
           "last_seen": "2026-12-21T04:38:28+01:00",
           "last_title": "(VIDEO) Domen Prevc je olimpijski prvak! \"Kot otrok o tem nisem niti sanjal\" - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 1072826,
+          "published": 1072890,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,18 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 2,
       "example_titles": {
-        "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Pomembna zmaga Slovenije na Madžarskem: velik korak proti svetovnemu prvenstvu - 24ur.com",
-          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV"
+        "chegg.com": [
+          "CSE Citation Generator & Examples | Chegg Writing"
+        ],
+        "fox.com": [
+          "Stream Live News, Sports, TV Shows & Entertainment | FOX One"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-21T04:38:38+01:00",
+      "last_learning_run": "2026-12-21T04:39:58+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -296,7 +297,7 @@
           "last_seen": "2026-12-21T04:38:38+01:00",
           "last_title": "Zunanji minister Kajzer: Zunanja politika ni privatna politika predsednika vlade - Večer",
           "last_provider": "google-news-si",
-          "published": 1173284,
+          "published": 1173354,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +448,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 20,
-      "example_titles": {
-        "news.google.com": [
-          "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
-          "'Imenovanje kot most, ki bo spajal tisto, kar je do danes delovalo nezdružljivo' - 24ur.com",
-          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "aktualno": {
-      "last_learning_run": "2026-12-21T04:38:54+01:00",
+      "last_learning_run": "2026-12-21T04:40:09+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -601,12 +596,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 372109,
           "last_seen": "2026-12-21T04:38:54+01:00",
           "last_title": "Državni zbor sprejel državna proračuna za prihodnji dve leti | Občina Aktualno - MojaObčina.si",
           "last_provider": "google-news-si",
-          "published": 559271,
+          "published": 559296,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,12 +650,10 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 18,
+      "current_source_count": 1,
       "example_titles": {
-        "news.google.com": [
-          "V Novo mesto prihaja rekordni Kids Tour of Slovenia - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+        "linkedin.com": [
+          "X Filme Creative Pool | LinkedIn"
         ]
       }
     }
