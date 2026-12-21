@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-21T14:40:23+01:00",
-  "loop_count": 17253,
+  "updated_at": "2026-12-21T14:53:58+01:00",
+  "loop_count": 17254,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-21T14:39:58+01:00",
+      "last_learning_run": "2026-12-21T14:53:37+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 223419,
-          "last_seen": "2026-12-21T14:39:58+01:00",
+          "seen": 223429,
+          "last_seen": "2026-12-21T14:53:37+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 1078906,
+          "published": 1078970,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -232,12 +232,12 @@
         "news.google.com": [
           "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
           "Pomembna zmaga Slovenije na Madžarskem: velik korak proti svetovnemu prvenstvu - 24ur.com",
-          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV"
+          "Slovenija bo bron lovila proti Finski, Francija po štirih nizih v finale - Delo.si"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-21T14:40:13+01:00",
+      "last_learning_run": "2026-12-21T14:53:47+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 334198,
-          "last_seen": "2026-12-21T14:40:13+01:00",
-          "last_title": "Anketa: Sedem strank čez parlamentarni prag, sestavljanje koalicije bo težavno - RTV SLO",
-          "last_provider": "google-news-global",
-          "published": 1179934,
+          "seen": 334218,
+          "last_seen": "2026-12-21T14:53:47+01:00",
+          "last_title": "Zunanji minister Kajzer: Zunanja politika ni privatna politika predsednika vlade - Večer",
+          "last_provider": "google-news-si",
+          "published": 1180004,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,16 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 2,
+      "current_source_count": 20,
       "example_titles": {
         "news.google.com": [
-          "Prvaki strank o davkih, zunanji politiki, zdravstvu, integriteti in povezovanju - 24ur.com",
-          "Anketa: Sedem strank čez parlamentarni prag, sestavljanje koalicije bo težavno - RTV SLO"
+          "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
+          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice",
+          "Danes več kot 3000 volišč, Slovenija odloča o razvojnem zakonu - Dolenjskainfo.com"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-21T14:40:23+01:00",
+      "last_learning_run": "2026-12-21T14:53:58+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -601,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 373928,
-          "last_seen": "2026-12-21T14:40:23+01:00",
-          "last_title": "Državni zbor sprejel državna proračuna za prihodnji dve leti | Občina Aktualno - MojaObčina.si",
+          "seen": 373948,
+          "last_seen": "2026-12-21T14:53:58+01:00",
+          "last_title": "Tomc: Demokracija, pravna država in svoboda medijev pod aktualno vlado propadajo - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 561646,
+          "published": 561671,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
