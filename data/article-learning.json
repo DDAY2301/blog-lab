@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-21T13:41:06+01:00",
-  "loop_count": 17242,
+  "updated_at": "2026-12-21T13:42:20+01:00",
+  "loop_count": 17243,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-21T13:40:45+01:00",
+      "last_learning_run": "2026-12-21T13:41:39+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -139,7 +139,7 @@
           "last_seen": "2026-12-21T13:40:45+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 1078202,
+          "published": 1078266,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,21 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 10,
+      "current_source_count": 3,
       "example_titles": {
-        "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Pomembna zmaga Slovenije na Madžarskem: velik korak proti svetovnemu prvenstvu - 24ur.com",
-          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV"
+        "parknationalbank.com": [
+          "Online Banking - Park National Bank"
+        ],
+        "park.edu": [
+          "Park University is a private, nonprofit, liberal arts institution"
+        ],
+        "nps.gov": [
+          "NPS.gov Homepage (U.S. National Park Service)"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-21T13:40:56+01:00",
+      "last_learning_run": "2026-12-21T13:42:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -277,10 +281,10 @@
           "last_provider": "bing-web"
         },
         "support.microsoft.com": {
-          "score": 2.835,
-          "seen": 3,
-          "last_seen": "2026-10-24T18:29:53+02:00",
-          "last_title": "Contact Microsoft customer support | Microsoft Support",
+          "score": 3.78,
+          "seen": 4,
+          "last_seen": "2026-12-21T13:42:04+01:00",
+          "last_title": "Create and Manage Official Brand Kits in Microsoft Copilot | Microsoft Support",
           "last_provider": "bing-web"
         },
         "timesofindia.indiatimes.com": {
@@ -296,7 +300,7 @@
           "last_seen": "2026-12-21T13:40:56+01:00",
           "last_title": "Zunanji minister Kajzer: Zunanja politika ni privatna politika predsednika vlade - Večer",
           "last_provider": "google-news-si",
-          "published": 1179164,
+          "published": 1179234,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +451,15 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 21,
+      "current_source_count": 1,
       "example_titles": {
-        "news.google.com": [
-          "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
-          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice",
-          "Danes več kot 3000 volišč, Slovenija odloča o razvojnem zakonu - Dolenjskainfo.com"
+        "support.microsoft.com": [
+          "Create and Manage Official Brand Kits in Microsoft Copilot | Microsoft Support"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-21T13:41:06+01:00",
+      "last_learning_run": "2026-12-21T13:42:20+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -601,12 +603,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 373726,
           "last_seen": "2026-12-21T13:41:06+01:00",
           "last_title": "Državni zbor sprejel državna proračuna za prihodnji dve leti | Občina Aktualno - MojaObčina.si",
           "last_provider": "google-news-si",
-          "published": 561371,
+          "published": 561396,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,27 +657,20 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 20,
+      "current_source_count": 3,
       "example_titles": {
-        "news.google.com": [
-          "Slovenija z devetega mesta na prvo! Premier Janša: »Danes smo spet na vrhu« - Najdi.si novice",
-          "V Novo mesto prihaja rekordni Kids Tour of Slovenia - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
+        "walmart.com": [
+          "My Lists"
+        ],
+        "jw.org": [
+          "The Passover​—‘This Is to Be a Memorial for You’ | Study",
+          "The Lord’s Supper—Why Do Jehovah’s Witnesses Observe It Differently From the Way Other Religions Do?"
         ]
       }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261221-112619.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
-    },
     {
       "file": "fallback-failed-20261221-113835.json",
       "category": "kolesarstvo",
@@ -758,15 +753,24 @@
       "title": "Nova sezona, novo zvišanje cen: za kampiranje boste zdaj mogli odšteti kar ... - Metropolitan.si"
     },
     {
-      "file": "agent-state",
-      "category": "sezonsko",
+      "file": "fallback-failed-20261221-134051.json",
+      "category": "kolesarstvo",
       "errors": [
-        "prekratek,manjka_fotografija"
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
+    },
+    {
+      "file": "agent-state",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija,prekratek"
       ]
     },
     {
       "file": "agent-state",
-      "category": "sezonsko",
+      "category": "kolesarstvo",
       "errors": [
         "prekratek,manjka_fotografija,ponavljanje"
       ],
@@ -776,7 +780,7 @@
   "failure_summary": {
     "manjka_fotografija": 20,
     "prekratek": 20,
-    "prekratek,manjka_fotografija": 1,
+    "manjka_fotografija,prekratek": 1,
     "prekratek,manjka_fotografija,ponavljanje": 1
   }
 }
