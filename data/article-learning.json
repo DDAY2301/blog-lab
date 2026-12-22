@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-22T12:14:58+01:00",
-  "loop_count": 17460,
+  "updated_at": "2026-12-22T12:16:27+01:00",
+  "loop_count": 17461,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-22T12:14:37+01:00",
+      "last_learning_run": "2026-12-22T12:16:07+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -134,12 +134,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.502,
-          "seen": 225313,
-          "last_seen": "2026-12-22T12:14:37+01:00",
-          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
-          "last_provider": "google-news-si",
-          "published": 1092154,
+          "score": 2.498,
+          "seen": 225317,
+          "last_seen": "2026-12-22T12:16:07+01:00",
+          "last_title": "Cilj je zmagati: slovenska reprezentanca pred ključnim obračunom z Norveško - Metropolitan.si",
+          "last_provider": "google-news-global",
+          "published": 1092218,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 4,
       "example_titles": {
         "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
-          "Slovenija bo bron lovila proti Finski, Francija po štirih nizih v finale - Delo.si"
+          "Slovenia one step closer to hosting one of the world's largest cycling races - Portal GOV.SI",
+          "Lakersi trenirali v Stožicah, obiskali Ljubljanski grad in se zapeljali po Ljubljanici - RTV SLO",
+          "Ministrstvo ter Evropska in Slovenska kolesarska zveza podpisali pogodbo o organizaciji EP - Siol.net"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-22T12:14:47+01:00",
+      "last_learning_run": "2026-12-22T12:16:17+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 338344,
-          "last_seen": "2026-12-22T12:14:47+01:00",
+          "seen": 338364,
+          "last_seen": "2026-12-22T12:16:17+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 1194424,
+          "published": 1194494,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -451,13 +451,13 @@
       "example_titles": {
         "news.google.com": [
           "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
-          "Padec podpore vodilni trojici in vrnitev Prebiliča med najljubše politike - 24ur.com",
-          "Janša: Zunanjo politiko vodi vlada, v ozadju spor: kdo določa smer te politike? (VIDEO) - Slovenske novice"
+          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice",
+          "Danes več kot 3000 volišč, Slovenija odloča o razvojnem zakonu - Dolenjskainfo.com"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-22T12:14:58+01:00",
+      "last_learning_run": "2026-12-22T12:16:27+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 378192,
-          "last_seen": "2026-12-22T12:14:58+01:00",
+          "seen": 378214,
+          "last_seen": "2026-12-22T12:16:27+01:00",
           "last_title": "To so evropske države, kjer ultrabogati zaslužijo največ; Slovenija na drugi strani lestvice - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 566821,
+          "published": 566846,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
