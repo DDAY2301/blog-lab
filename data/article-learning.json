@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-23T21:38:59+01:00",
-  "loop_count": 17761,
+  "updated_at": "2026-12-23T21:39:59+01:00",
+  "loop_count": 17762,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-23T21:38:35+01:00",
+      "last_learning_run": "2026-12-23T21:39:37+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 227763,
-          "last_seen": "2026-12-23T21:38:35+01:00",
+          "seen": 227772,
+          "last_seen": "2026-12-23T21:39:37+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 1111418,
+          "published": 1111482,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-23T21:38:47+01:00",
+      "last_learning_run": "2026-12-23T21:39:47+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 344078,
-          "last_seen": "2026-12-23T21:38:47+01:00",
+          "seen": 344099,
+          "last_seen": "2026-12-23T21:39:47+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 1215494,
+          "published": 1215564,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-23T21:38:59+01:00",
+      "last_learning_run": "2026-12-23T21:39:59+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 384874,
-          "last_seen": "2026-12-23T21:38:59+01:00",
+          "seen": 384896,
+          "last_seen": "2026-12-23T21:39:59+01:00",
           "last_title": "Tomc: Demokracija, pravna država in svoboda medijev pod aktualno vlado propadajo - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 574346,
+          "published": 574371,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,7 +655,7 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 23,
+      "current_source_count": 22,
       "example_titles": {
         "news.google.com": [
           "Evropska poslanka Romana Tomc v Bruslju predstavila resnično dogajanje na RTV Slovenija - Najdi.si novice",
@@ -667,15 +667,6 @@
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261223-192507.json",
-      "category": "gourmet",
-      "errors": [
-        "prekratek",
-        "manjka_fotografija"
-      ],
-      "title": "To je najbolj vesela ulica na Balkanu, na njej radi jedo in popivajo tudi številni Slovenci - Metropolitan.si"
-    },
     {
       "file": "fallback-failed-20261223-192619.json",
       "category": "kolesarstvo",
@@ -750,6 +741,15 @@
     },
     {
       "file": "fallback-failed-20261223-212402.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
+    },
+    {
+      "file": "fallback-failed-20261223-213839.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
