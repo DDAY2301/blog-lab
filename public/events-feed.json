@@ -1,14 +1,15 @@
 {
-  "updatedAt": "2026-12-23T12:37:33+01:00",
-  "status": "fresh",
+  "updatedAt": "2026-12-23T20:07:23+01:00",
+  "status": "partial",
   "sourcesChecked": [
-    "Visit Ljubljana",
     "Kino Šiška",
     "Gala Hala",
     "Klub K4",
     "Cirkus Klub"
   ],
-  "sourcesFailed": [],
+  "sourcesFailed": [
+    "Visit Ljubljana: TimeoutError"
+  ],
   "items": [
     {
       "title": "Med naravo in kulturo",
@@ -378,6 +379,16 @@
       "id": "event-12-bo-i-ne-karabruke"
     },
     {
+      "title": "Techno Oldies Goldies | K4",
+      "url": "https://www.klub-k4.si/",
+      "source": "Klub K4",
+      "type": "Club · elektronika",
+      "place": "Klub K4 · Ljubljana",
+      "startAt": "2026-12-25T23:00:00+01:00",
+      "endAt": "",
+      "id": "event-35-techno-oldies-goldies-k4"
+    },
+    {
       "title": "Sprevodi Dedka Mraza",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/sprevodi-dedka-mraza",
       "source": "Visit Ljubljana",
@@ -416,6 +427,16 @@
       "startAt": "2026-12-26T22:00:00+01:00",
       "endAt": "",
       "id": "event-11-tetkine-zimske-radosti"
+    },
+    {
+      "title": "Luckison Domačka w/ Ian F, Tim Kern, Tzena",
+      "url": "https://www.klub-k4.si/",
+      "source": "Klub K4",
+      "type": "Club · elektronika",
+      "place": "Klub K4 · Ljubljana",
+      "startAt": "2026-12-26T23:00:00+01:00",
+      "endAt": "",
+      "id": "event-40-luckison-doma-ka-w-ian-f-tim-kern-tzena"
     },
     {
       "title": "Nedeljski bolšji sejem na Letališki",
