@@ -1,0 +1,20 @@
+{
+  "category": "gourmet",
+  "errors": [
+    "prekratek",
+    "manjka_fotografija"
+  ],
+  "article": {
+    "title": "Najbolj vesela ulica na Balkanu",
+    "excerpt": "Številni Slovenci radi jedo in popivajo na tej ulici.",
+    "seoDescription": "Najbolj vesela ulica na Balkanu",
+    "content": "Na balkanskem prostoru je mnogo lepih mest, vendar je ena od njih posebnega značaja. To je najbolj vesela ulica na Balkanu, ki jo častijo Slovenci. Na tej ulici se lahko znajdete v središču mesta, kjer se lahko okrepite z lokalno jedjo in popitejo z lokalnim pijačem.\n\nLokacija: \n\nTa ulica se nahaja v središču mesta, blizu mestne tržnice. Dostop je lahko zaradi svoje lokacije.\n\nPraktične informacije:\n\n- Lokacija: središče mesta\n- Dostop: lahko zaradi lokacije\n- Sezonski kontekst: celoletno\n- Aktualne omejitve: ni\n- Varstvo: potrebujete posebno varnost\n- Vremenske razmere: celoletno\n\nLokalni kontekst:\n\nTa ulica je zelo znana lokalna znamenitost, ki jo častijo Slovenci. Je ena od najbolj veselih ulic na Balkanu.\n\nOdgovorni nasvet:\n\nPred obiskom ta ulice preverite dostopnost in varnost. Tudi vplivi na okolico so pomembni.\n\nPodrobnejše informacije:\n\n- Lokacija: središče mesta\n- Dostop: lahko zaradi lokacije\n- Sezonski kontekst: celoletno\n- Aktualne omejitve: ni\n- Varstvo: potrebujete posebno varnost\n- Vremenske razmere: celoletno\n\nKategorija: gourmet.\n\nVIRI:\n\n[{'source_name':'Metropolitan.si','category':'gourmet','title':'To je najbolj vesela ulica na Balkanu, na njej radi jedo in popivajo tudi številni Slovenci - Metropolitan.si','url':'https://news.google.com/rss/articles/CBMijAFBVV95cUxQYm40d0xrVW5WV3dpajhLeVI4bGpIVV91OUI5WmJ3MXkyNlZDS21CdWJiSmlYU0JqUlNvNFhHc3RpaHBTYU5DM1VSaWZwV3A4UEMxZkFDc05XeDRxTzl0OXAxUXkya0dodWZ5ZlU0Tlh1d2w1VW14S0RNMXpBV0R2aE5CcGljeF8tYUxacg?oc=5','summary':'To je najbolj vesela ulica na Balkanu, na njej radi jedo in popivajo tudi številni Slovenci Metropolitan.si','published':'Wed, 11 Mar 2026 07:00:00 GMT','image_url':'','video_url':'','hash':'fbfe62e7ce206d76a753106746f155b039eb07884287d00ce233ad508725ae0a','provider':'google-news-si'}]\n\nHeroImage: null,\nGallery: [],\nVideo: null,\nSources: [{'label': 'Metropolitan.si', 'url': 'https://news.google.com/rss/articles/CBMijAFBVV95cUxQYm40d0xrVW5WV3dpajhLeVI4bGpIVV91OUI5WmJ3MXkyNlZDS21CdWJiSmlYU0JqUlNvNFhHc3RpaHBTYU5DM1VSaWZwV3A4UEMxZkFDc05XeDRxTzl0OXAxUXkya0dodWZ5ZlU0Tlh1d2w1VW14S0RNMXpBV0R2aE5CcGljeF8tYUxacg?oc=5'}]",
+    "fallback": false,
+    "category": "Gourmet",
+    "gallery": [],
+    "heroImage": null,
+    "visualTemplate": "fieldnote",
+    "templateLabel": "Field Note",
+    "id": "najbolj-vesela-ulica-na-balkanu-d685d3ec"
+  }
+}
