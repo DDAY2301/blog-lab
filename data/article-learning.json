@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-23T13:08:54+01:00",
-  "loop_count": 17690,
+  "updated_at": "2026-12-23T13:10:03+01:00",
+  "loop_count": 17691,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-23T13:08:34+01:00",
+      "last_learning_run": "2026-12-23T13:09:43+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 227184,
-          "last_seen": "2026-12-23T13:08:34+01:00",
+          "seen": 227192,
+          "last_seen": "2026-12-23T13:09:43+01:00",
           "last_title": "Janja Garnbret do vrha v Kopru! Slovenska šampionka brez težav skozi kvalifikacije (VIDEO in FOTO) - OBALAplus",
           "last_provider": "google-news-si",
-          "published": 1106874,
+          "published": 1106938,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-23T13:08:44+01:00",
+      "last_learning_run": "2026-12-23T13:09:53+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 342705,
-          "last_seen": "2026-12-23T13:08:44+01:00",
+          "seen": 342726,
+          "last_seen": "2026-12-23T13:09:53+01:00",
           "last_title": "Zunanji minister Kajzer: Zunanja politika ni privatna politika predsednika vlade - Večer",
           "last_provider": "google-news-si",
-          "published": 1210524,
+          "published": 1210594,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-23T13:08:54+01:00",
+      "last_learning_run": "2026-12-23T13:10:03+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 383265,
-          "last_seen": "2026-12-23T13:08:54+01:00",
+          "seen": 383289,
+          "last_seen": "2026-12-23T13:10:03+01:00",
           "last_title": "Tomc: Demokracija, pravna država in svoboda medijev pod aktualno vlado propadajo - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 572571,
+          "published": 572596,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -667,14 +667,6 @@
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261223-111000.json",
-      "category": "dediscina",
-      "errors": [
-        "manjka_fotografija"
-      ],
-      "title": "Kmalu se začenja izobraževanje za lokalne turistične vodnike po Velikih Laščah in gradu Turjak - Dolenjskainfo.com"
-    },
     {
       "file": "fallback-failed-20261223-111054.json",
       "category": "kolesarstvo",
@@ -749,6 +741,15 @@
     },
     {
       "file": "fallback-failed-20261223-125410.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
+    },
+    {
+      "file": "fallback-failed-20261223-130856.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
