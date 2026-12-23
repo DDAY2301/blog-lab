@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-23T19:09:58+01:00",
-  "loop_count": 17742,
+  "updated_at": "2026-12-23T19:26:14+01:00",
+  "loop_count": 17743,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-23T19:09:34+01:00",
+      "last_learning_run": "2026-12-23T19:25:54+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 227609,
-          "last_seen": "2026-12-23T19:09:34+01:00",
-          "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
+          "seen": 227618,
+          "last_seen": "2026-12-23T19:25:54+01:00",
+          "last_title": "Danes praznuje slovenski šport: Zakaj je prav 23. september postal njegov dan? - telegraf.si",
           "last_provider": "google-news-si",
-          "published": 1110202,
+          "published": 1110266,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,7 +227,7 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 8,
+      "current_source_count": 9,
       "example_titles": {
         "news.google.com": [
           "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-23T19:09:45+01:00",
+      "last_learning_run": "2026-12-23T19:26:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 343722,
-          "last_seen": "2026-12-23T19:09:45+01:00",
+          "seen": 343741,
+          "last_seen": "2026-12-23T19:26:04+01:00",
           "last_title": "Zunanji minister Kajzer: Zunanja politika ni privatna politika predsednika vlade - Večer",
           "last_provider": "google-news-si",
-          "published": 1214164,
+          "published": 1214234,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-23T19:09:58+01:00",
+      "last_learning_run": "2026-12-23T19:26:14+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 384464,
-          "last_seen": "2026-12-23T19:09:58+01:00",
+          "seen": 384486,
+          "last_seen": "2026-12-23T19:26:14+01:00",
           "last_title": "Tomc: Demokracija, pravna država in svoboda medijev pod aktualno vlado propadajo - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 573871,
+          "published": 573896,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,7 +655,7 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 23,
+      "current_source_count": 22,
       "example_titles": {
         "news.google.com": [
           "35 let slovenske ustave: svoboda in demokracija nista samoumevni - Najdi.si novice",
@@ -667,15 +667,6 @@
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261223-172351.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
-    },
     {
       "file": "fallback-failed-20261223-173848.json",
       "category": "kolesarstvo",
@@ -758,25 +749,33 @@
       "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
     },
     {
-      "file": "agent-state",
-      "category": "kolesarstvo",
+      "file": "fallback-failed-20261223-192507.json",
+      "category": "gourmet",
       "errors": [
-        "manjka_fotografija,prekratek"
+        "prekratek",
+        "manjka_fotografija"
+      ],
+      "title": "To je najbolj vesela ulica na Balkanu, na njej radi jedo in popivajo tudi številni Slovenci - Metropolitan.si"
+    },
+    {
+      "file": "agent-state",
+      "category": "gourmet",
+      "errors": [
+        "prekratek,manjka_fotografija"
       ]
     },
     {
       "file": "agent-state",
-      "category": "kolesarstvo",
+      "category": "gourmet",
       "errors": [
-        "ponavljanje"
+        "prekratek,manjka_fotografija"
       ],
-      "slot": "2026-12-23|16:20|gore"
+      "slot": "2026-12-23|19:10|gourmet"
     }
   ],
   "failure_summary": {
     "prekratek": 20,
     "manjka_fotografija": 19,
-    "manjka_fotografija,prekratek": 1,
-    "ponavljanje": 1
+    "prekratek,manjka_fotografija": 2
   }
 }
