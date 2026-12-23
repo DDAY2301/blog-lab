@@ -1,0 +1,34 @@
+{
+  "category": "sezonsko",
+  "errors": [
+    "manjka_fotografija",
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Turistične destinacije v Sloveniji",
+    "excerpt": "Odkrijte najlepše turistične destinacije v Sloveniji.",
+    "seoDescription": "Turistične destinacije v Sloveniji",
+    "content": "Slovenija je kraj, kjer se lahko oddam in uživam v lepote narave in kulturnih znamenitosti. Od Alpe do Jadranskega morja, Slovenija je kraj, kjer se lahko znajdete v različnih okoljih in izkušnjah.\n\nLepote Slovenije so neizmerno različne. Od snežnih gora do sončnih plaž, Slovenija je kraj, kjer se lahko znajdete v različnih okoljih in izkušnjah. \n\nKljub temu, da Slovenija ni velik država, ima ona veliko različnosti. Od Alpe do Jadranskega morja, Slovenija je kraj, kjer se lahko znajdete v različnih okoljih in izkušnjah.\n\nSlovenija je kraj, kjer se lahko oddam in uživam v lepote narave in kulturnih znamenitosti. Od Alpe do Jadranskega morja, Slovenija je kraj, kjer se lahko znajdete v različnih okoljih in izkušnjah.\n\nLepote Slovenije so neizmerno različne. Od snežnih gora do sončnih plaž, Slovenija je kraj, kjer se lahko znajdete v različnih okoljih in izkušnjah.\n\nKljub temu, da Slovenija ni velik država, ima ona veliko različnosti. Od Alpe do Jadranskega morja, Slovenija je kraj, kjer se lahko znajdete v različnih okoljih in izkušnjah.\n\nSlovenija je kraj, kjer se lahko oddam in uživam v lepote narave in kulturnih znamenitosti. Od Alpe do Jadranskega morja, Slovenija je kraj, kjer se lahko znajdete v različnih okoljih in izkušnjah.",
+    "category": "Sezonsko",
+    "tags": [
+      "Slovenija",
+      "turizem"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": {
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "title": "Slovenija"
+    },
+    "sources": [
+      {
+        "label": "Slovenija.info",
+        "url": "https://www.slovenia.info/si/en/"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "fieldnote",
+    "templateLabel": "Field Note",
+    "id": "turisticne-destinacije-v-sloveniji-5c681d44"
+  }
+}
