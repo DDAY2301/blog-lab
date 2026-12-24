@@ -1,15 +1,14 @@
 {
-  "updatedAt": "2026-12-23T20:07:23+01:00",
-  "status": "partial",
+  "updatedAt": "2026-12-24T01:29:07+01:00",
+  "status": "fresh",
   "sourcesChecked": [
+    "Visit Ljubljana",
     "Kino Šiška",
     "Gala Hala",
     "Klub K4",
     "Cirkus Klub"
   ],
-  "sourcesFailed": [
-    "Visit Ljubljana: TimeoutError"
-  ],
+  "sourcesFailed": [],
   "items": [
     {
       "title": "Med naravo in kulturo",
@@ -279,16 +278,6 @@
       "id": "event-25-xii-decembrski-sejem-ilustracije"
     },
     {
-      "title": "Čarobni gozd",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/carobni-gozd",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Kongresni trg · center, Ljubljana",
-      "startAt": "2026-12-03T17:00:00+01:00",
-      "endAt": "2026-12-23T19:00:00+01:00",
-      "id": "event-26-arobni-gozd"
-    },
-    {
       "title": "Prireditve na Pogačarjevem trgu",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu",
       "source": "Visit Ljubljana",
@@ -309,36 +298,6 @@
       "id": "event-29-glasbeni-program-na-novem-trgu"
     },
     {
-      "title": "Lajnarji v starem mestnem jedru",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/lajnarji-v-starem-mestnem-jedru",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Mestno središče (vogal Trubarjeve in Prešernovega trga ter pred Filipovem dvorcem)",
-      "startAt": "2026-12-16T16:00:00+01:00",
-      "endAt": "2026-12-23T19:00:00+01:00",
-      "id": "event-31-lajnarji-v-starem-mestnem-jedru"
-    },
-    {
-      "title": "Koča dedka Mraza in babice Zime",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/koca-dedka-mraza-in-babice-zime",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Kongresni trg · center, Ljubljana",
-      "startAt": "2026-12-19T10:00:00+01:00",
-      "endAt": "2026-12-23T18:00:00+01:00",
-      "id": "event-41-ko-a-dedka-mraza-in-babice-zime"
-    },
-    {
-      "title": "Robert Icke: Zdravnica",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/robert-icke-zdravnica",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Veliki oder v SNG Drama Ljubljana, Litostrojska cesta 56, 1000 Ljubljana",
-      "startAt": "2026-12-23T19:30:00+01:00",
-      "endAt": "2026-12-23T22:05:00+01:00",
-      "id": "event-54-robert-icke-zdravnica"
-    },
-    {
       "title": "Božični koncert",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bozicni-koncert-2",
       "source": "Visit Ljubljana",
@@ -357,6 +316,16 @@
       "startAt": "2026-12-24T22:00:00+01:00",
       "endAt": "",
       "id": "event-11-bo-i-na-ex-yu-ludara"
+    },
+    {
+      "title": "Koča dedka Mraza in babice Zime",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/koca-dedka-mraza-in-babice-zime",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Kongresni trg · center, Ljubljana",
+      "startAt": "2026-12-25T10:00:00+01:00",
+      "endAt": "2026-12-30T17:00:00+01:00",
+      "id": "event-29-ko-a-dedka-mraza-in-babice-zime"
     },
     {
       "title": "Slovenia on Stage",
@@ -387,6 +356,16 @@
       "startAt": "2026-12-25T23:00:00+01:00",
       "endAt": "",
       "id": "event-35-techno-oldies-goldies-k4"
+    },
+    {
+      "title": "Lajnarji v starem mestnem jedru",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/lajnarji-v-starem-mestnem-jedru",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Mestno središče (vogal Trubarjeve in Prešernovega trga ter pred Filipovem dvorcem)",
+      "startAt": "2026-12-26T16:00:00+01:00",
+      "endAt": "2026-12-26T19:00:00+01:00",
+      "id": "event-33-lajnarji-v-starem-mestnem-jedru"
     },
     {
       "title": "Sprevodi Dedka Mraza",
