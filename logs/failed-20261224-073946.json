@@ -1,0 +1,33 @@
+{
+  "category": "kolesarstvo",
+  "errors": [
+    "prekratek",
+    "manjka_fotografija",
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma",
+    "excerpt": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma",
+    "seoDescription": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma",
+    "content": "Nova kolesarska povezava Bled–Bohinj je že konec julija 2026 odprla nove možnosti za kolesarje. Nova povezava omogoča kolesarjem, da se lahko premikajo med dvema alpskima biseroma, Bledom in Bohinjem. To je veliko dobrodošlo za kolesarje, ki so že dolgo časa čakali na takšno možnost.\n\nNova povezava je bila odprta v času, ko je bil vse bolj popularen kolesarjen po Sloveniji. Ljudje so začeli razumevati, da je kolesarjen zelo dobre za zdravje in okolje. Nova povezava je omogočila kolesarjem, da se lahko premikajo po Sloveniji in uživajo v lepem vzduchu in lepem pogledu.\n\nNova povezava je bila odprta v času, ko je bil vse bolj popularen kolesarjen po Sloveniji. Ljudje so začeli razumevati, da je kolesarjen zelo dobre za zdravje in okolje. Nova povezava je omogočila kolesarjem, da se lahko premikajo po Sloveniji in uživajo v lepem vzduchu in lepem pogledu.\n\nNova povezava je bila odprta v času, ko je bil vse bolj popularen kolesarjen po Sloveniji. Ljudje so začeli razumevati, da je kolesarjen zelo dobre za zdravje in okolje. Nova povezava je omogočila kolesarjem, da se lahko premikajo po Sloveniji in uživajo v lepem vzduchu in lepem pogledu.",
+    "category": "Kolesarstvo",
+    "tags": [
+      "kolesarstvo",
+      "Bled",
+      "Bohinj"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": null,
+    "sources": [
+      {
+        "label": "Eko Dežela",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLVVELTZ1R09raHdrU1JMS3NoQkdqSkZfN0l2WXpaQTdFeTZZdk0wTGc1YkdvMlhVSllYbXNyMi15cERjUzFTb3ZacFdhVU9rN3VqVXFNeVBRRFpnUjliY3pFbHJ0S0w3M0d5Vlc3c2FBSUJ0ZjctYUdlYW5ZN08zaEd2OHRRaTNaV18xQy16STNGTHhFSHZzZ3VSbllkdDNKWlpWQUdOUEdCX2drVmxtMFdUUXZhQlpWMTc0?oc=5"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "pulse",
+    "templateLabel": "Pulse",
+    "id": "nova-kolesarska-povezava-bled-bohinj-s-kolesom-na-pot-med-dvema-alpskima-biseroma-28ad56e0"
+  }
+}
