@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-24T10:38:56+01:00",
-  "loop_count": 17871,
+  "updated_at": "2026-12-24T10:40:26+01:00",
+  "loop_count": 17872,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-24T10:38:30+01:00",
+      "last_learning_run": "2026-12-24T10:39:53+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -139,7 +139,7 @@
           "last_seen": "2026-12-24T10:38:30+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 1118458,
+          "published": 1118522,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,15 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 7,
+      "current_source_count": 1,
       "example_titles": {
-        "news.google.com": [
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
-          "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com"
+        "us-locations.com": [
+          "FedEx in Charlotte, North Carolina"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-24T10:38:40+01:00",
+      "last_learning_run": "2026-12-24T10:40:16+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -296,7 +294,7 @@
           "last_seen": "2026-12-24T10:38:40+01:00",
           "last_title": "Petra Kerčmar s tem preusmerila pozornost nase: en mali detajl, o katerem danes govorijo vsi - Elle.si",
           "last_provider": "google-news-si",
-          "published": 1223194,
+          "published": 1223264,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +445,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 21,
-      "example_titles": {
-        "news.google.com": [
-          "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
-          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice",
-          "Golob: Slovenija potrebuje močne politike na levi sredini, da prekine z norostmi te vlade - Večer"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "aktualno": {
-      "last_learning_run": "2026-12-24T10:38:56+01:00",
+      "last_learning_run": "2026-12-24T10:40:26+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -601,12 +593,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 387291,
           "last_seen": "2026-12-24T10:38:56+01:00",
           "last_title": "Tomc: Demokracija, pravna država in svoboda medijev pod aktualno vlado propadajo - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 577096,
+          "published": 577121,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,27 +647,24 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 22,
+      "current_source_count": 5,
       "example_titles": {
-        "news.google.com": [
-          "Slovenija z devetega mesta na prvo! Premier Janša: »Danes smo spet na vrhu« - Najdi.si novice",
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+        "timeanddate.com": [
+          "Current Local Time in Phoenix, Arizona, USA",
+          "Moon Phases 2026 – Lunar Calendar for Phoenix, Arizona, USA"
+        ],
+        "thehotline.org": [
+          "National Domestic Violence Hotline",
+          "Identify Abuse"
+        ],
+        "espanol.thehotline.org": [
+          "Apoye a Otros"
         ]
       }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261224-080839.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
-    },
     {
       "file": "fallback-failed-20261224-082341.json",
       "category": "kolesarstvo",
@@ -750,6 +739,15 @@
     },
     {
       "file": "fallback-failed-20261224-102339.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
+    },
+    {
+      "file": "fallback-failed-20261224-103837.json",
       "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija",
