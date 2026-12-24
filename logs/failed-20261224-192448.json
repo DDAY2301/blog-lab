@@ -1,0 +1,35 @@
+{
+  "category": "gourmet",
+  "errors": [
+    "manjka_fotografija",
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Gostilna Pri planinskem orlu je znova odprta",
+    "excerpt": "Gostilna Pri planinskem orlu je znova odprta in ponuja primorski okus",
+    "seoDescription": "Gostilna Pri planinskem orlu je znova odprta in ponuja primorski okus",
+    "content": "Gostilna Pri planinskem orlu je znova odprta in ponuja primorski okus. Gostilna, ki se nahaja v Kamniku, je znana po svoji tradicionalni kuhinji in širokem izboru jedi. Po obnovitvi je gostilna ponudila novega okusa, ki ga je dobila iz Primorske regije. Na meniju gostilne lahko najdete različne jedi, kot so ribe, meso in zelenjava. Gostilna Pri planinskem orlu je idealna destinacija za ljubitelje hrane in tiste, ki si želijo okusiti nekaj novega.",
+    "category": "Gourmet",
+    "tags": [
+      "gostilna",
+      "pri planinskem orlu",
+      "primorski okus"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": {
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "title": "Gostilna Pri planinskem orlu je znova odprta"
+    },
+    "sources": [
+      {
+        "label": "Kamnik.info",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFg5bUI1djZaVUNOR2xodTFVaS1jTkNhcmdPbDBsdmxENlRsOGttTVJ3YlVjZUNtV214Y2pFZm9ORE1oT3VJNmxZTjdWWkNKbnZrUXF2VjJDOFJESkxRcmlWRlJ3T3BlMW1iblQ5UVJjdXJfOF9FbFhmVlVHSmhZNTJFYWFxR1RzVVI5OXZIYTFpZHZOVjF4VDBxUFRRUQ?oc=5"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "fieldnote",
+    "templateLabel": "Field Note",
+    "id": "gostilna-pri-planinskem-orlu-je-znova-odprta-ee7f845d"
+  }
+}
