@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-24T21:40:05+01:00",
-  "loop_count": 18021,
+  "updated_at": "2026-12-24T21:54:10+01:00",
+  "loop_count": 18022,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-24T21:39:42+01:00",
+      "last_learning_run": "2026-12-24T21:53:43+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 229919,
-          "last_seen": "2026-12-24T21:39:42+01:00",
-          "last_title": "Danes praznuje slovenski šport: Zakaj je prav 23. september postal njegov dan? - telegraf.si",
+          "seen": 229930,
+          "last_seen": "2026-12-24T21:53:43+01:00",
+          "last_title": "Slovenska nogometna reprezentanca danes v Stožicah proti Severni Makedoniji - Koroške Novice",
           "last_provider": "google-news-si",
-          "published": 1128058,
+          "published": 1128122,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 10,
+      "current_source_count": 11,
       "example_titles": {
         "news.google.com": [
           "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV",
-          "Pomembna zmaga Slovenije na Madžarskem: velik korak proti svetovnemu prvenstvu - 24ur.com"
+          "Slovenija bo bron lovila proti Finski, Francija po štirih nizih v finale - Delo.si",
+          "Slovenija pred ključnim obračunom s Finsko: Poraz bi močno otežil pot na SP - Šport TV"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-24T21:39:53+01:00",
+      "last_learning_run": "2026-12-24T21:53:53+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -299,11 +299,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 349292,
-          "last_seen": "2026-12-24T21:39:53+01:00",
-          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
+          "seen": 349312,
+          "last_seen": "2026-12-24T21:53:53+01:00",
+          "last_title": "Zunanji minister Kajzer: Zunanja politika ni privatna politika predsednika vlade - Večer",
           "last_provider": "google-news-si",
-          "published": 1233694,
+          "published": 1233764,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -452,12 +452,12 @@
         "news.google.com": [
           "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
           "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice",
-          "Golob: Slovenija potrebuje močne politike na levi sredini, da prekine z norostmi te vlade - Večer"
+          "Danes več kot 3000 volišč, Slovenija odloča o razvojnem zakonu - Dolenjskainfo.com"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-24T21:40:05+01:00",
+      "last_learning_run": "2026-12-24T21:54:10+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 390320,
-          "last_seen": "2026-12-24T21:40:05+01:00",
-          "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
+          "seen": 390343,
+          "last_seen": "2026-12-24T21:54:10+01:00",
+          "last_title": "To so evropske države, kjer ultrabogati zaslužijo največ; Slovenija na drugi strani lestvice - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 580846,
+          "published": 580871,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -659,8 +659,8 @@
       "example_titles": {
         "news.google.com": [
           "Evropska poslanka Romana Tomc v Bruslju predstavila resnično dogajanje na RTV Slovenija - Najdi.si novice",
-          "35 let slovenske ustave: svoboda in demokracija nista samoumevni - Najdi.si novice",
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto"
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
+          "Slovenija z devetega mesta na prvo! Premier Janša: »Danes smo spet na vrhu« - Najdi.si novice"
         ]
       }
     }
