@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-24T11:29:51+01:00",
-  "loop_count": 17889,
+  "updated_at": "2026-12-24T11:31:17+01:00",
+  "loop_count": 17890,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-24T11:29:30+01:00",
+      "last_learning_run": "2026-12-24T11:30:57+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 228766,
-          "last_seen": "2026-12-24T11:29:30+01:00",
+          "seen": 228776,
+          "last_seen": "2026-12-24T11:30:57+01:00",
           "last_title": "Slovenska nogometna reprezentanca danes v Stožicah proti Severni Makedoniji - Koroške Novice",
           "last_provider": "google-news-si",
-          "published": 1119610,
+          "published": 1119674,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-24T11:29:40+01:00",
+      "last_learning_run": "2026-12-24T11:31:07+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -292,11 +292,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 346639,
-          "last_seen": "2026-12-24T11:29:40+01:00",
+          "seen": 346660,
+          "last_seen": "2026-12-24T11:31:07+01:00",
           "last_title": "Zunanji minister Kajzer: Zunanja politika ni privatna politika predsednika vlade - Večer",
           "last_provider": "google-news-si",
-          "published": 1224454,
+          "published": 1224524,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-24T11:29:51+01:00",
+      "last_learning_run": "2026-12-24T11:31:17+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 387643,
-          "last_seen": "2026-12-24T11:29:51+01:00",
+          "seen": 387664,
+          "last_seen": "2026-12-24T11:31:17+01:00",
           "last_title": "Tomc: Demokracija, pravna država in svoboda medijev pod aktualno vlado propadajo - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 577546,
+          "published": 577571,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
