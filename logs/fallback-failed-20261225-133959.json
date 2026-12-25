@@ -1,0 +1,21 @@
+{
+  "category": "sezonsko",
+  "errors": [
+    "prekratek",
+    "manjka_fotografija"
+  ],
+  "article": {
+    "title": "MasterChef Slovenija se vrača: znano, kdaj prihaja 12. sezona - SLO24"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "lead_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSkNVVHpPcnRYLTVqUmhJc2lGcTAwRzU5VXFCU0R4d3k1SmxqenpqY3BWeHBpQUk3U0U3aWxlc3VteDZYYWczUEdHdV9YUzhQMnJOYmY1RlB4RVM2cV9id0hKWVpwaVlEbXd5NjJ2T2dzUkFCc0Vzd19KSEJjUGdCd0JR?oc=5",
+      "title": "MasterChef Slovenija se vrača: znano, kdaj prihaja 12. sezona - SLO24",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ]
+    }
+  ]
+}

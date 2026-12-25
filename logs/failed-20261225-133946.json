@@ -1,0 +1,33 @@
+{
+  "category": "sezonsko",
+  "errors": [
+    "manjka_fotografija"
+  ],
+  "article": {
+    "title": "MasterChef Slovenija se vrača: znano, kdaj prihaja 12. sezona",
+    "excerpt": "MasterChef Slovenija se vrača z novo sezono. Opozorili so že, kdaj se bo odvijala 12. sezona.",
+    "seoDescription": "MasterChef Slovenija se vrača z novo sezono. Opozorili so že, kdaj se bo odvijala 12. sezona.",
+    "content": "MasterChef Slovenija se vrača z novo sezono. Pojavilo se je že nekaj informacij o tem, kdaj se bo odvijala 12. sezona. Najbolj zanimiva informacija je, da se bo nova sezona odvijala leta 2027. To je že zelo zanimivo, saj bomo lahko videli, kako se bo odvijala nova sezona. \n\nNova sezona bo vsebovala nove igralce, nove naloge in nove izume. Bomo lahko videli, kako se bo odvijala nova sezona in kakšne nove stvari bodo pripravljene. \n\nNova sezona bo tudi vsebovala nove naloge in nove izume. Bomo lahko videli, kako se bo odvijala nova sezona in kakšne nove stvari bomo pripravljali. \n\nNova sezona bo tudi vsebovala nove igralce. Bomo lahko videli, kako se bo odvijala nova sezona in kakšne nove stvari bomo pripravljali.",
+    "category": "Sezonsko",
+    "tags": [
+      "MasterChef Slovenija",
+      "nova sezona"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": {
+      "url": "",
+      "title": ""
+    },
+    "sources": [
+      {
+        "label": "SLO24",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSkNVVHpPcnRYLTVqUmhJc2lGcTAwRzU5VXFCU0R4d3k1SmxqenpqY3BWeHBpQUk3U0U3aWxlc3VteDZYYWczUEdHdV9YUzhQMnJOYmY1RlB4RVM2cV9id0hKWVpwaVlEbXd5NjJ2T2dzUkFCc0Vzd19KSEJjUGdCd0JR?oc=5"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "afterdark",
+    "templateLabel": "After Dark",
+    "id": "masterchef-slovenija-se-vraca-znano-kdaj-prihaja-12-sezona-02578890"
+  }
+}
