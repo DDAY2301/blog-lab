@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:55:27+01:00",
+  "updatedAt": "2026-12-25T01:21:06+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -268,16 +268,6 @@
       "id": "event-24-cigli-eva-ljubljana"
     },
     {
-      "title": "XII. Decembrski sejem ilustracije",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/decembrski-sejem-ilustracije",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Vodnikova domačija · Vodnikova cesta 65, Ljubljana",
-      "startAt": "2026-12-01T00:00:00+01:00",
-      "endAt": "2026-12-24T00:00:00+01:00",
-      "id": "event-25-xii-decembrski-sejem-ilustracije"
-    },
-    {
       "title": "Prireditve na Pogačarjevem trgu",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu",
       "source": "Visit Ljubljana",
@@ -296,26 +286,6 @@
       "startAt": "2026-12-15T19:00:00+01:00",
       "endAt": "2026-12-25T21:00:00+01:00",
       "id": "event-29-glasbeni-program-na-novem-trgu"
-    },
-    {
-      "title": "Božični koncert",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bozicni-koncert-2",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Ljubljana",
-      "startAt": "2026-12-24T17:00:00+01:00",
-      "endAt": "2026-12-24T18:00:00+01:00",
-      "id": "event-55-bo-i-ni-koncert"
-    },
-    {
-      "title": "BOŽIČNA EX-YU LUDARA",
-      "url": "https://www.galahala.com/",
-      "source": "Gala Hala",
-      "type": "Koncert · Metelkova",
-      "place": "Gala Hala · AKC Metelkova",
-      "startAt": "2026-12-24T22:00:00+01:00",
-      "endAt": "",
-      "id": "event-11-bo-i-na-ex-yu-ludara"
     },
     {
       "title": "Koča dedka Mraza in babice Zime",
@@ -556,6 +526,16 @@
       "startAt": "2027-01-01T22:00:00+01:00",
       "endAt": "",
       "id": "event-56-disco-nero-prvi-prvi"
+    },
+    {
+      "title": "Plesni (SI), Nemeček (HR)",
+      "url": "https://www.galahala.com/",
+      "source": "Gala Hala",
+      "type": "Koncert · Metelkova",
+      "place": "Gala Hala · AKC Metelkova",
+      "startAt": "2027-01-08T20:00:00+01:00",
+      "endAt": "",
+      "id": "event-50-plesni-si-neme-ek-hr"
     }
   ]
 }
