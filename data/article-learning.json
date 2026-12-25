@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-25T01:24:57+01:00",
-  "loop_count": 18055,
+  "updated_at": "2026-12-25T01:39:00+01:00",
+  "loop_count": 18056,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-25T01:24:30+01:00",
+      "last_learning_run": "2026-12-25T01:38:37+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 230242,
-          "last_seen": "2026-12-25T01:24:30+01:00",
+          "seen": 230251,
+          "last_seen": "2026-12-25T01:38:37+01:00",
           "last_title": "Danes praznuje slovenski šport: Zakaj je prav 23. september postal njegov dan? - telegraf.si",
           "last_provider": "google-news-si",
-          "published": 1130234,
+          "published": 1130298,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-25T01:24:41+01:00",
+      "last_learning_run": "2026-12-25T01:38:47+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -299,11 +299,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 349995,
-          "last_seen": "2026-12-25T01:24:41+01:00",
+          "seen": 350016,
+          "last_seen": "2026-12-25T01:38:47+01:00",
           "last_title": "Zunanji minister Kajzer: Zunanja politika ni privatna politika predsednika vlade - Večer",
           "last_provider": "google-news-si",
-          "published": 1236074,
+          "published": 1236144,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-25T01:24:57+01:00",
+      "last_learning_run": "2026-12-25T01:39:00+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 391049,
-          "last_seen": "2026-12-25T01:24:57+01:00",
-          "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
+          "seen": 391070,
+          "last_seen": "2026-12-25T01:39:00+01:00",
+          "last_title": "Vreme danes: nevihte nad večjim delom Slovenije, na Primorskem tudi burja - Dnevne Novice",
           "last_provider": "google-news-si",
-          "published": 581696,
+          "published": 581721,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
