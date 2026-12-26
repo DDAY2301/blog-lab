@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-26T14:15:21+01:00",
-  "loop_count": 18398,
+  "updated_at": "2026-12-26T14:16:14+01:00",
+  "loop_count": 18399,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-26T14:15:00+01:00",
+      "last_learning_run": "2026-12-26T14:15:54+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 233233,
-          "last_seen": "2026-12-26T14:15:00+01:00",
+          "seen": 233241,
+          "last_seen": "2026-12-26T14:15:54+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 1152186,
+          "published": 1152250,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -230,14 +230,14 @@
       "current_source_count": 8,
       "example_titles": {
         "news.google.com": [
-          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
+          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
           "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-26T14:15:11+01:00",
+      "last_learning_run": "2026-12-26T14:16:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -299,11 +299,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 357244,
-          "last_seen": "2026-12-26T14:15:11+01:00",
+          "seen": 357265,
+          "last_seen": "2026-12-26T14:16:04+01:00",
           "last_title": "Zunanji minister Kajzer: Zunanja politika ni privatna politika predsednika vlade - Večer",
           "last_provider": "google-news-si",
-          "published": 1260084,
+          "published": 1260154,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-26T14:15:21+01:00",
+      "last_learning_run": "2026-12-26T14:16:14+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 398038,
-          "last_seen": "2026-12-26T14:15:21+01:00",
+          "seen": 398060,
+          "last_seen": "2026-12-26T14:16:14+01:00",
           "last_title": "Vreme danes: nevihte nad večjim delom Slovenije, na Primorskem tudi burja - Dnevne Novice",
           "last_provider": "google-news-si",
-          "published": 590271,
+          "published": 590296,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -667,15 +667,6 @@
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261226-125335.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "manjka_fotografija",
-        "prekratek"
-      ],
-      "title": "Nova kolesarska povezava Bled–Bohinj: S kolesom na pot med dvema alpskima biseroma - Eko Dežela"
-    },
     {
       "file": "fallback-failed-20261226-132349.json",
       "category": "kolesarstvo",
@@ -761,10 +752,20 @@
       "title": "Amazon.com: Bikes - Cycling: Sports & Outdoors: Mountain Bikes ..."
     },
     {
+      "file": "fallback-failed-20261226-141509.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "viri_ne_podpirajo_slovenske_rubrike",
+        "manjka_fotografija",
+        "prekratek"
+      ],
+      "title": "Slovenija - istažite prirodne lepote i kulturno nasleđe | Relax turizem d.d."
+    },
+    {
       "file": "agent-state",
       "category": "kolesarstvo",
       "errors": [
-        "manjka_fotografija,clanek_brez_slovenskega_konteksta,viri_ne_podpirajo_slovenske_rubrike"
+        "viri_ne_podpirajo_slovenske_rubrike,manjka_fotografija,prekratek"
       ]
     },
     {
@@ -779,8 +780,8 @@
   "failure_summary": {
     "manjka_fotografija": 21,
     "prekratek": 18,
-    "viri_ne_podpirajo_slovenske_rubrike": 3,
+    "viri_ne_podpirajo_slovenske_rubrike": 4,
     "clanek_brez_slovenskega_konteksta": 1,
-    "manjka_fotografija,clanek_brez_slovenskega_konteksta,viri_ne_podpirajo_slovenske_rubrike": 1
+    "viri_ne_podpirajo_slovenske_rubrike,manjka_fotografija,prekratek": 1
   }
 }
