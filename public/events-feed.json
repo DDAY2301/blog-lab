@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:11:46+01:00",
+  "updatedAt": "2026-12-27T00:45:05+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -288,16 +288,6 @@
       "id": "event-29-ko-a-dedka-mraza-in-babice-zime"
     },
     {
-      "title": "Lajnarji v starem mestnem jedru",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/lajnarji-v-starem-mestnem-jedru",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Mestno središče (vogal Trubarjeve in Prešernovega trga ter pred Filipovem dvorcem)",
-      "startAt": "2026-12-26T16:00:00+01:00",
-      "endAt": "2026-12-26T19:00:00+01:00",
-      "id": "event-33-lajnarji-v-starem-mestnem-jedru"
-    },
-    {
       "title": "Sprevodi Dedka Mraza",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/sprevodi-dedka-mraza",
       "source": "Visit Ljubljana",
@@ -308,16 +298,6 @@
       "id": "event-58-sprevodi-dedka-mraza"
     },
     {
-      "title": "Kamnik: Žive jaslice z božično zgodbo",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bozicna-zgodba-z-zivimi-jaslicami",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Pred prireditvenim šotorom nasproti Term Snovik, Snovik 7, 1219 Laze v Tuhinju",
-      "startAt": "2026-12-26T17:00:00+01:00",
-      "endAt": "2026-12-26T20:00:00+01:00",
-      "id": "event-59-kamnik-ive-jaslice-z-bo-i-no-zgodbo"
-    },
-    {
       "title": "Glasbeni program na Kongresnem trgu",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu",
       "source": "Visit Ljubljana",
@@ -326,36 +306,6 @@
       "startAt": "2026-12-26T19:00:00+01:00",
       "endAt": "2027-01-01T23:00:00+01:00",
       "id": "event-60-glasbeni-program-na-kongresnem-trgu"
-    },
-    {
-      "title": "Slovenia on Stage",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/slovenia-on-stage",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Vodnikov trg 5, 1000 Ljubljana",
-      "startAt": "2026-12-26T19:00:00+01:00",
-      "endAt": "2026-12-26T20:30:00+01:00",
-      "id": "event-30-slovenia-on-stage"
-    },
-    {
-      "title": "TETKINE ZIMSKE RADOSTI",
-      "url": "https://www.galahala.com/",
-      "source": "Gala Hala",
-      "type": "Koncert · Metelkova",
-      "place": "Gala Hala · AKC Metelkova",
-      "startAt": "2026-12-26T22:00:00+01:00",
-      "endAt": "",
-      "id": "event-11-tetkine-zimske-radosti"
-    },
-    {
-      "title": "Luckison Domačka w/ Ian F, Tim Kern, Tzena",
-      "url": "https://www.klub-k4.si/",
-      "source": "Klub K4",
-      "type": "Club · elektronika",
-      "place": "Klub K4 · Ljubljana",
-      "startAt": "2026-12-26T23:00:00+01:00",
-      "endAt": "",
-      "id": "event-40-luckison-doma-ka-w-ian-f-tim-kern-tzena"
     },
     {
       "title": "Nedeljski bolšji sejem na Letališki",
@@ -396,6 +346,16 @@
       "startAt": "2026-12-27T19:00:00+01:00",
       "endAt": "2026-12-27T21:30:00+01:00",
       "id": "event-63-bo-i-v-ljubljani-s-simfoniki-cantabile"
+    },
+    {
+      "title": "Slovenia on Stage",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/slovenia-on-stage",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Vodnikov trg 5, 1000 Ljubljana",
+      "startAt": "2026-12-27T19:00:00+01:00",
+      "endAt": "2026-12-27T20:30:00+01:00",
+      "id": "event-32-slovenia-on-stage"
     },
     {
       "title": "Kamnik: Prednovoletni koncerti in silvestrovanje",
