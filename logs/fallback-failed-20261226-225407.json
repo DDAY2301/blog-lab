@@ -1,0 +1,47 @@
+{
+  "category": "kolesarstvo",
+  "errors": [
+    "prekratek",
+    "manjka_fotografija"
+  ],
+  "article": {
+    "title": "Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles ~ - Portal24"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "lead_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVDgwcUpXWTcwTHdZQi1pZWFCdzhYR3pjank1LWJBbGZPdnZGcTY0Z2hNbUlkTjFISU5IU2JKLW1qYVRFWjNMSUFLV3BxUS0tcl9YTF9hSmNuYlNNTW9VX3VpYzZUZGFtczRDeDFpbHBwSmVnSEVTN1pHMjdLN0FEc3ZBdkg0WnYzM0VxT20wdkU2QjRWdmxFa3ljUjItUnM?oc=5",
+      "title": "Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles ~ - Portal24",
+      "errors": [
+        "prekratek"
+      ]
+    },
+    {
+      "attempt": 2,
+      "lead_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjg0TWNSZ3ZTUVJSVUxTQ0VaRHRwcmZzcFBVcFZuTTltUGl6d3gzSzF2TUd4RVdVMUZXajhQRnlEQ2FWUTBSeHBXUHNYaFh5cGVfMDctNGc3OGp4Qzk1bFpuUU1HWGVlbTVuUzBOSkI4NlJNMmczSTlxN3lzb29vaU5zcnF4M2kwdFhkSk1NM0xtdjEwSWdkSUwxWXhPX3hpVHMtNDViN3A2b2RwNWl1REZuZ01peDBCVXNkaEFZOFQ?oc=5",
+      "title": "Kolesarska rajža v Slovenskih goricah z obiskom slikovitih gradov - RTV SLO",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ]
+    },
+    {
+      "attempt": 3,
+      "lead_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbTd4a05ST3pwTzdCUXRkaU5KZ09ULWZvd2NNVFpUV05EeHZvbTA0QXBGN0Z4Qjg5ZGVJU19iR085eVk4S0FWbWZ4RlpYdjJab2JvX2Z3NWExUlppZUpBbUdoV1J4N2dtdUpNc3NVN1RiSFpMV2FGUkphRlVLanVwVnAyenU4bEdKaWdkdWwxc0JCZk9hMjg5blIzb3h2anZiVUJONHI4Q2w4OW1KU3JnX1VGNEFXRUlrYnc?oc=5",
+      "title": "Ste pripravljeni? Kmalu s kolesom od Ljubljane do Beograda - Dnevnik",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ]
+    },
+    {
+      "attempt": 4,
+      "lead_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZFRZUk82T0dBUDhjNy1pbVVMdTlKdTVKbFRGYUdGMmd3WkZGYnZUVHJpaHkySHdnS3YzbGlKWDNmS2hNNW04QkwyQjFDSWJDdWotVm13cTVGeVdMZFJkTWtFSXlBYkRtMG5rQ1U4S08yS05MeVFKdHVmSER6a21NYVUxV291VEpMT2NqbTcwRzJPMFVzUW1WUENZWXBVZ0ZXeFFNQWRKM3UzVnRuWmMtRWxjX0lCZThXQ0xzME4wUjdQa3ZQd2c?oc=5",
+      "title": "Ptujski planinci ustanavljajo odsek za turno kolesarstvo - Svet24",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ]
+    }
+  ]
+}
