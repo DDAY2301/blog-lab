@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-26T17:19:38+01:00",
-  "loop_count": 18426,
+  "updated_at": "2026-12-26T17:26:54+01:00",
+  "loop_count": 18427,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-26T17:19:09+01:00",
+      "last_learning_run": "2026-12-26T17:26:26+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 233444,
-          "last_seen": "2026-12-26T17:09:44+01:00",
+          "seen": 233452,
+          "last_seen": "2026-12-26T17:26:26+01:00",
           "last_title": "Janja Garnbret do vrha v Kopru! Slovenska šampionka brez težav skozi kvalifikacije (VIDEO in FOTO) - OBALAplus",
           "last_provider": "google-news-si",
-          "published": 1153978,
+          "published": 1154042,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,16 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 2,
+      "current_source_count": 8,
       "example_titles": {
-        "instagram.com": [
-          "Ljubljana, Slovenia on Instagram • Photos and Videos",
-          "Lake District on Instagram • Photos and Videos"
+        "news.google.com": [
+          "Pogačar osvojil prestižno priznanje, ki ga Slovenija doslej še ni imela - Sobotainfo.com",
+          "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
+          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-26T17:19:27+01:00",
+      "last_learning_run": "2026-12-26T17:26:42+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -298,11 +299,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 357813,
-          "last_seen": "2026-12-26T17:09:57+01:00",
+          "seen": 357835,
+          "last_seen": "2026-12-26T17:26:42+01:00",
           "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 1262044,
+          "published": 1262114,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -446,11 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 0,
-      "example_titles": {}
+      "current_source_count": 22,
+      "example_titles": {
+        "news.google.com": [
+          "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
+          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice",
+          "Janez Janša na obisku pri predsednici ni 'šparal jezika': Robert Golob danes kot Zoran Janković, saj misli, da ... - Metropolitan.si"
+        ]
+      }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-26T17:19:38+01:00",
+      "last_learning_run": "2026-12-26T17:26:54+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -594,12 +601,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.502,
-          "seen": 398630,
-          "last_seen": "2026-12-26T17:10:07+01:00",
+          "score": 2.506,
+          "seen": 398652,
+          "last_seen": "2026-12-26T17:26:54+01:00",
           "last_title": "To so evropske države, kjer ultrabogati zaslužijo največ; Slovenija na drugi strani lestvice - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 590971,
+          "published": 590996,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -648,11 +655,12 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 2,
+      "current_source_count": 22,
       "example_titles": {
-        "instagram.com": [
-          "Slovenia on Instagram • Photos and Videos",
-          "Ljubljana, Slovenia on Instagram • Photos and Videos"
+        "news.google.com": [
+          "Zakaj Slovenija danes praznuje? Pred 36 leti je narod sprejel zgodovinsko odločitev - Najdi.si novice",
+          "Kdo so bili možje in žene, brez katerih danes morda ne bi imeli samostojne Slovenije? - Najdi.si novice",
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto"
         ]
       }
     }
