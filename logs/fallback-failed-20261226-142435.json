@@ -1,0 +1,28 @@
+{
+  "category": "sezonsko",
+  "errors": [
+    "manjka_fotografija",
+    "prekratek"
+  ],
+  "article": {
+    "title": "hotel# # kamp# # sezona# # slovenska# # istra# # turistična# # turist# # turizem# # slovenija - Cekin.si"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "lead_url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQbmtCUTZ5SFhnUlBtdFRSTDJEbXZOSUZua0J1M3FKRFE5NHo2aW9GWlBYQjA0ZzItb2NPMmN4T3kweFUzVzlSdTI4RU44a1JDLWQzMVFMbkJMcGpNSlIyS2VTRm01R2Frc21ZQTFodG4xTkxkakx5WVZWdUJjSXB1cExUNktYbTFLMHkwbkVsN1JpX0RsTGtjSjVubWpIeWdmSnlYeUlfNDNaM2Fxb3ltTXY3X043VHhZWGNER2pnQ2ZsZTloUTZ1U0o3Ump1Y0VvX3hpY05aNEdxVmpEOFNnajZUQTZxNXJQMV96QnJuQ1FNLW5ydGpCaTVuNE0wbkpSSzRKcVgxbVFETjJ2MHdHaXZPR2w0TXVsUTRFSlpuZkRDZXpGWG9PcjR4OA?oc=5",
+      "title": "hotel# # kamp# # sezona# # slovenska# # istra# # turistična# # turist# # turizem# # slovenija - Cekin.si",
+      "errors": [
+        "manjka_fotografija"
+      ]
+    },
+    {
+      "attempt": 2,
+      "lead_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSkNVVHpPcnRYLTVqUmhJc2lGcTAwRzU5VXFCU0R4d3k1SmxqenpqY3BWeHBpQUk3U0U3aWxlc3VteDZYYWczUEdHdV9YUzhQMnJOYmY1RlB4RVM2cV9id0hKWVpwaVlEbXd5NjJ2T2dzUkFCc0Vzd19KSEJjUGdCd0JR?oc=5",
+      "title": "MasterChef Slovenija se vrača: znano, kdaj prihaja 12. sezona - SLO24",
+      "errors": [
+        "prekratek"
+      ]
+    }
+  ]
+}
