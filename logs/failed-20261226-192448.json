@@ -1,0 +1,38 @@
+{
+  "category": "gourmet",
+  "errors": [
+    "prekratek"
+  ],
+  "article": {
+    "title": "Gostilna Pri planinskem orlu je znova odprta",
+    "excerpt": "Gostilna Pri planinskem orlu v Kamniku je znova odprta in ponuja tradicionalne kamniške jedi z nekaj primorskega navdiha.",
+    "seoDescription": "Gostilna Pri planinskem orlu v Kamniku je znova odprta in ponuja tradicionalne kamniške jedi z nekaj primorskega navdiha.",
+    "content": "Gostilna Pri planinskem orlu v Kamniku je znova odprta in ponuja tradicionalne kamniške jedi z nekaj primorskega navdiha. Gostilna je znana po svojih tradicionalnih jedeh, kot so golaž, kranjska klobasa in kranjski zlikrofi. Nova ekipa je gostilno preuredila in ponuja nove jedi, kot so primorska janžičnica in kalafiorje z olivnim maslom. Gostilna Pri planinskem orlu je idealna za tiste, ki hledejajo tradicionalne kamniške jedi z nekaj primorskega navdiha. ",
+    "category": "Gourmet",
+    "tags": [
+      "Gostilna Pri planinskem orlu",
+      "Kamnik",
+      "tradicionalne jedi"
+    ],
+    "heroImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/SiroviStruklji.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Sirovi štruklji (skutini); \" cheese-\"dumplings\" \", slovenian food",
+      "caption": "Sl-Ziga · Wikimedia Commons · Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SiroviStruklji.jpg"
+    },
+    "gallery": [],
+    "video": null,
+    "sources": [
+      {
+        "label": "Kamnik.info",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFg5bUI1djZaVUNOR2xodTFVaS1jTkNhcmdPbDBsdmxENlRsOGttTVJ3YlVjZUNtV214Y2pFZm9ORE1oT3VJNmxZTjdWWkNKbnZrUXF2VjJDOFJESkxRcmlWRlJ3T3BlMW1iblQ5UVJjdXJfOF9FbFhmVlVHSmhZNTJFYWFxR1RzVVI5OXZIYTFpZHZOVjF4VDBxUFRRUQ?oc=5"
+      }
+    ],
+    "skip": false,
+    "reason": "",
+    "fallback": false,
+    "visualTemplate": "fieldnote",
+    "templateLabel": "Field Note",
+    "id": "gostilna-pri-planinskem-orlu-je-znova-odprta-ee7f845d"
+  }
+}
