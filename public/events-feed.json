@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:49:12+01:00",
+  "updatedAt": "2026-12-26T01:12:23+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -278,16 +278,6 @@
       "id": "event-27-prireditve-na-poga-arjevem-trgu"
     },
     {
-      "title": "Glasbeni program na Novem trgu",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-novem-trgu",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Novi trg, 1000 Ljubljana",
-      "startAt": "2026-12-15T19:00:00+01:00",
-      "endAt": "2026-12-25T21:00:00+01:00",
-      "id": "event-29-glasbeni-program-na-novem-trgu"
-    },
-    {
       "title": "Koča dedka Mraza in babice Zime",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/koca-dedka-mraza-in-babice-zime",
       "source": "Visit Ljubljana",
@@ -296,36 +286,6 @@
       "startAt": "2026-12-25T10:00:00+01:00",
       "endAt": "2026-12-30T17:00:00+01:00",
       "id": "event-29-ko-a-dedka-mraza-in-babice-zime"
-    },
-    {
-      "title": "Slovenia on Stage",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/slovenia-on-stage",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Vodnikov trg 5, 1000 Ljubljana",
-      "startAt": "2026-12-25T19:00:00+01:00",
-      "endAt": "2026-12-25T20:30:00+01:00",
-      "id": "event-33-slovenia-on-stage"
-    },
-    {
-      "title": "BOŽIČNE KARABRUKE",
-      "url": "https://www.galahala.com/",
-      "source": "Gala Hala",
-      "type": "Koncert · Metelkova",
-      "place": "Gala Hala · AKC Metelkova",
-      "startAt": "2026-12-25T21:00:00+01:00",
-      "endAt": "",
-      "id": "event-12-bo-i-ne-karabruke"
-    },
-    {
-      "title": "Techno Oldies Goldies | K4",
-      "url": "https://www.klub-k4.si/",
-      "source": "Klub K4",
-      "type": "Club · elektronika",
-      "place": "Klub K4 · Ljubljana",
-      "startAt": "2026-12-25T23:00:00+01:00",
-      "endAt": "",
-      "id": "event-35-techno-oldies-goldies-k4"
     },
     {
       "title": "Lajnarji v starem mestnem jedru",
@@ -366,6 +326,16 @@
       "startAt": "2026-12-26T19:00:00+01:00",
       "endAt": "2027-01-01T23:00:00+01:00",
       "id": "event-60-glasbeni-program-na-kongresnem-trgu"
+    },
+    {
+      "title": "Slovenia on Stage",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/slovenia-on-stage",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Vodnikov trg 5, 1000 Ljubljana",
+      "startAt": "2026-12-26T19:00:00+01:00",
+      "endAt": "2026-12-26T20:30:00+01:00",
+      "id": "event-30-slovenia-on-stage"
     },
     {
       "title": "TETKINE ZIMSKE RADOSTI",
