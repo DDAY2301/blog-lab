@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-28T00:40:26+01:00",
-  "loop_count": 18734,
+  "updated_at": "2026-12-28T00:47:24+01:00",
+  "loop_count": 18735,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-28T00:39:58+01:00",
+      "last_learning_run": "2026-12-28T00:46:55+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.498,
-          "seen": 236020,
-          "last_seen": "2026-12-28T00:39:58+01:00",
+          "seen": 236029,
+          "last_seen": "2026-12-28T00:46:55+01:00",
           "last_title": "(VIDEO) Domen Prevc je olimpijski prvak! \"Kot otrok o tem nisem niti sanjal\" - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 1173690,
+          "published": 1173754,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-28T00:40:16+01:00",
+      "last_learning_run": "2026-12-28T00:47:12+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -299,11 +299,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 363705,
-          "last_seen": "2026-12-28T00:40:16+01:00",
-          "last_title": "Brskali tudi po računih žene pomembnega politika: \"To je svinjarija prve vrste\" - N1 Slovenija",
-          "last_provider": "google-news-global",
-          "published": 1283604,
+          "seen": 363724,
+          "last_seen": "2026-12-28T00:47:12+01:00",
+          "last_title": "Janez Janša: V Sloveniji je štiri leta imela oblast vlada, ki ne zna šteti - Svet24",
+          "last_provider": "google-news-si",
+          "published": 1283674,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 4,
+      "current_source_count": 19,
       "example_titles": {
         "news.google.com": [
-          "Prvaki strank o davkih, zunanji politiki, zdravstvu, integriteti in povezovanju - 24ur.com",
-          "Anketa: Sedem strank čez parlamentarni prag, sestavljanje koalicije bo težavno - RTV SLO",
-          "Video: Luka Simonič iz SDM: \"Če se mi ne ukvarjamo s politiko, se politika ukvarja z nami\" - Metroplay - Metropolitan.si"
+          "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
+          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice",
+          "Janša diplomatom: Zunanjo politiko vodi vlada, samo to je uradna politika Slovenije - Siol.net"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-28T00:40:26+01:00",
+      "last_learning_run": "2026-12-28T00:47:24+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 405115,
-          "last_seen": "2026-12-28T00:40:26+01:00",
-          "last_title": "Kje v Sloveniji delujejo socialna podjetja? Nov interaktivni zemljevid - Eko Dežela",
+          "seen": 405136,
+          "last_seen": "2026-12-28T00:47:24+01:00",
+          "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
           "last_provider": "google-news-si",
-          "published": 598671,
+          "published": 598696,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,7 +655,7 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 22,
+      "current_source_count": 21,
       "example_titles": {
         "news.google.com": [
           "Pirc Musarjeva nekdanjega predsednika Socialnih demokratov - Pahorja, označila kot desnega kandidata v morebitni predsedniški tekmi | Portal",
