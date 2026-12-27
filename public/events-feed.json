@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:26:29+01:00",
+  "updatedAt": "2026-12-27T21:45:21+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -276,6 +276,16 @@
       "startAt": "2026-12-04T19:30:00+01:00",
       "endAt": "2026-12-30T22:30:00+01:00",
       "id": "event-27-prireditve-na-poga-arjevem-trgu"
+    },
+    {
+      "title": "BIO29 – 29. bienale oblikovanja",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bienale-oblikovanja",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Muzej za arhitekturo in oblikovanje (MAO) & Mala galerija BS, 1000 Ljubljana, ter Libertas stičišče kultur, 6000 Koper",
+      "startAt": "2026-12-18T00:00:00+01:00",
+      "endAt": "2027-04-04T00:00:00+02:00",
+      "id": "event-25-bio29-29-bienale-oblikovanja"
     },
     {
       "title": "Koča dedka Mraza in babice Zime",
