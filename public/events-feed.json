@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:58:11+01:00",
+  "updatedAt": "2026-12-27T16:26:29+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -416,6 +416,16 @@
       "startAt": "2026-12-31T17:00:00+01:00",
       "endAt": "2026-12-31T17:40:00+01:00",
       "id": "event-67-etrtkovi-koncerti-v-ljubljanski-stolnici"
+    },
+    {
+      "title": "Slovenka – avtorski stand-up s Salomé",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/rojstnodnevna-predstava-salome-slovenka",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Kulturno umetniško društvo Svoboda Črnuče, Dunajska cesta 367, 1000 Ljubljana",
+      "startAt": "2026-12-31T19:00:00+01:00",
+      "endAt": "2026-12-31T20:30:00+01:00",
+      "id": "event-39-slovenka-avtorski-stand-up-s-salom"
     },
     {
       "title": "DANCE THE YEAR AWAY: VHS EXTRAVAGANZA",
