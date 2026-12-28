@@ -1,0 +1,25 @@
+{
+  "category": "gore",
+  "errors": [
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Tri pokrajine na enem pohodu",
+    "excerpt": "Pot okoli gorske verige Severnih Jural sega tri evropske meje – Avstrijo, Italijo in Slovenijo.",
+    "seoDescription": "Opis pogoste stezne poti severozahodne Istre proti Gorici.",
+    "content": "# Tri dežele na istem robniku\nStegna cesta zahodno od Sežane križa reko Sočo in zavije hriba Navršica. Od tam se ruta poriva skoraj deset kilometer visoko v južne Karavanke.\nOdkoder si že videli Slovenske Gore, nazorniko Vidmarjev stolp onstran Meže, obenem pa zajete celotno Štajersko hrbetasto gričevnatost protinastemu svetu Ljubljanskega barja?\nPohodniki ta segment radi zaporedoma obrnavajo zaradi panoramske perspektive, hitrostnim limitam vlade odpada kakorkoli kompromisa glede trajanje ure:\n\"Trasa meri kar nekaj sto metrov\", \nspremljal sem starejšegapaleta ljubljenec rodu \"velikanova\"",
+    "kategooria:": "\"GORNE\"\ntags:[\n\t\"potepanj\",\n\t\"Karavanko,\"]",
+    "fallback": false,
+    "category": "Gore & traili",
+    "gallery": [],
+    "heroImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Frozen_Lake_Bled_%28156843859%29.jpeg/1920px-Frozen_Lake_Bled_%28156843859%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "500px provided description: This picture has been taken on a nice, sunny, but cold winter day. It is amazing to see lake Bled frozen! [#landscape ,#lake ,#frozen ,#mountains ,#wint",
+      "caption": "Anita · Wikimedia Commons · CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Bled_(156843859).jpeg"
+    },
+    "visualTemplate": "studio",
+    "templateLabel": "Studio",
+    "id": "tri-pokrajine-na-enem-pohodu-87e5c667"
+  }
+}
