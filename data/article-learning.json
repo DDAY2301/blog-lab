@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-28T14:55:01+01:00",
-  "loop_count": 18869,
+  "updated_at": "2026-12-28T14:56:10+01:00",
+  "loop_count": 18870,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-28T14:54:37+01:00",
+      "last_learning_run": "2026-12-28T14:55:45+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.498,
-          "seen": 237270,
-          "last_seen": "2026-12-28T14:54:37+01:00",
+          "seen": 237280,
+          "last_seen": "2026-12-28T14:55:45+01:00",
           "last_title": "(VIDEO) Domen Prevc je olimpijski prvak! \"Kot otrok o tem nisem niti sanjal\" - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 1182330,
+          "published": 1182394,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,7 +227,7 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 10,
       "example_titles": {
         "news.google.com": [
           "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-28T14:54:49+01:00",
+      "last_learning_run": "2026-12-28T14:55:58+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -299,11 +299,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 366234,
-          "last_seen": "2026-12-28T14:54:49+01:00",
-          "last_title": "Janez Janša: V Sloveniji je štiri leta imela oblast vlada, ki ne zna šteti - Svet24",
+          "seen": 366254,
+          "last_seen": "2026-12-28T14:55:58+01:00",
+          "last_title": "Zunanji minister Kajzer: Zunanja politika ni privatna politika predsednika vlade - Večer",
           "last_provider": "google-news-si",
-          "published": 1293054,
+          "published": 1293124,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 19,
+      "current_source_count": 20,
       "example_titles": {
         "news.google.com": [
-          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice",
           "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
+          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice",
           "Janša diplomatom: Zunanjo politiko vodi vlada, samo to je uradna politika Slovenije - Siol.net"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-28T14:55:01+01:00",
+      "last_learning_run": "2026-12-28T14:56:10+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 407719,
-          "last_seen": "2026-12-28T14:55:01+01:00",
+          "seen": 407739,
+          "last_seen": "2026-12-28T14:56:10+01:00",
           "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
           "last_provider": "google-news-si",
-          "published": 602046,
+          "published": 602071,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -667,15 +667,6 @@
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261228-132336.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "prekratek",
-        "manjka_fotografija"
-      ],
-      "title": "Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles ~ - Portal24"
-    },
     {
       "file": "fallback-failed-20261228-134001.json",
       "category": "kolesarstvo",
@@ -758,15 +749,24 @@
       "title": "Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles ~ - Portal24"
     },
     {
-      "file": "agent-state",
-      "category": "sezonsko",
+      "file": "fallback-failed-20261228-145458.json",
+      "category": "kolesarstvo",
       "errors": [
-        "fallback_no_fresh_evidence"
+        "prekratek",
+        "manjka_fotografija"
+      ],
+      "title": "Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles ~ - Portal24"
+    },
+    {
+      "file": "agent-state",
+      "category": "kolesarstvo",
+      "errors": [
+        "prekratek,manjka_fotografija"
       ]
     },
     {
       "file": "agent-state",
-      "category": "sezonsko",
+      "category": "kolesarstvo",
       "errors": [
         "manjka_fotografija,ponavljanje"
       ],
@@ -776,7 +776,7 @@
   "failure_summary": {
     "prekratek": 20,
     "manjka_fotografija": 20,
-    "fallback_no_fresh_evidence": 1,
+    "prekratek,manjka_fotografija": 1,
     "manjka_fotografija,ponavljanje": 1
   }
 }
