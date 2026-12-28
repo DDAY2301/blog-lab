@@ -1,0 +1,32 @@
+{
+  "category": "kolesarstvo",
+  "errors": [
+    "ponavljanje"
+  ],
+  "article": {
+    "skip": false,
+    "title": "Novi trendi v kolesarstvu: Haloze in električna kolesa",
+    "excerpt": "Haloze in električna kolesa postajajo nova trenda v kolesarstvu.",
+    "seoDescription": "Novi trendi v kolesarstvu: Haloze in električna kolesa",
+    "content": "# Novi trendi v kolesarstvu\n\nHaloze in električna kolesa postajajo nova trenda v kolesarstvu. To se kaže v novih kolesarnicah in elektrifikaciji koles.\n\n## Haloze\n\nHaloze so nova vrsta koles, ki se uporabljajo za kolesarjenje. So bolj učinkovite in lažje uporabljive kot tradicionalna kolesa. \n\n## Električna kolesa\n\nElektrična kolesa so nova vrsta koles, ki se uporabljajo za kolesarjenje. So bolj učinkovite in lažje uporabljive kot tradicionalna kolesa. \n\n## Končni odstavek\n\nNovi trendi v kolesarstvu bodo v prihodnosti še bolj prisotni. Haloze in električna kolesa bosta pomagala kolesarjem, da bodo lahko kolesarili bolj učinkovito in lažje.\n\n## Viri\n\n* [Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles ~ - Portal24](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVDgwcUpXWTcwTHdZQi1pZWFCdzhYR3pjank1LWJBbGZPdnZGcTY0Z2hNbUlkTjFISU5IU2JKLW1qYVRFWjNMSUFLV3BxUS0tcl9YTF9hSmNuYlNNTW9VX3VpYzZUZGFtczRDeDFpbHBwSmVnSEVTN1pHMjdLN0FEc3ZBdkg0WnYzM0VxT20wdkU2QjRWdmxFa3ljUjItUnM?oc=5)",
+    "category": "Kolesarstvo",
+    "tags": [
+      "kolesarstvo",
+      "haloze",
+      "električna kolesa"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": null,
+    "sources": [
+      {
+        "label": "Portal24",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVDgwcUpXWTcwTHdZQi1pZWFCdzhYR3pjank1LWJBbGZPdnZGcTY0Z2hNbUlkTjFISU5IU2JKLW1qYVRFWjNMSUFLV3BxUS0tcl9YTF9hSmNuYlNNTW9VX3VpYzZUZGFtczRDeDFpbHBwSmVnSEVTN1pHMjdLN0FEc3ZBdkg0WnYzM0VxT20wdkU2QjRWdmxFa3ljUjItUnM?oc=5"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "pulse",
+    "templateLabel": "Pulse",
+    "id": "novi-trendi-v-kolesarstvu-haloze-in-elektricna-kolesa-1c4ffdce"
+  }
+}
