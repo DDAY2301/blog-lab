@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-28T09:40:01+01:00",
-  "loop_count": 18817,
+  "updated_at": "2026-12-28T09:41:23+01:00",
+  "loop_count": 18818,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-28T09:39:31+01:00",
+      "last_learning_run": "2026-12-28T09:40:55+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -139,7 +139,7 @@
           "last_seen": "2026-12-28T09:39:31+01:00",
           "last_title": "(VIDEO) Domen Prevc je olimpijski prvak! \"Kot otrok o tem nisem niti sanjal\" - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 1179002,
+          "published": 1179066,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 10,
-      "example_titles": {
-        "news.google.com": [
-          "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
-          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "politika": {
-      "last_learning_run": "2026-12-28T09:39:43+01:00",
+      "last_learning_run": "2026-12-28T09:41:09+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -303,7 +297,7 @@
           "last_seen": "2026-12-28T09:39:43+01:00",
           "last_title": "Janez Janša: V Sloveniji je štiri leta imela oblast vlada, ki ne zna šteti - Svet24",
           "last_provider": "google-news-si",
-          "published": 1289414,
+          "published": 1289484,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +441,11 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 19,
-      "example_titles": {
-        "news.google.com": [
-          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice",
-          "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
-          "Janša diplomatom: Zunanjo politiko vodi vlada, samo to je uradna politika Slovenije - Siol.net"
-        ]
-      }
+      "current_source_count": 0,
+      "example_titles": {}
     },
     "aktualno": {
-      "last_learning_run": "2026-12-28T09:40:01+01:00",
+      "last_learning_run": "2026-12-28T09:41:23+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -601,12 +589,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 406711,
           "last_seen": "2026-12-28T09:40:01+01:00",
           "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
           "last_provider": "google-news-si",
-          "published": 600746,
+          "published": 600771,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,27 +643,19 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 20,
+      "current_source_count": 2,
       "example_titles": {
-        "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360"
+        "asana.com": [
+          "Do you have 1:1 meetings? You should [2026]"
+        ],
+        "linkedin.com": [
+          "Top Content on LinkedIn"
         ]
       }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261228-074534.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "prekratek",
-        "manjka_fotografija"
-      ],
-      "title": "Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles ~ - Portal24"
-    },
     {
       "file": "fallback-failed-20261228-075511.json",
       "category": "kolesarstvo",
@@ -750,6 +730,15 @@
     },
     {
       "file": "fallback-failed-20261228-093840.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ],
+      "title": "Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles ~ - Portal24"
+    },
+    {
+      "file": "fallback-failed-20261228-093937.json",
       "category": "kolesarstvo",
       "errors": [
         "prekratek",
