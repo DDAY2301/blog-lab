@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-28T17:39:19+01:00",
-  "loop_count": 18891,
+  "updated_at": "2026-12-28T17:40:18+01:00",
+  "loop_count": 18892,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-28T17:38:48+01:00",
+      "last_learning_run": "2026-12-28T17:39:55+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -134,12 +134,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.498,
-          "seen": 237462,
-          "last_seen": "2026-12-28T17:24:47+01:00",
+          "score": 2.502,
+          "seen": 237471,
+          "last_seen": "2026-12-28T17:39:55+01:00",
           "last_title": "(VIDEO) Domen Prevc je olimpijski prvak! \"Kot otrok o tem nisem niti sanjal\" - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 1183738,
+          "published": 1183802,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,22 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 4,
+      "current_source_count": 9,
       "example_titles": {
-        "foxnews.com": [
-          "Fox News - Breaking News Updates | Latest News Headlines | Photos & News Video"
-        ],
-        "dailywire.com": [
-          "The Daily Wire - Breaking News, Videos & Podcasts",
-          "Fox News Pulls The Plug As Trump’s Media Ban Takes Unexpected Turn"
-        ],
-        "bucyrustelegraphforum.com": [
-          "It Happened in Crawford County: Businessman Jeff Skinner gives back"
+        "news.google.com": [
+          "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
+          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV",
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-28T17:39:00+01:00",
+      "last_learning_run": "2026-12-28T17:40:08+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -304,11 +299,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 366632,
-          "last_seen": "2026-12-28T17:25:00+01:00",
-          "last_title": "Janez Janša: V Sloveniji je štiri leta imela oblast vlada, ki ne zna šteti - Svet24",
+          "seen": 366652,
+          "last_seen": "2026-12-28T17:40:08+01:00",
+          "last_title": "Zunanji minister Kajzer: Zunanja politika ni privatna politika predsednika vlade - Večer",
           "last_provider": "google-news-si",
-          "published": 1294594,
+          "published": 1294664,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -452,19 +447,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 3,
+      "current_source_count": 20,
       "example_titles": {
-        "xnxx.com": [
-          "Today's selection - XNXX.COM"
-        ],
-        "m-xnxx.com": [
-          "Today's selection - XNXX.COM",
-          "Today's selection - XNXX.COM"
+        "news.google.com": [
+          "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
+          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice",
+          "Janša diplomatom: Zunanjo politiko vodi vlada, samo to je uradna politika Slovenije - Siol.net"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-28T17:39:19+01:00",
+      "last_learning_run": "2026-12-28T17:40:18+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -608,12 +601,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.502,
-          "seen": 408120,
-          "last_seen": "2026-12-28T17:25:10+01:00",
+          "score": 2.506,
+          "seen": 408141,
+          "last_seen": "2026-12-28T17:40:18+01:00",
           "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
           "last_provider": "google-news-si",
-          "published": 602596,
+          "published": 602621,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -662,21 +655,18 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 0,
-      "example_titles": {}
+      "current_source_count": 21,
+      "example_titles": {
+        "news.google.com": [
+          "Karma? Štromajer, ki pred leti žalil božič, je letos ravno za božič ostal brez službe - Najdi.si novice",
+          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
+          "Kajzer: zunanjepolitična strategija mora odražati aktualno geopolitično okolje - 24ur.com"
+        ]
+      }
     }
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261228-151051.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "prekratek",
-        "manjka_fotografija"
-      ],
-      "title": "Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles ~ - Portal24"
-    },
     {
       "file": "fallback-failed-20261228-152333.json",
       "category": "kolesarstvo",
@@ -758,10 +748,19 @@
       "title": "To je občina z najlepšim in najtežjim kolesarskim krogom v Sloveniji - Slovenske novice"
     },
     {
+      "file": "fallback-failed-20261228-173856.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ],
+      "title": "Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles ~ - Portal24"
+    },
+    {
       "file": "agent-state",
       "category": "kolesarstvo",
       "errors": [
-        "manjka_fotografija,prekratek"
+        "prekratek,manjka_fotografija"
       ]
     },
     {
@@ -776,7 +775,7 @@
   "failure_summary": {
     "prekratek": 19,
     "manjka_fotografija": 19,
-    "manjka_fotografija,prekratek": 1,
+    "prekratek,manjka_fotografija": 1,
     "ponavljanje": 1
   }
 }
