@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:45:21+01:00",
+  "updatedAt": "2026-12-28T07:54:42+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -318,26 +318,6 @@
       "id": "event-60-glasbeni-program-na-kongresnem-trgu"
     },
     {
-      "title": "Nedeljski bolšji sejem na Letališki",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bolsji-sejem-letaliska",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Bolšji sejem Letališka, Letališka cesta 4, 1000 Ljubljana",
-      "startAt": "2026-12-27T04:00:00+01:00",
-      "endAt": "2026-12-27T14:00:00+01:00",
-      "id": "event-44-nedeljski-bol-ji-sejem-na-letali-ki"
-    },
-    {
-      "title": "Nedeljski bolšji trg",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bolsji-sejem-starin",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Kongresni trg · center, Ljubljana",
-      "startAt": "2026-12-27T08:00:00+01:00",
-      "endAt": "2026-12-27T15:00:00+01:00",
-      "id": "event-45-nedeljski-bol-ji-trg"
-    },
-    {
       "title": "Ana Mraz s prijatelji",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/ana-mraz-s-prijatelji",
       "source": "Visit Ljubljana",
@@ -346,26 +326,6 @@
       "startAt": "2026-12-27T10:00:00+01:00",
       "endAt": "2026-12-29T19:30:00+01:00",
       "id": "event-62-ana-mraz-s-prijatelji"
-    },
-    {
-      "title": "Božič v Ljubljani s simfoniki Cantabile",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bozic-v-ljubljani",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Grand Hotel Union Eurostars · Miklošičeva cesta 1, Ljubljana",
-      "startAt": "2026-12-27T19:00:00+01:00",
-      "endAt": "2026-12-27T21:30:00+01:00",
-      "id": "event-63-bo-i-v-ljubljani-s-simfoniki-cantabile"
-    },
-    {
-      "title": "Slovenia on Stage",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/slovenia-on-stage",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Vodnikov trg 5, 1000 Ljubljana",
-      "startAt": "2026-12-27T19:00:00+01:00",
-      "endAt": "2026-12-27T20:30:00+01:00",
-      "id": "event-32-slovenia-on-stage"
     },
     {
       "title": "Kamnik: Prednovoletni koncerti in silvestrovanje",
