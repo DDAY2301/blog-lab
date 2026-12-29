@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-29T22:55:16+01:00",
-  "loop_count": 19140,
+  "updated_at": "2026-12-29T23:09:04+01:00",
+  "loop_count": 19141,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-29T22:54:50+01:00",
+      "last_learning_run": "2026-12-29T23:08:43+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 239761,
-          "last_seen": "2026-12-29T22:54:50+01:00",
+          "seen": 239770,
+          "last_seen": "2026-12-29T23:08:43+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 1199674,
+          "published": 1199738,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -230,14 +230,14 @@
       "current_source_count": 9,
       "example_titles": {
         "news.google.com": [
-          "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
           "Slovenija z noro zmago, srčna in pogumna piše zgodovino, jutri za polfinale - Ekipa",
+          "Slovenija za Euro 2028 proti eni izmed evropskih velesil, Islandiji in Bolgariji - Siol.net",
           "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-29T22:55:06+01:00",
+      "last_learning_run": "2026-12-29T23:08:53+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -299,11 +299,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 371405,
-          "last_seen": "2026-12-29T22:55:06+01:00",
+          "seen": 371425,
+          "last_seen": "2026-12-29T23:08:53+01:00",
           "last_title": "Trgovinska politika EU pred težko usmeritvijo v Azijo, kakšna bo vloga Slovenije - Delo.si",
           "last_provider": "google-news-si",
-          "published": 1312024,
+          "published": 1312094,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-29T22:55:16+01:00",
+      "last_learning_run": "2026-12-29T23:09:04+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 412940,
-          "last_seen": "2026-12-29T22:55:16+01:00",
-          "last_title": "To so evropske države, kjer ultrabogati zaslužijo največ; Slovenija na drugi strani lestvice - Dnevnik",
+          "seen": 412961,
+          "last_seen": "2026-12-29T23:09:04+01:00",
+          "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
           "last_provider": "google-news-si",
-          "published": 608821,
+          "published": 608846,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
