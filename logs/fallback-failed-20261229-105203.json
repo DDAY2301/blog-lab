@@ -1,0 +1,27 @@
+{
+  "category": "dediscina",
+  "errors": [
+    "manjka_fotografija"
+  ],
+  "article": {
+    "title": "Kmalu se začenja izobraževanje za lokalne turistične vodnike po Velikih Laščah in gradu Turjak - Dolenjskainfo.com"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "lead_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdllkdExuckFSMkZFbUpMMjFCR1RaLUNTaGEzbnFLYnkybUVBMWN6VTNpSC1PVWE2MnhpUnZMSzI4ZkE0aUJTUHJDRi1yLUlTSDNpbXR5RzFBTzRWQ2VnQWdoU2s4ZkkyZG1adlZvUEtRX053UjFFZmFaUFprOGFBZlBRU1ZGRlFrMmMwWWFwbnl3WnJIMEV2MGhCZXI1Y2lLZWFkSzRQN3dXTXNlMkFNX1JuakRRMzcyX1B6THJlSDhDak94SWFDdlU5dWQyUXQ3bjhNNVhR?oc=5",
+      "title": "Kmalu se začenja izobraževanje za lokalne turistične vodnike po Velikih Laščah in gradu Turjak - Dolenjskainfo.com",
+      "errors": [
+        "manjka_fotografija"
+      ]
+    },
+    {
+      "attempt": 2,
+      "lead_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUDFCNHJvQjVWWDY0MDFDMWJtZzFrVHllS3ZuVDVtNVJYcVktQmEyc0hHV3ktdUhHWl85R1JkaG9tYlBsTmx5bmI3XzhsclcyNk5RXzJzelp5R2tyYnNYS2Z0NjJRSXJXenhRVHJ2VEV0TXRPLWNoTHdOcGR5Y25KQzZ6dGdDaFRRZTN6MXNJcTRLMkpUUE1YSTEzNDcxNGRCclNlV2p6bG1EbUdsV0RVU2VqdGVoSFVDQlRSZHpJclAtU1J0c18wd192aTBFcDNs?oc=5",
+      "title": "Kozlov rob za danes in jutri: uredili ruševine nekoč najpomembnejšega gradu na Tolminskem - RTV SLO",
+      "errors": [
+        "manjka_fotografija"
+      ]
+    }
+  ]
+}
