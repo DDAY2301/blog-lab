@@ -1,0 +1,31 @@
+{
+  "category": "kolesarstvo",
+  "errors": [
+    "manjka_fotografija",
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Novi trendi v kolesarstvu: Haloze stavijo na kolesarski turizem",
+    "excerpt": "Haloze so se odločile, da bo kolesarstvo eden od glavnih trendov v turizmu v Sloveniji.",
+    "seoDescription": "Novi trendi v kolesarstvu: Haloze stavijo na kolesarski turizem",
+    "content": "Haloze so se odločile, da bo kolesarstvo eden od glavnih trendov v turizmu v Sloveniji. To pomeni, da bodo v prihodnosti nudile kolesarske poti in storitve za obiskovalce. Novi trendi v kolesarstvu so že vidni na portalu Portal24.\n\n\n### Nova kolesarnašica\n\nNova kolesarnašica, ki jo je Haloze ustanovila, bo omogočala obiskovalcem, da si lahko izberejo kolesarske poti in storitve, ki jim bodo ugodne. Nova kolesarnašica bo tudi omogočila, da bodo obiskovalci lahko rezervirali kolesarske poti in storitve na naprej.\n\n\n### Električna kolesa\n\nHaloze so tudi začele prodajati električna kolesa, ki bodo omogočala obiskovalcem, da si lahko izberejo kolesarske poti in storitve, ki jim bodo ugodne. Električna kolesa bodo tudi omogočila, da bodo obiskovalci lahko rezervirali kolesarske poti in storitve na naprej.\n\n\n### Kolesarske poti\n\nHaloze so tudi začele razvijati kolesarske poti, ki bodo omogočale obiskovalcem, da si lahko izberejo kolesarske poti in storitve, ki jim bodo ugodne. Kolesarske poti bodo tudi omogočale, da bodo obiskovalci lahko rezervirali kolesarske poti in storitve na naprej.\n\n\n### Zaključek\n\nHaloze so se odločile, da bo kolesarstvo eden od glavnih trendov v turizmu v Sloveniji. To pomeni, da bodo v prihodnosti nudile kolesarske poti in storitve za obiskovalce. Nova kolesarnašica, električna kolesa in kolesarske poti bodo omogočale obiskovalcem, da si lahko izberejo kolesarske poti in storitve, ki jim bodo ugodne. Zaključek je, da bodo Haloze v prihodnosti nudile kolesarske poti in storitve za obiskovalce.",
+    "category": "Kolesarstvo",
+    "tags": [
+      "kolesarstvo",
+      "turizem"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": null,
+    "sources": [
+      {
+        "label": "Portal24",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVDgwcUpXWTcwTHdZQi1pZWFCdzhYR3pjank1LWJBbGZPdnZGcTY0Z2hNbUlkTjFISU5IU2JKLW1qYVRFWjNMSUFLV3BxUS0tcl9YTF9hSmNuYlNNTW9VX3VpYzZUZGFtczRDeDFpbHBwSmVnSEVTN1pHMjdLN0FEc3ZBdkg0WnYzM0VxT20wdkU2QjRWdmxFa3ljUjItUnM?oc=5"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "pulse",
+    "templateLabel": "Pulse",
+    "id": "novi-trendi-v-kolesarstvu-haloze-stavijo-na-kolesarski-turizem-1c4ffdce"
+  }
+}
