@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-29T11:39:17+01:00",
-  "loop_count": 19046,
+  "updated_at": "2026-12-29T11:40:30+01:00",
+  "loop_count": 19047,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-29T11:38:51+01:00",
+      "last_learning_run": "2026-12-29T11:40:10+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -134,12 +134,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.502,
-          "seen": 238930,
-          "last_seen": "2026-12-29T11:38:51+01:00",
-          "last_title": "(VIDEO) Domen Prevc je olimpijski prvak! \"Kot otrok o tem nisem niti sanjal\" - Dnevnik",
+          "score": 2.498,
+          "seen": 238940,
+          "last_seen": "2026-12-29T11:40:10+01:00",
+          "last_title": "Slovenija za Euro 2028 proti eni izmed evropskih velesil, Islandiji in Bolgariji - Siol.net",
           "last_provider": "google-news-si",
-          "published": 1193658,
+          "published": 1193722,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,17 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 9,
+      "current_source_count": 10,
       "example_titles": {
         "news.google.com": [
           "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
           "Slovenija z noro zmago, srčna in pogumna piše zgodovino, jutri za polfinale - Ekipa",
-          "Slovenija na Madžarskem nujno potrebuje zmago: “Moramo biti samozavestni” - Šport TV"
+          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-29T11:39:04+01:00",
+      "last_learning_run": "2026-12-29T11:40:20+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -299,11 +299,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 369577,
-          "last_seen": "2026-12-29T11:39:04+01:00",
-          "last_title": "Trgovinska politika EU pred težko usmeritvijo v Azijo, kakšna bo vloga Slovenije - Delo.si",
+          "seen": 369596,
+          "last_seen": "2026-12-29T11:40:20+01:00",
+          "last_title": "Dimitrij Rupel: Slovenska zunanja politika nekoč in danes - Slovenska demokratska stranka - SDS",
           "last_provider": "google-news-si",
-          "published": 1305444,
+          "published": 1305514,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,7 +447,7 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 18,
+      "current_source_count": 19,
       "example_titles": {
         "news.google.com": [
           "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-29T11:39:17+01:00",
+      "last_learning_run": "2026-12-29T11:40:30+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 411085,
-          "last_seen": "2026-12-29T11:39:17+01:00",
+          "seen": 411104,
+          "last_seen": "2026-12-29T11:40:30+01:00",
           "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
           "last_provider": "google-news-si",
-          "published": 606471,
+          "published": 606496,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -667,15 +667,6 @@
   },
   "recent_articles": [],
   "recent_failures": [
-    {
-      "file": "fallback-failed-20261229-095340.json",
-      "category": "kolesarstvo",
-      "errors": [
-        "prekratek",
-        "manjka_fotografija"
-      ],
-      "title": "Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles ~ - Portal24"
-    },
     {
       "file": "fallback-failed-20261229-100842.json",
       "category": "kolesarstvo",
@@ -749,6 +740,15 @@
     },
     {
       "file": "fallback-failed-20261229-112358.json",
+      "category": "kolesarstvo",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ],
+      "title": "Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles ~ - Portal24"
+    },
+    {
+      "file": "fallback-failed-20261229-113847.json",
       "category": "kolesarstvo",
       "errors": [
         "prekratek",
