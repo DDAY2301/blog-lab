@@ -1,0 +1,37 @@
+{
+  "category": "sezonsko",
+  "errors": [
+    "prekratek"
+  ],
+  "article": {
+    "title": "Nova sezona serije z prekmurskim igralcem",
+    "excerpt": "Prekmurski igralec bo ponovno nastopal v novo sezono serije.",
+    "seoDescription": "Nova sezona serije z prekmurskim igralcem",
+    "content": "Nova sezona serije, v kateri bo ponovno nastopal prekmurski igralec, se vraca. Serija je bila prvič predvajana leta 2018 in je že tista kratka čas postala ena najpopularnejših televizijskih oddaj v Sloveniji. Nova sezona bo ponudila nove zaplete in avanture, ki bodo zanimale gledalce. Prekmurski igralec bo ponovno igral glavno vlogo in bo ponovno pokazal svoje umetniške sposobnosti. Nova sezona bo predvajana na TV Slovenija in bo dostopna za ogled na spletni platformi. Gledalci se lahko pripravijo na novo sezono in se pričakujejo nove zaplete in avanture. Nova sezona bo ponudila nove možnosti za igranje in bo ponovno pokazala, kako dobre so slovenski igralci. Nova sezona serije z prekmurskim igralcem bo ponovno pokazala, kako dobre so slovenske serije in kako dobre so slovenski igralci. Nova sezona bo ponovno pokazala, kako dobre so slovenske serije in kako dobre so slovenski igralci. Nova sezona bo ponovno pokazala, kako dobre so slovenske serije in kako dobre so slovenski igralci.",
+    "category": "Sezonsko",
+    "tags": [
+      "prekmurski igralec",
+      "nova sezona",
+      "serija"
+    ],
+    "heroImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Frozen_Lake_Bled_%28156843859%29.jpeg/1920px-Frozen_Lake_Bled_%28156843859%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "500px provided description: This picture has been taken on a nice, sunny, but cold winter day. It is amazing to see lake Bled frozen! [#landscape ,#lake ,#frozen ,#mountains ,#wint",
+      "caption": "Anita · Wikimedia Commons · CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Bled_(156843859).jpeg"
+    },
+    "gallery": [],
+    "video": null,
+    "sources": [
+      {
+        "label": "Svet24",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdGwxU2I1R2lqNFAtQzNncXFaclM3MEZINmpZWHZUSzg1R2hCRk9JaWh3aGRCZkJlWlRHV2tNZ2xNUWFnc01sZUZXOTdyN29Va3FQcXFDRnpPcnhCVDdmQWtxQmNiRkVyOUhjNUE1Tjh3QkFpYWRJMEZPcFlvQzlUU3FodDVMSzd1elhRWDY1YUxMdll0TlE?oc=5"
+      }
+    ],
+    "skip": false,
+    "fallback": false,
+    "visualTemplate": "fieldnote",
+    "templateLabel": "Field Note",
+    "id": "nova-sezona-serije-z-prekmurskim-igralcem-387ad167"
+  }
+}
