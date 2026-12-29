@@ -1,0 +1,38 @@
+{
+  "category": "gore",
+  "errors": [
+    "manjka_fotografija",
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Alpska potovanja: Izkušnje v treh državah",
+    "excerpt": "Pogled na Alpsko potovanje, ki se razteza skozi Avstrijo, Slovenijo in Italijo.",
+    "seoDescription": "Alpska potovanja, Avstrija, Slovenija, Italija",
+    "content": "Alpska potovanja so že dolgo popularna destinacija za ljubitelje gora in narave. Tako smo se odločili, da si ogledamo Alpsko potovanje, ki se razteza skozi tri države: Avstrijo, Slovenijo in Italijo.\n\nPotovanje se začne v Avstriji, kjer se lahko obiščemo znamenite gore, kot sta Großer Sonnblick in Grossglockner. Od tam se potovanje nadaljuje v Slovenijo, kjer lahko obiščemo lepo urejene pešpoti in pohodniške poti. Končno, potovanje se konča v Italiji, kjer lahko obiščemo znamenite mestne središča, kot je Bolzano.\n\nPotovanje je bilo zelo dobro organizirano in smo se lahko obiščali vse potrebne lokacije. Na potovanju smo se lahko naučili o zgodovini in kulture treh držav. \n\nZaključek:\n\nAlpska potovanja so zelo dobra izbira za ljubitelje gora in narave. Potovanje skozi tri države je bilo zelo dobro organizirano in smo se lahko obiščali vse potrebne lokacije. Na potovanju smo se lahko naučili o zgodovini in kulture treh držav. \n\nSpremljajte našo spletno stran za več informacij o Alpskem potovanju!",
+    "category": "Gore & traili",
+    "tags": [
+      "Alpska potovanja",
+      "Avstrija",
+      "Slovenija",
+      "Italija"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": {
+      "url": "https://example.com/alpska-potovanja-video.mp4",
+      "title": "Alpska potovanja"
+    },
+    "sources": [
+      {
+        "label": "The Guardian",
+        "url": "https://www.theguardian.com"
+      }
+    ],
+    "skip": false,
+    "reason": "",
+    "fallback": false,
+    "visualTemplate": "studio",
+    "templateLabel": "Studio",
+    "id": "alpska-potovanja-izkusnje-v-treh-drzavah-87e5c667"
+  }
+}
