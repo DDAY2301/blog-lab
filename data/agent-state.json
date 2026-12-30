@@ -7,7 +7,7 @@
   "last_output": "predsednik-republike-vrocil-drzavno-odlikovanje-zlati-red-za-zasluge-narodnemu-muzeju-slov-fbc94129",
   "last_error": "prekratek,manjka_fotografija",
   "agent_version": "3.0.0-learning-guarded-fallback",
-  "current_category": "kolesarstvo",
+  "current_category": "gore",
   "scheduled_posts_today": 0,
   "manual_posts_today": 0,
   "writer_mode": "workers_ai",
@@ -15,12 +15,13 @@
   "scheduled_slots_deferred": [
     "2026-12-30|07:35|kolesarstvo",
     "2026-12-30|10:45|dediscina",
-    "2026-12-30|13:30|sezonsko"
+    "2026-12-30|13:30|sezonsko",
+    "2026-12-30|16:20|gore"
   ],
   "last_editorial_hold": {
-    "slot": "2026-12-30|13:30|sezonsko",
-    "reason": "prekratek",
-    "at": "2026-12-30T13:40:04+01:00"
+    "slot": "2026-12-30|16:20|gore",
+    "reason": "ponavljanje",
+    "at": "2026-12-30T16:39:53+01:00"
   },
   "publisher_guardian_last_run": "2026-12-30T16:30:20+01:00",
   "publisher_guardian_last_action": {
