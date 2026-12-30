@@ -1,0 +1,36 @@
+{
+  "category": "dediscina",
+  "errors": [
+    "manjka_fotografija"
+  ],
+  "article": {
+    "title": "Slovenija: prirodne lepote in turistične znamenitosti",
+    "excerpt": "Slovenija je bivša jugoslovenska republika, ki je poznana po svojih prirodnih lepoticah in turističnih znamenitostih.",
+    "seoDescription": "Slovenija: prirodne lepote in turistične znamenitosti",
+    "content": "Slovenija je zemlja, ki je bila del Jugoslavije, a danes je samostojna država. Je znana po svojih prirodnih lepoticah, kot so gore, reke in jezera. Tudi je znana po svojih turističnih znamenitostih, kot so Ljubljana, Maribor, Celje, Kranj in Koper. Bled je na listi najlepših jezer na svetu, a Postojnska jama je na listi UNESCO-ve kulturne baštine. Slovenija je tudi znana po svoji vinogradništvu in vinu. Najveće jezero Slovenije je Bohinj, a najveći vodopad je Boka. Najstariji grad v Sloveniji je Ptuj, a največi industrijski dimnjak v Evropi se nahaja v Sloveniji in je visok 362m. Slovenci obožavajo pčele in med, a tudi festival Kurentovanje je zelo popularen. Najstarija vinova loza raste v Mariboru. Slovenija je zemlja, ki je pogodna za izlete in spa turizem. Tudi je znana po svoji naravi in termah. Ljubljana je 2016. godine dobila titulo najzelenije evropske prestonice. Slovenija je jedina evropska zemlja, ki se kombinuje Alpi, mediteranska klima, Panonska nizija in krečnjačka visoravan Kras. Putovanje v Slovenijo je pogodno za izlete i spa turizam. Ponuda za Slovenijo obuhvata izlet Maribor-Bled, Ljubljana-Postojna, terme Čatež, terme Laško. Glavni in največi grad Slovenije je Ljubljana. Veći gradovi su Maribor, Celje, Kranj in Koper. Bled je na listi najlepših jezer na svetu, a Postojnska jama je na listi UNESCO-ve kulturne baštine. Slovenija je zemlja vina in vinograda. Najveće jezero Slovenije je Bohinj. U Sloveniji ima oko 260 vodopada, a najveći je Boka. Najstariji grad v Sloveniji je Ptuj. Slovenija je zemlja, ki je pogodna za izlete in spa turizem. Tudi je znana po svoji naravi in termah. ",
+    "category": "Dediščina",
+    "tags": [
+      "Slovenija",
+      "prirodne lepote",
+      "turistične znamenitosti"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": {
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "title": "Slovenija: prirodne lepote in turistične znamenitosti"
+    },
+    "sources": [
+      {
+        "label": "Jungle Tribe",
+        "url": "https://www.jungletribe.rs/destinacije/evropa/slovenija"
+      }
+    ],
+    "skip": false,
+    "reason": "",
+    "fallback": false,
+    "visualTemplate": "fieldnote",
+    "templateLabel": "Field Note",
+    "id": "slovenija-prirodne-lepote-in-turisticne-znamenitosti-2d370c57"
+  }
+}

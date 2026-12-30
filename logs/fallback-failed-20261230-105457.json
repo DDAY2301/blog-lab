@@ -1,0 +1,45 @@
+{
+  "category": "dediscina",
+  "errors": [
+    "manjka_fotografija",
+    "viri_ne_podpirajo_slovenske_rubrike"
+  ],
+  "article": {
+    "title": "Kmalu se začenja izobraževanje za lokalne turistične vodnike po Velikih Laščah in gradu Turjak - Dolenjskainfo.com"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "lead_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdllkdExuckFSMkZFbUpMMjFCR1RaLUNTaGEzbnFLYnkybUVBMWN6VTNpSC1PVWE2MnhpUnZMSzI4ZkE0aUJTUHJDRi1yLUlTSDNpbXR5RzFBTzRWQ2VnQWdoU2s4ZkkyZG1adlZvUEtRX053UjFFZmFaUFprOGFBZlBRU1ZGRlFrMmMwWWFwbnl3WnJIMEV2MGhCZXI1Y2lLZWFkSzRQN3dXTXNlMkFNX1JuakRRMzcyX1B6THJlSDhDak94SWFDdlU5dWQyUXQ3bjhNNVhR?oc=5",
+      "title": "Kmalu se začenja izobraževanje za lokalne turistične vodnike po Velikih Laščah in gradu Turjak - Dolenjskainfo.com",
+      "errors": [
+        "manjka_fotografija"
+      ]
+    },
+    {
+      "attempt": 2,
+      "lead_url": "https://www.jungletribe.rs/destinacije/evropa/slovenija",
+      "title": "Slovenija putovanje 2027 - aranžmani i cene",
+      "errors": [
+        "manjka_fotografija"
+      ]
+    },
+    {
+      "attempt": 3,
+      "lead_url": "https://lidertravel.rs/putovanja/slovenija/",
+      "title": "Putovanje u Sloveniju 2026 | Slovenija putovanje | Lider Travel",
+      "errors": [
+        "manjka_fotografija"
+      ]
+    },
+    {
+      "attempt": 4,
+      "lead_url": "https://www.maestral.co.rs/ponude/putovanja/slovenija/",
+      "title": "Putovanja Slovenija - Ljubljana, Portorož, Bled, Slovenačke terme",
+      "errors": [
+        "manjka_fotografija",
+        "viri_ne_podpirajo_slovenske_rubrike"
+      ]
+    }
+  ]
+}
