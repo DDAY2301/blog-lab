@@ -1,0 +1,33 @@
+{
+  "category": "gourmet",
+  "errors": [
+    "prekratek"
+  ],
+  "article": {
+    "title": "Novo odprta gostilna v Kamniku",
+    "excerpt": "Gostilna Pri planinskem orlu je znova odprta in ponuja primorski okus",
+    "seoDescription": "Gostilna Pri planinskem orlu v Kamniku je znova odprta in ponuja primorski okus",
+    "content": "Gostilna Pri planinskem orlu je znova odprta v Kamniku. Ta gostilna ponuja primorski okus, ki ga lahko uživate v središču Kamnika. Gostilna je znana po svoji tradicionalni kuhini, ki jo lahko uživate v prijetni okolici. Pri planinskem orlu lahko uživate v različnih jedeh, od klasike klobasa in zelja do bolj eksotičnih jedeh, kot so primorski risotto. Gostilna je tudi znana po svoji velikosti, saj lahko gosti do 50 ljudi.",
+    "category": "Gourmet",
+    "tags": [
+      "Kamnik",
+      "gostilna",
+      "primorski okus"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": null,
+    "sources": [
+      {
+        "label": "Kamnik.info",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWFg5bUI1djZaVUNOR2xodTFVaS1jTkNhcmdPbDBsdmxENlRsOGttTVJ3YlVjZUNtV214Y2pFZm9ORE1oT3VJNmxZTjdWWkNKbnZrUXF2VjJDOFJESkxRcmlWRlJ3T3BlMW1iblQ5UVJjdXJfOF9FbFhmVlVHSmhZNTJFYWFxR1RzVVI5OXZIYTFpZHZOVjF4VDBxUFRRUQ?oc=5"
+      }
+    ],
+    "skip": false,
+    "reason": "",
+    "fallback": false,
+    "visualTemplate": "fieldnote",
+    "templateLabel": "Field Note",
+    "id": "novo-odprta-gostilna-v-kamniku-ee7f845d"
+  }
+}
