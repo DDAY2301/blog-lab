@@ -22,11 +22,11 @@
     "reason": "prekratek",
     "at": "2026-12-30T13:40:04+01:00"
   },
-  "publisher_guardian_last_run": "2026-12-30T16:08:39+01:00",
+  "publisher_guardian_last_run": "2026-12-30T16:25:42+01:00",
   "publisher_guardian_last_action": {
     "category": "kolesarstvo",
     "slot": "2026-12-30|07:35|kolesarstvo",
-    "remaining_repairs": 2
+    "remaining_repairs": 3
   },
   "schedule_counter_normalized_at": "2026-10-07T16:45:00+02:00"
 }
