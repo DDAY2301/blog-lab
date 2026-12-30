@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-30T14:09:58+01:00",
-  "loop_count": 19272,
+  "updated_at": "2026-12-30T14:24:12+01:00",
+  "loop_count": 19273,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-30T14:09:26+01:00",
+      "last_learning_run": "2026-12-30T14:23:39+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -139,7 +139,7 @@
           "last_seen": "2026-12-30T14:09:26+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 1208122,
+          "published": 1208186,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,21 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 8,
+      "current_source_count": 3,
       "example_titles": {
-        "news.google.com": [
-          "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
-          "Slovenija z noro zmago, srčna in pogumna piše zgodovino, jutri za polfinale - Ekipa",
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik"
+        "time.is": [
+          "India Standard Time - Time.is"
+        ],
+        "timeanddate.com": [
+          "Time in India"
+        ],
+        "en.true-time.com": [
+          "Current time in India"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-30T14:09:38+01:00",
+      "last_learning_run": "2026-12-30T14:23:55+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -303,7 +307,7 @@
           "last_seen": "2026-12-30T14:09:38+01:00",
           "last_title": "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
           "last_provider": "google-news-si",
-          "published": 1321264,
+          "published": 1321334,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +451,15 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 20,
+      "current_source_count": 1,
       "example_titles": {
-        "news.google.com": [
-          "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
-          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice",
-          "Janša diplomatom: Zunanjo politiko vodi vlada, samo to je uradna politika Slovenije - Siol.net"
+        "sattakingk.com": [
+          "Satta King Records of December 30, 2026 & December 29, 2026"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-30T14:09:58+01:00",
+      "last_learning_run": "2026-12-30T14:24:12+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -601,12 +603,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 415540,
           "last_seen": "2026-12-30T14:09:58+01:00",
           "last_title": "Kje v Sloveniji delujejo socialna podjetja? Nov interaktivni zemljevid - Eko Dežela",
           "last_provider": "google-news-si",
-          "published": 612121,
+          "published": 612146,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,12 +657,10 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 20,
+      "current_source_count": 1,
       "example_titles": {
-        "news.google.com": [
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto",
-          "Pavel Rupar poziva na popoldanski shod z začetkom pred RTV Slovenija, policija pripravljena - Info360",
-          "Slovenska glasbenica ostro nad aktualno oblast: \"Ne vem, ali naj temu rečem ironija, paradoks ali vzporedni svet\" - Večer"
+        "pornhub.com": [
+          "Naked Young Cunts Porn Videos | Pornhub.com"
         ]
       }
     }
