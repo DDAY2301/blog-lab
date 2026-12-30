@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:15:33+01:00",
+  "updatedAt": "2026-12-30T07:47:10+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -318,26 +318,6 @@
       "id": "event-60-glasbeni-program-na-kongresnem-trgu"
     },
     {
-      "title": "Ana Mraz s prijatelji",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/ana-mraz-s-prijatelji",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Krekov trg pred Lutkovnim gledališčem",
-      "startAt": "2026-12-27T10:00:00+01:00",
-      "endAt": "2026-12-29T19:30:00+01:00",
-      "id": "event-62-ana-mraz-s-prijatelji"
-    },
-    {
-      "title": "Kamnik: Prednovoletni koncerti in silvestrovanje",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/prednovoletni-koncerti-v-pravljicnem-kamniku",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Mestni oder, Pobočje Malega gradu, 1241 Kamnik",
-      "startAt": "2026-12-29T19:30:00+01:00",
-      "endAt": "2026-12-29T23:00:00+01:00",
-      "id": "event-30-kamnik-prednovoletni-koncerti-in-silvestrovanje"
-    },
-    {
       "title": "Sergej Prokofjev – Leo Mujić: Pepelka",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/sergej-prokofjev-leo-mujic-pepelka",
       "source": "Visit Ljubljana",
@@ -346,6 +326,16 @@
       "startAt": "2026-12-30T18:00:00+01:00",
       "endAt": "2026-12-30T19:10:00+01:00",
       "id": "event-64-sergej-prokofjev-leo-muji-pepelka"
+    },
+    {
+      "title": "Kamnik: Prednovoletni koncerti in silvestrovanje",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/prednovoletni-koncerti-v-pravljicnem-kamniku",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Mestni oder, Pobočje Malega gradu, 1241 Kamnik",
+      "startAt": "2026-12-30T18:30:00+01:00",
+      "endAt": "2026-12-30T23:00:00+01:00",
+      "id": "event-30-kamnik-prednovoletni-koncerti-in-silvestrovanje"
     },
     {
       "title": "Glasbeni program na Trgu francoske revolucije",
