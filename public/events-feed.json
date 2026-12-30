@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:16:37+01:00",
+  "updatedAt": "2026-12-30T23:15:24+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -346,6 +346,16 @@
       "startAt": "2026-12-30T19:00:00+01:00",
       "endAt": "2026-12-30T23:00:00+01:00",
       "id": "event-65-glasbeni-program-na-trgu-francoske-revolucije"
+    },
+    {
+      "title": "Sergej Prokofjev – Leo Mujić: Pepelka",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/sergej-prokofjev-leo-mujic-pepelka",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Cankarjev dom · Prešernova cesta 10, Ljubljana",
+      "startAt": "2026-12-31T12:00:00+01:00",
+      "endAt": "2026-12-31T13:10:00+01:00",
+      "id": "event-32-sergej-prokofjev-leo-muji-pepelka"
     },
     {
       "title": "Silvestrovanja na prostem",
