@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2026-12-30T09:55:11+01:00",
-  "loop_count": 19235,
+  "updated_at": "2026-12-30T10:08:58+01:00",
+  "loop_count": 19236,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2026-12-30T09:54:51+01:00",
+      "last_learning_run": "2026-12-30T10:08:36+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -135,11 +135,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 240603,
-          "last_seen": "2026-12-30T09:54:51+01:00",
+          "seen": 240612,
+          "last_seen": "2026-12-30T10:08:36+01:00",
           "last_title": "Kje gledati finale košarkarskega EP med Slovenci in Italijani? Televizijski prenos bo! - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 1205754,
+          "published": 1205818,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -237,7 +237,7 @@
       }
     },
     "politika": {
-      "last_learning_run": "2026-12-30T09:55:01+01:00",
+      "last_learning_run": "2026-12-30T10:08:46+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -299,11 +299,11 @@
         },
         "news.google.com": {
           "score": 2.502,
-          "seen": 373329,
-          "last_seen": "2026-12-30T09:55:01+01:00",
+          "seen": 373349,
+          "last_seen": "2026-12-30T10:08:46+01:00",
           "last_title": "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
           "last_provider": "google-news-si",
-          "published": 1318674,
+          "published": 1318744,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -457,7 +457,7 @@
       }
     },
     "aktualno": {
-      "last_learning_run": "2026-12-30T09:55:11+01:00",
+      "last_learning_run": "2026-12-30T10:08:58+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -602,11 +602,11 @@
         },
         "news.google.com": {
           "score": 2.506,
-          "seen": 414797,
-          "last_seen": "2026-12-30T09:55:11+01:00",
+          "seen": 414816,
+          "last_seen": "2026-12-30T10:08:58+01:00",
           "last_title": "\"Slovenija je zaradi socialistične preteklosti še danes ekonomsko šibkejša, kot bi lahko bila\" - Klub slovenskih podjetnikov",
           "last_provider": "google-news-si",
-          "published": 611196,
+          "published": 611221,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
