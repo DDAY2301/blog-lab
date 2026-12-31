@@ -1,0 +1,46 @@
+{
+  "category": "gore",
+  "errors": [
+    "vir_ni_v_podlagi",
+    "ponavljanje",
+    "viri_ne_podpirajo_slovenske_rubrike"
+  ],
+  "article": {
+    "title": "Alps Adria Round Walk",
+    "excerpt": "",
+    "seoDescription": "",
+    "content": "**Trinajstindvajset km pohoda proti treh mejam**, \nPohodniki si pogosto želijo doseči tri meje hkrati – Austrijo, Italijo in Slovenijo.\n\nMedtem ko mnogi iščejo hitra rešitve popotnim spletnim aplikacijam, nekateri gredo dlje in skušajo premagati alpsko reliefno oviro peš. Eden bolj popularnih projektov kombinira ta cilj v trajanten oklepasti pohod.",
+    "lead_paragraphs": [],
+    "hiking_details": {
+      "route_length_km": "",
+      "max_elevation_meters": "",
+      "estimated_days_hrs": ""
+    },
+    "kayaking_club_info": {
+      "name": "Club Kayaks"
+    },
+    "sailing_conditions": [
+      {
+        "location_id": {
+          "region_code": [
+            {}
+          ]
+        }
+      },
+      [],
+      []
+    ],
+    "fallback": false,
+    "category": "Gore & traili",
+    "gallery": [],
+    "heroImage": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Frozen_Lake_Bled_%28156843859%29.jpeg/1920px-Frozen_Lake_Bled_%28156843859%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "alt": "500px provided description: This picture has been taken on a nice, sunny, but cold winter day. It is amazing to see lake Bled frozen! [#landscape ,#lake ,#frozen ,#mountains ,#wint",
+      "caption": "Anita · Wikimedia Commons · CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frozen_Lake_Bled_(156843859).jpeg"
+    },
+    "visualTemplate": "studio",
+    "templateLabel": "Studio",
+    "id": "alps-adria-round-walk-87e5c667"
+  }
+}
