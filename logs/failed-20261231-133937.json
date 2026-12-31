@@ -1,0 +1,35 @@
+{
+  "category": "sezonsko",
+  "errors": [
+    "manjka_fotografija",
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Nova sezona serije s prekmurskim igralcem",
+    "excerpt": "Prekmurski igralec v glavni vlogi v novi sezoni serije",
+    "seoDescription": "Nova sezona serije s prekmurskim igralcem",
+    "content": "Nova sezona serije, v kateri ima glavno vlogo prekmurski igralec, se vraca. Serija je znana po svoji intenzivnosti in dramatičnih scenarijih. Glavni igralec, ki je rojen v Prekmurju, je že leta prej pokazal svoje sposobnosti v drugi sezoni serije. Nova sezona bo vsebovala nove igralce in nove zaplete.\n\nSerija je bila sneta v različnih lokacijah po Sloveniji, vključno z Prekmurjem. Glavni igralec je bil deležen velike podpore domačinov in je že leta prej postal simbol prekmurske kulturne identitete.\n\nNova sezona bo vsebovala nove igralce in nove zaplete, vključno z novimi liki in novimi motivi. Glavni igralec bo še enkrat pokazal svoje sposobnosti in bo vseboval nove emocionalne zmage in poraze.\n\nNova sezona serije bo vsebovala nove igralce in nove zaplete, vključno z novimi liki in novimi motivi. Glavni igralec bo še enkrat pokazal svoje sposobnosti in bo vseboval nove emocionalne zmage in poraze.",
+    "category": "Sezonsko",
+    "tags": [
+      "prekmurski igralec",
+      "nova sezona",
+      "serija"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": {
+      "url": "https://example.com/video.mp4",
+      "title": "Nova sezona serije"
+    },
+    "sources": [
+      {
+        "label": "Svet24",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdGwxU2I1R2lqNFAtQzNncXFaclM3MEZINmpZWHZUSzg1R2hCRk9JaWh3aGRCZkJlWlRHV2tNZ2xNUWFnc01sZUZXOTdyN29Va3FQcXFDRnpPcnhCVDdmQWtxQmNiRkVyOUhjNUE1Tjh3QkFpYWRJMEZPcFlvQzlUU3FodDVMSzd1elhRWDY1YUxMdll0TlE?oc=5"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "fieldnote",
+    "templateLabel": "Field Note",
+    "id": "nova-sezona-serije-s-prekmurskim-igralcem-387ad167"
+  }
+}

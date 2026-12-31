@@ -1,0 +1,21 @@
+{
+  "category": "sezonsko",
+  "errors": [
+    "prekratek",
+    "manjka_fotografija"
+  ],
+  "article": {
+    "title": "Vrača se nova sezona serije, v kateri ima glavno vlogo prekmurski igralec - Svet24"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "lead_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdGwxU2I1R2lqNFAtQzNncXFaclM3MEZINmpZWHZUSzg1R2hCRk9JaWh3aGRCZkJlWlRHV2tNZ2xNUWFnc01sZUZXOTdyN29Va3FQcXFDRnpPcnhCVDdmQWtxQmNiRkVyOUhjNUE1Tjh3QkFpYWRJMEZPcFlvQzlUU3FodDVMSzd1elhRWDY1YUxMdll0TlE?oc=5",
+      "title": "Vrača se nova sezona serije, v kateri ima glavno vlogo prekmurski igralec - Svet24",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ]
+    }
+  ]
+}
