@@ -1,0 +1,32 @@
+{
+  "category": "kolesarstvo",
+  "errors": [
+    "manjka_fotografija",
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Haloze stavijo na kolesarski turizem: Nove kolesarnice in 20 električnih koles",
+    "excerpt": "Haloze pripravljajo nove kolesarnice in elektrificirajo kolesarski turizem.",
+    "seoDescription": "Haloze pripravljajo nove kolesarnice in elektrificirajo kolesarski turizem.",
+    "content": "Haloze so že dolgo vidile potencial kolesarskega turizma v Sloveniji. Zato so pripravile nove kolesarnice, ki bodo omogočile bolj komfortno in varno kolesarjenje po naših lepih poti. Tako bodo lahko kolesarji uživali v lepem vzduchu in pogledih, brez da bi morali skrbeti za svoje vozilo.\n\nNova kolesarna v Haloze bo imela 20 električnih koles, ki bodo omogočili hitrejše in učinkovitejše kolesarjenje. Tako bodo lahko kolesarji dosegli več kilometrov brez da bi morali skrbeti za svoje vozilo.\n\nHaloze so že začele pripravljati tudi nove kolesarnice za otroče. Tako bodo lahko otroci uživali v kolesarjenju in se naučili kako varno kolesariti.\n\nNova kolesarna v Haloze bo tudi omogočila, da bodo lahko kolesarji uživali v lepem vzduchu in pogledih, brez da bi morali skrbeti za svoje vozilo.\n\nNova kolesarna v Haloze bo tudi omogočila, da bodo lahko kolesarji uživali v lepem vzduchu in pogledih, brez da bi morali skrbeti za svoje vozilo.\n\nNova kolesarna v Haloze bo tudi omogočila, da bodo lahko kolesarji uživali v lepem vzduchu in pogledih, brez da bi morali skrbeti za svoje vozilo.",
+    "category": "Kolesarstvo",
+    "tags": [
+      "kolesarstvo",
+      "turizem",
+      "Haloze"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": null,
+    "sources": [
+      {
+        "label": "Portal24",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVDgwcUpXWTcwTHdZQi1pZWFCdzhYR3pjank1LWJBbGZPdnZGcTY0Z2hNbUlkTjFISU5IU2JKLW1qYVRFWjNMSUFLV3BxUS0tcl9YTF9hSmNuYlNNTW9VX3VpYzZUZGFtczRDeDFpbHBwSmVnSEVTN1pHMjdLN0FEc3ZBdkg0WnYzM0VxT20wdkU2QjRWdmxFa3ljUjItUnM?oc=5"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "pulse",
+    "templateLabel": "Pulse",
+    "id": "haloze-stavijo-na-kolesarski-turizem-nove-kolesarnice-in-20-elektricnih-koles-1c4ffdce"
+  }
+}
