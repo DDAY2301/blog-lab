@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:15:24+01:00",
+  "updatedAt": "2026-12-31T07:46:13+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -268,16 +268,6 @@
       "id": "event-24-cigli-eva-ljubljana"
     },
     {
-      "title": "Prireditve na Pogačarjevem trgu",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-pogacarjevem-trgu",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Pogačarjev trg",
-      "startAt": "2026-12-04T19:30:00+01:00",
-      "endAt": "2026-12-30T22:30:00+01:00",
-      "id": "event-27-prireditve-na-poga-arjevem-trgu"
-    },
-    {
       "title": "BIO29 – 29. bienale oblikovanja",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/bienale-oblikovanja",
       "source": "Visit Ljubljana",
@@ -288,26 +278,6 @@
       "id": "event-25-bio29-29-bienale-oblikovanja"
     },
     {
-      "title": "Koča dedka Mraza in babice Zime",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/koca-dedka-mraza-in-babice-zime",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Kongresni trg · center, Ljubljana",
-      "startAt": "2026-12-25T10:00:00+01:00",
-      "endAt": "2026-12-30T17:00:00+01:00",
-      "id": "event-29-ko-a-dedka-mraza-in-babice-zime"
-    },
-    {
-      "title": "Sprevodi Dedka Mraza",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/sprevodi-dedka-mraza",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Breg, Čevljarski most, Mestni trg, Stritarjeva ulica, Prešernov trg, Wolfova, Kongresni trg, oder Novi trg",
-      "startAt": "2026-12-26T17:00:00+01:00",
-      "endAt": "2026-12-30T19:00:00+01:00",
-      "id": "event-58-sprevodi-dedka-mraza"
-    },
-    {
       "title": "Glasbeni program na Kongresnem trgu",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu",
       "source": "Visit Ljubljana",
@@ -316,36 +286,6 @@
       "startAt": "2026-12-26T19:00:00+01:00",
       "endAt": "2027-01-01T23:00:00+01:00",
       "id": "event-60-glasbeni-program-na-kongresnem-trgu"
-    },
-    {
-      "title": "Sergej Prokofjev – Leo Mujić: Pepelka",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/sergej-prokofjev-leo-mujic-pepelka",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Cankarjev dom · Prešernova cesta 10, Ljubljana",
-      "startAt": "2026-12-30T18:00:00+01:00",
-      "endAt": "2026-12-30T19:10:00+01:00",
-      "id": "event-64-sergej-prokofjev-leo-muji-pepelka"
-    },
-    {
-      "title": "Kamnik: Prednovoletni koncerti in silvestrovanje",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/prednovoletni-koncerti-v-pravljicnem-kamniku",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Mestni oder, Pobočje Malega gradu, 1241 Kamnik",
-      "startAt": "2026-12-30T18:30:00+01:00",
-      "endAt": "2026-12-30T23:00:00+01:00",
-      "id": "event-30-kamnik-prednovoletni-koncerti-in-silvestrovanje"
-    },
-    {
-      "title": "Glasbeni program na Trgu francoske revolucije",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-trgu-francoske-revolucije",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Trg francoske revolucije · center, Ljubljana",
-      "startAt": "2026-12-30T19:00:00+01:00",
-      "endAt": "2026-12-30T23:00:00+01:00",
-      "id": "event-65-glasbeni-program-na-trgu-francoske-revolucije"
     },
     {
       "title": "Sergej Prokofjev – Leo Mujić: Pepelka",
@@ -398,6 +338,16 @@
       "id": "event-39-slovenka-avtorski-stand-up-s-salom"
     },
     {
+      "title": "Kamnik: Prednovoletni koncerti in silvestrovanje",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/prednovoletni-koncerti-v-pravljicnem-kamniku",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Mestni oder, Pobočje Malega gradu, 1241 Kamnik",
+      "startAt": "2026-12-31T22:00:00+01:00",
+      "endAt": "2027-01-01T02:00:00+01:00",
+      "id": "event-31-kamnik-prednovoletni-koncerti-in-silvestrovanje"
+    },
+    {
       "title": "DANCE THE YEAR AWAY: VHS EXTRAVAGANZA",
       "url": "https://www.galahala.com/",
       "source": "Gala Hala",
@@ -446,6 +396,16 @@
       "startAt": "2027-01-08T20:00:00+01:00",
       "endAt": "",
       "id": "event-50-plesni-si-neme-ek-hr"
+    },
+    {
+      "title": "Lea Kaci, Xhoni Xhavari in Elena Lamnica",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/lea-kaci-xhoni-xhavari-in-elena-lamnica",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Križanke · Trg francoske revolucije 1, Ljubljana",
+      "startAt": "2027-01-14T19:00:00+01:00",
+      "endAt": "2027-01-14T21:00:00+01:00",
+      "id": "event-37-lea-kaci-xhoni-xhavari-in-elena-lamnica"
     }
   ]
 }
