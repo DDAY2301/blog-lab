@@ -1,0 +1,19 @@
+{
+  "category": "dediscina",
+  "errors": [
+    "manjka_fotografija"
+  ],
+  "article": {
+    "title": "Kmalu se začenja izobraževanje za lokalne turistične vodnike po Velikih Laščah in gradu Turjak - Dolenjskainfo.com"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "lead_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdllkdExuckFSMkZFbUpMMjFCR1RaLUNTaGEzbnFLYnkybUVBMWN6VTNpSC1PVWE2MnhpUnZMSzI4ZkE0aUJTUHJDRi1yLUlTSDNpbXR5RzFBTzRWQ2VnQWdoU2s4ZkkyZG1adlZvUEtRX053UjFFZmFaUFprOGFBZlBRU1ZGRlFrMmMwWWFwbnl3WnJIMEV2MGhCZXI1Y2lLZWFkSzRQN3dXTXNlMkFNX1JuakRRMzcyX1B6THJlSDhDak94SWFDdlU5dWQyUXQ3bjhNNVhR?oc=5",
+      "title": "Kmalu se začenja izobraževanje za lokalne turistične vodnike po Velikih Laščah in gradu Turjak - Dolenjskainfo.com",
+      "errors": [
+        "manjka_fotografija"
+      ]
+    }
+  ]
+}
