@@ -1,0 +1,29 @@
+{
+  "category": "gore",
+  "errors": [
+    "manjka_fotografija",
+    "prekratek"
+  ],
+  "article": {
+    "title": "Pohorje to Kozjak Trail, Stage 5, Trije kralji to Klopni vrh • Hiking - Outdooractive"
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "lead_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOXFIamtEcWU0NHd3eFRXc2FwMWRpX1lCU0dpUEl4VDlnVkY3YVJsNzUxTmtGLTcxdWdaVnEyZU1xNmVaWG9scEpRM1RFX01VcjNjNXhuN000SHFMZHZ4azhCWE9HeHpwYzRWRjBEN1RGY1h3T1phdGpweGVCenE2bE1Zakt5T2YtcWFYeXF2eHUzdVNpN2YxX1Vob3F1ZlZKMFhXNHhndThKRDcyMnVCM1EyYjl5QlV4ZHg1Ql9mWlo1aEk?oc=5",
+      "title": "Pohorje to Kozjak Trail, Stage 5, Trije kralji to Klopni vrh • Hiking - Outdooractive",
+      "errors": [
+        "manjka_fotografija"
+      ]
+    },
+    {
+      "attempt": 2,
+      "lead_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKOFRYNXFQdXcyU1RVYmZvLVpHS2pFc3ZnMWVuc0JHQ3A3QUNuUVEtSk9YaXY0ak4tNW9BTnU0TjhOdE5KUTJod0xFaTdCdy1Sb3RLTkRfMkhkZ011TzR4cTBSemFHTnRSMzZaM3QyNENnYXdNTG5tWmJrUQ?oc=5",
+      "title": "How to Turn a Lake Bled Weekend Into a Week on the Alpe Adria Trail - Matador Network",
+      "errors": [
+        "prekratek",
+        "manjka_fotografija"
+      ]
+    }
+  ]
+}
