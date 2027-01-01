@@ -21,11 +21,11 @@
     "reason": "manjka_fotografija,ponavljanje",
     "at": "2027-01-01T10:54:33+01:00"
   },
-  "publisher_guardian_last_run": "2027-01-01T13:23:29+01:00",
+  "publisher_guardian_last_run": "2027-01-01T13:40:30+01:00",
   "publisher_guardian_last_action": {
     "category": "kolesarstvo",
     "slot": "2027-01-01|07:35|kolesarstvo",
-    "remaining_repairs": 1
+    "remaining_repairs": 2
   },
   "schedule_counter_normalized_at": "2026-10-07T16:45:00+02:00"
 }
