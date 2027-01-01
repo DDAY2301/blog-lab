@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:30:35+01:00",
+  "updatedAt": "2027-01-01T02:27:03+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -288,56 +288,6 @@
       "id": "event-60-glasbeni-program-na-kongresnem-trgu"
     },
     {
-      "title": "Sergej Prokofjev – Leo Mujić: Pepelka",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/sergej-prokofjev-leo-mujic-pepelka",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Cankarjev dom · Prešernova cesta 10, Ljubljana",
-      "startAt": "2026-12-31T12:00:00+01:00",
-      "endAt": "2026-12-31T13:10:00+01:00",
-      "id": "event-32-sergej-prokofjev-leo-muji-pepelka"
-    },
-    {
-      "title": "Silvestrovanja na prostem",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanja-na-prostem",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Kongresni trg · center, Ljubljana",
-      "startAt": "2026-12-31T16:00:00+01:00",
-      "endAt": "2026-12-31T18:00:00+01:00",
-      "id": "event-65-silvestrovanja-na-prostem"
-    },
-    {
-      "title": "Silvestrovanje za otroke",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/silvestrovanje-za-otroke",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Kongresni trg · center, Ljubljana",
-      "startAt": "2026-12-31T16:00:00+01:00",
-      "endAt": "2026-12-31T17:10:00+01:00",
-      "id": "event-66-silvestrovanje-za-otroke"
-    },
-    {
-      "title": "Četrtkovi koncerti v ljubljanski stolnici",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/cetrtkovi-koncerti-v-ljubljanski-stolnici",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Stolnica (Cerkev sv. Nikolaja) · Dolničarjeva ulica 1, Ljubljana",
-      "startAt": "2026-12-31T17:00:00+01:00",
-      "endAt": "2026-12-31T17:40:00+01:00",
-      "id": "event-67-etrtkovi-koncerti-v-ljubljanski-stolnici"
-    },
-    {
-      "title": "Slovenka – avtorski stand-up s Salomé",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/rojstnodnevna-predstava-salome-slovenka",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Kulturno umetniško društvo Svoboda Črnuče, Dunajska cesta 367, 1000 Ljubljana",
-      "startAt": "2026-12-31T19:00:00+01:00",
-      "endAt": "2026-12-31T20:30:00+01:00",
-      "id": "event-39-slovenka-avtorski-stand-up-s-salom"
-    },
-    {
       "title": "Kamnik: Prednovoletni koncerti in silvestrovanje",
       "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/prednovoletni-koncerti-v-pravljicnem-kamniku",
       "source": "Visit Ljubljana",
@@ -346,26 +296,6 @@
       "startAt": "2026-12-31T22:00:00+01:00",
       "endAt": "2027-01-01T02:00:00+01:00",
       "id": "event-31-kamnik-prednovoletni-koncerti-in-silvestrovanje"
-    },
-    {
-      "title": "DANCE THE YEAR AWAY: VHS EXTRAVAGANZA",
-      "url": "https://www.galahala.com/",
-      "source": "Gala Hala",
-      "type": "Koncert · Metelkova",
-      "place": "Gala Hala · AKC Metelkova",
-      "startAt": "2026-12-31T23:00:00+01:00",
-      "endAt": "",
-      "id": "event-67-dance-the-year-away-vhs-extravaganza"
-    },
-    {
-      "title": "K4 X NYE RAVE",
-      "url": "https://www.klub-k4.si/",
-      "source": "Klub K4",
-      "type": "Club · elektronika",
-      "place": "Klub K4 · Ljubljana",
-      "startAt": "2026-12-31T23:00:00+01:00",
-      "endAt": "",
-      "id": "event-68-k4-x-nye-rave"
     },
     {
       "title": "Ognjemet",
@@ -388,6 +318,16 @@
       "id": "event-56-disco-nero-prvi-prvi"
     },
     {
+      "title": "Četrtkovi koncerti v ljubljanski stolnici",
+      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/cetrtkovi-koncerti-v-ljubljanski-stolnici",
+      "source": "Visit Ljubljana",
+      "type": "Dogodek",
+      "place": "Stolnica (Cerkev sv. Nikolaja) · Dolničarjeva ulica 1, Ljubljana",
+      "startAt": "2027-01-07T17:00:00+01:00",
+      "endAt": "2027-01-07T17:40:00+01:00",
+      "id": "event-29-etrtkovi-koncerti-v-ljubljanski-stolnici"
+    },
+    {
       "title": "Plesni (SI), Nemeček (HR)",
       "url": "https://www.galahala.com/",
       "source": "Gala Hala",
@@ -406,6 +346,16 @@
       "startAt": "2027-01-14T19:00:00+01:00",
       "endAt": "2027-01-14T21:00:00+01:00",
       "id": "event-37-lea-kaci-xhoni-xhavari-in-elena-lamnica"
+    },
+    {
+      "title": "GRAND PRIX: A New Lap Begins",
+      "url": "https://www.galahala.com/",
+      "source": "Gala Hala",
+      "type": "Koncert · Metelkova",
+      "place": "Gala Hala · AKC Metelkova",
+      "startAt": "2027-01-15T23:00:00+01:00",
+      "endAt": "",
+      "id": "event-32-grand-prix-a-new-lap-begins"
     }
   ]
 }
