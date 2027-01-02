@@ -1,8 +1,8 @@
 {
   "version": "1.0.0-continuous-learning",
   "mode": "continuous",
-  "updated_at": "2027-01-02T10:57:06+01:00",
-  "loop_count": 19902,
+  "updated_at": "2027-01-02T11:09:31+01:00",
+  "loop_count": 19903,
   "global_writing_rules": [
     "Naslov naj bo konkreten in naj ne obljublja več, kot viri dokazujejo.",
     "Prvi odstavek mora povedati kaj se je zgodilo, kje, kdaj in zakaj je pomembno.",
@@ -17,7 +17,7 @@
   ],
   "categories": {
     "sport": {
-      "last_learning_run": "2027-01-02T10:56:45+01:00",
+      "last_learning_run": "2027-01-02T11:08:53+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Vsak športni članek mora imeti jasno športno jedro že v naslovu ali prvem odstavku.",
@@ -139,7 +139,7 @@
           "last_seen": "2027-01-02T10:56:45+01:00",
           "last_title": "Elšebrini: Sporočilo sem poslal več državam, prva se je odzvala Slovenija - Žurnal24",
           "last_provider": "google-news-si",
-          "published": 1248442,
+          "published": 1248506,
           "last_output_id": "kaksna-tekma-kaksna-zmaga-slovenije-selektor-zelo-sem-ponosen-c89c9a1d"
         },
         "biologyinsights.com": {
@@ -227,17 +227,15 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 14,
+      "current_source_count": 1,
       "example_titles": {
-        "news.google.com": [
-          "Šturm z dvema zadetkoma zrežiral visoko zmago Slovenije in boj za elito - 24ur.com",
-          "Slovenija želi biti nova Švica, zdaj pa je Švica postala nova Slovenija. Trava, kriva je trava - Dnevnik",
-          "Slovenija z noro zmago, srčna in pogumna piše zgodovino, jutri za polfinale - Ekipa"
+        "homedepot.com": [
+          "The Home Depot"
         ]
       }
     },
     "politika": {
-      "last_learning_run": "2027-01-02T10:56:56+01:00",
+      "last_learning_run": "2027-01-02T11:09:16+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Politične članke piši nevtralno, brez priporočil, ocen kandidatov ali napovedovanja izida.",
@@ -303,7 +301,7 @@
           "last_seen": "2027-01-02T10:56:56+01:00",
           "last_title": "Janša diplomatom: Zunanjo politiko vodi vlada in samo to je uradna politika Slovenije - N1 Slovenija",
           "last_provider": "google-news-si",
-          "published": 1365364,
+          "published": 1365434,
           "last_output_id": "mijiceva-odlocitev-sprozila-plaz-odzivov-predsednica-levice-besna-dno-dna-slovenske-politi-0713d909"
         },
         "about.google": {
@@ -447,17 +445,15 @@
           "last_provider": "bing-web"
         }
       },
-      "current_source_count": 19,
+      "current_source_count": 1,
       "example_titles": {
-        "news.google.com": [
-          "Minister Kajzer: Slovenija ne spreminja svoje politike glede Palestine - N1 Slovenija",
-          "Kajzer po glasovanju v ZN zagotovil, da Slovenija ne spreminja svoje politike do Palestine - Slovenske novice",
-          "Janša diplomatom: Zunanjo politiko vodi vlada, samo to je uradna politika Slovenije - Siol.net"
+        "timedatecalc.com": [
+          "10 Days from Today – Date Calculator"
         ]
       }
     },
     "aktualno": {
-      "last_learning_run": "2027-01-02T10:57:06+01:00",
+      "last_learning_run": "2027-01-02T11:09:31+01:00",
       "learning_mode": "continuous_24h",
       "writing_rules": [
         "Aktualno mora ostati vezano na Slovenijo, lokalno dogajanje ali jasno relevantno evropsko/regionalno temo.",
@@ -601,12 +597,12 @@
           "last_provider": "bing-web"
         },
         "news.google.com": {
-          "score": 2.506,
+          "score": 2.502,
           "seen": 427071,
           "last_seen": "2027-01-02T10:57:06+01:00",
           "last_title": "Naša dežela bo danes razdeljena na srečneže na soncu in nas ostale v loncu - Dnevnik",
           "last_provider": "google-news-si",
-          "published": 627871,
+          "published": 627896,
           "last_output_id": "je-igor-e-bergant-na-tv-slovenija-namerno-zlorabil-programski-cas-za-prikrito-propagando-6a24efe3"
         },
         "account.microsoft.com": {
@@ -655,12 +651,11 @@
           "last_output_id": "nocno-zivljenje-v-ljubljani-1ae9f6e3"
         }
       },
-      "current_source_count": 20,
+      "current_source_count": 2,
       "example_titles": {
-        "news.google.com": [
-          "Posledice zavrnjenega referenduma so tu. Draži se elektrika. Kdo bo plačal več? - Najdi.si novice",
-          "Migranti v azilni center v Logatec prinesli ošpice, garje in razne bakterijske okužbe? - Najdi.si novice",
-          "140 let Kmetijske šole Grm, najstarejše v Sloveniji - Novice - Aktualno - Mestna občina Novo mesto"
+        "thesaurus.com": [
+          "HATRED Synonyms & Antonyms - 103 words | Thesaurus.com",
+          "DIVISIVENESS Synonyms & Antonyms - 76 words | Thesaurus.com"
         ]
       }
     }
