@@ -1,0 +1,35 @@
+{
+  "category": "dediscina",
+  "errors": [
+    "manjka_fotografija",
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Turistična izobraževanja na Velikih Laščah",
+    "excerpt": "Lokalni vodniki bodo naučili o zgodovini in kulturni dediščini Velikih Laščah.",
+    "seoDescription": "Turistična izobraževanja na Velikih Laščah",
+    "content": "Veliki Lašči so zelo popularna destinacija za turiste, ki se želijo seznaniti z zgodovino in kulturno dediščino tega območja. Od leta 2027 se tam bo začela izobraževanja za lokalne turistične vodnike, ki bodo naučili o zgodovini in kulturni dediščini Velikih Laščah. Izobraževanje bo trajalo tri mesece in bodo se učile o različnih aspektih zgodovine in kulture tega območja.\n\nGrad Turjak je eden najpomembnejših kulturnih spomenikov na Velikih Laščah. Grad je bil zgrajen v 16. stoletju in je bil sedež rodbine Turjak. Danes je grad v lasti občine Cerknica in je odprten za javnost. Na gradu se lahko ogledati različne eksponate, ki prikazujejo zgodovino in kulturo tega območja.\n\nVeliki Lašči so tudi dom različnim vrstam rastlin in živali. Na območju se lahko ogledati različne vrste ptic, kot so jerebičasti grabar, belorepec in modri grabar. Tudi rastline so na območju veliko različnosti, kot so leska, jelše in borove drevese.\n\nTuristi, ki se odpravljajo na Velike Lašče, lahko tudi obiščejo različne kulturne in zgodovinske znamenitosti, kot so grad Turjak, cerkev svete Trojice in muzej. Tudi lahko obiščejo različne vrste rastlin in živali, ki so na območju prisotne.\n\nV koncluziji lahko rečemo, da so Veliki Lašči zelo popularna destinacija za turiste, ki se želijo seznaniti z zgodovino in kulturno dediščino tega območja. Izobraževanja za lokalne turistične vodnike bodo pomagala, da bodo turisti bolj seznanjeni z zgodovino in kulturo tega območja.",
+    "category": "Dediščina",
+    "tags": [
+      "Veliki Lašči",
+      "grad Turjak",
+      "turistična izobraževanja"
+    ],
+    "heroImage": null,
+    "gallery": [],
+    "video": {
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "title": "Veliki Lašči"
+    },
+    "sources": [
+      {
+        "label": "Dolenjskainfo.com",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdllkdExuckFSMkZFbUpMMjFCR1RaLUNTaGEzbnFLYnkybUVBMWN6VTNpSC1PVWE2MnhpUnZMSzI4ZkE0aUJTUHJDRi1yLUlTSDNpbXR5RzFBTzRWQ2VnQWdoU2s4ZkkyZG1adlZvUEtRX053UjFFZmFaUFprOGFBZlBRU1ZGRlFrMmMwWWFwbnl3WnJIMEV2MGhCZXI1Y2lLZWFkSzRQN3dXTXNlMkFNX1JuakRRMzcyX1B6THJlSDhDak94SWFDdlU5dWQyUXQ3bjhNNVhR?oc=5"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "fieldnote",
+    "templateLabel": "Field Note",
+    "id": "turisticna-izobrazevanja-na-velikih-lascah-cfbcab56"
+  }
+}
