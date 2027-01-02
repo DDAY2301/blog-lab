@@ -1,0 +1,38 @@
+{
+  "category": "kolesarstvo",
+  "errors": [
+    "ponavljanje"
+  ],
+  "article": {
+    "title": "Novosti v kolesarstvu: Haloze stavijo na kolesarski turizem",
+    "excerpt": "Haloze zavzemajo se za kolesarski turizem in predstavljajo nove kolesarnice in električna kolesa.",
+    "seoDescription": "Novosti v kolesarstvu: Haloze stavijo na kolesarski turizem",
+    "content": "Haloze so se zavzemale za kolesarski turizem in predstavile nove kolesarnice in električna kolesa. To je veliko pomembno za kolesarje, ki želijo izkusiti novo izkušnjo na poti. Haloze so bile deležne velikih pozornosti, saj so predstavile svoje nove izdelke na kolesarskem festivalu. Na festivalu so bile prisotne tudi druge znamke, ki so predstavile svoje nove izdelke. Kolesarji so bili zelo zanimani za nove izdelke in so se že začeli kupovati. Haloze so bile zadovoljne s pozitivnim odzivom kolesarjev in so se že pripravljale na novo sezono. Nova sezona bo začela konec marca in kolesarji bodo mogli izkusiti nove izdelke na poti. Haloze so bile deležne velikih pozornosti in so se že začele pripravljati na novo sezono. Nova sezona bo začela konec marca in kolesarji bodo mogli izkusiti nove izdelke na poti. Haloze so bile deležne velikih pozornosti in so se že začele pripravljati na novo sezono. Nova sezona bo začela konec marca in kolesarji bodo mogli izkusiti nove izdelke na poti.",
+    "category": "Kolesarstvo",
+    "tags": [
+      "kolesarstvo",
+      "turizem"
+    ],
+    "heroImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/08_Slovenia_rural_landscape_-_bicycle_expedition_with_panniers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "alt": "Three male cyclists wearing helmets during a summer bicycle tour in rural Slovenia near Luže.",
+      "caption": "Marek Ślusarczyk ( Tupungato ) Photo gallery · Wikimedia Commons · CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:08_Slovenia_rural_landscape_-_bicycle_expedition_with_panniers.jpg"
+    },
+    "gallery": [],
+    "video": {
+      "url": "https://example.com/video.mp4",
+      "title": "Haloze stavijo na kolesarski turizem"
+    },
+    "sources": [
+      {
+        "label": "Portal24",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVDgwcUpXWTcwTHdZQi1pZWFCdzhYR3pjank1LWJBbGZPdnZGcTY0Z2hNbUlkTjFISU5IU2JKLW1qYVRFWjNMSUFLV3BxUS0tcl9YTF9hSmNuYlNNTW9VX3VpYzZUZGFtczRDeDFpbHBwSmVnSEVTN1pHMjdLN0FEc3ZBdkg0WnYzM0VxT20wdkU2QjRWdmxFa3ljUjItUnM?oc=5"
+      }
+    ],
+    "fallback": false,
+    "visualTemplate": "pulse",
+    "templateLabel": "Pulse",
+    "id": "novosti-v-kolesarstvu-haloze-stavijo-na-kolesarski-turizem-1c4ffdce"
+  }
+}
