@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:19:39+01:00",
+  "updatedAt": "2027-01-02T07:43:18+01:00",
   "status": "fresh",
   "sourcesChecked": [
     "Visit Ljubljana",
@@ -276,46 +276,6 @@
       "startAt": "2026-12-18T00:00:00+01:00",
       "endAt": "2027-04-04T00:00:00+02:00",
       "id": "event-25-bio29-29-bienale-oblikovanja"
-    },
-    {
-      "title": "Glasbeni program na Kongresnem trgu",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/glasbeni-program-na-kongresnem-trgu",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Kongresni trg · center, Ljubljana",
-      "startAt": "2026-12-26T19:00:00+01:00",
-      "endAt": "2027-01-01T23:00:00+01:00",
-      "id": "event-60-glasbeni-program-na-kongresnem-trgu"
-    },
-    {
-      "title": "Kamnik: Prednovoletni koncerti in silvestrovanje",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/prednovoletni-koncerti-v-pravljicnem-kamniku",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Mestni oder, Pobočje Malega gradu, 1241 Kamnik",
-      "startAt": "2026-12-31T22:00:00+01:00",
-      "endAt": "2027-01-01T02:00:00+01:00",
-      "id": "event-31-kamnik-prednovoletni-koncerti-in-silvestrovanje"
-    },
-    {
-      "title": "Ognjemet",
-      "url": "https://www.visitljubljana.com/sl/obiskovalci/prireditve/prireditve-v-ljubljani/ognjemet",
-      "source": "Visit Ljubljana",
-      "type": "Dogodek",
-      "place": "Ljubljanski grad · Grajska planota 1, Ljubljana",
-      "startAt": "2027-01-01T00:00:00+01:00",
-      "endAt": "2027-01-01T00:05:00+01:00",
-      "id": "event-67-ognjemet"
-    },
-    {
-      "title": "DISCO NERO: PRVI PRVI",
-      "url": "https://www.galahala.com/",
-      "source": "Gala Hala",
-      "type": "Koncert · Metelkova",
-      "place": "Gala Hala · AKC Metelkova",
-      "startAt": "2027-01-01T22:00:00+01:00",
-      "endAt": "",
-      "id": "event-56-disco-nero-prvi-prvi"
     },
     {
       "title": "Četrtkovi koncerti v ljubljanski stolnici",
